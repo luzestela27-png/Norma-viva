@@ -8,7 +8,8 @@ Norma Viva es un observatorio gratuito y sin fines de lucro. Ayuda a comunidades
 
 1. **Buscador por palabra.** Escribes "REINFO", "tala" u "olas" y aparecen las normas relacionadas. No importa si escribes con o sin tildes.
 2. **Fichas claras por norma.** Cada ficha tiene una sumilla en lenguaje simple, a quién afecta, fechas clave, fuentes y los datos que aún faltan confirmar (en naranja).
-3. **Filtros por tema y por sector.** Temas como minería, bosques u olas y rompientes, y sectores del Estado como MINAM, MINEM o MIDAGRI.
+3. **Filtros por tema y por sector.** Temas como minería, bosques u olas y rompientes, y sectores del Estado como MINAM, MINEM o MIDAGRI. También puedes ver solo las fichas ya revisadas.
+4. **Mapa del Perú por departamento.** Capas de minería en pequeña escala, bosque amazónico y rompientes protegidas. Al tocar una región o una ola aparecen las normas que más pesan ahí.
 
 La web **no guarda datos personales**: no tiene cuentas, formularios, boletín de correos ni cookies de seguimiento.
 
@@ -20,9 +21,10 @@ Es una web estática: solo archivos HTML, CSS y JavaScript, sin instalar nada. V
 
 | Archivo | Qué hace |
 |---|---|
-| `index.html` | La página: portada, buscador y sección "Acerca". |
+| `index.html` | La página: portada, buscador, mapa y sección "Acerca". |
 | `datos/fichas.js` | **Todo el contenido.** Aquí se agregan y corrigen las fichas. |
-| `app.js` | Hace funcionar el buscador, los filtros y las fichas. |
+| `datos/mapa-peru.js` | Siluetas de los departamentos y ubicación de las rompientes del mapa. |
+| `app.js` | Hace funcionar el buscador, los filtros, el mapa y las fichas. |
 | `estilos.css` | Colores, letras y diseño. Tiene modo oscuro automático. |
 | `favicon.svg` | El ícono de la pestaña del navegador. |
 
@@ -43,7 +45,7 @@ Descarga el repositorio y abre `index.html` con doble clic. Funciona sin interne
 
 ## Lo que viene después (no entra en la v1)
 
-- Mapa interactivo por departamento (ya existe en el prototipo).
+- Mapa con datos oficiales (mineros del REINFO por región, todas las rompientes inscritas).
 - Consulta con IA dentro de la web y conector para Claude.
 - Recolector automático diario de El Peruano y portales del sector.
 - Nuevos temas y fichas validadas por una institución aliada.

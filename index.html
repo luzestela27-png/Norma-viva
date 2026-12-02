@@ -21,7 +21,7 @@
     <span>Norma Viva<small>Observatorio de regulación ambiental · Perú</small></span>
   </a>
   <nav class="menu" aria-label="Menú">
-    <a href="#buscar">Buscar normas</a><a href="#acerca">Acerca</a>
+    <a href="#buscar">Buscar normas</a><a href="#mapa">Mapa</a><a href="#acerca">Acerca</a>
   </nav>
 </div></header>
 
@@ -58,9 +58,30 @@
     <div class="filtros">
       <div class="fila" id="filtroTema" role="group" aria-label="Filtrar por tema"><span>Tema</span></div>
       <div class="fila" id="filtroSector" role="group" aria-label="Filtrar por sector"><span>Sector</span></div>
+      <label class="note" for="soloRev" style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="soloRev"> Mostrar solo fichas revisadas</label>
     </div>
     <p class="note conteo" id="conteo" aria-live="polite"></p>
     <ul class="results" id="resultados"></ul>
+  </div></section>
+
+  <section id="mapa"><div class="wrap">
+    <p class="eyebrow">Mapa</p>
+    <h2 style="margin-top:6px">Qué normas pesan más en cada región</h2>
+    <p style="color:var(--muted);margin-top:8px;max-width:68ch">Casi todas las normas ambientales rigen en todo el Perú. El mapa resalta dónde pesa más cada tema y suma las normas que solo aplican en una zona. Elige una capa y toca un departamento o una ola.</p>
+    <div class="filtros"><div class="fila" id="capas" role="group" aria-label="Capas del mapa">
+      <button type="button" data-l="todas" aria-pressed="true">Todas las capas</button>
+      <button type="button" data-l="min" aria-pressed="false">Minería en pequeña escala</button>
+      <button type="button" data-l="bos" aria-pressed="false">Bosque amazónico</button>
+      <button type="button" data-l="ola" aria-pressed="false">Rompientes protegidas</button>
+    </div></div>
+    <div class="mapwrap">
+      <div class="min0">
+        <svg id="pmap" class="pmap" viewBox="-14 -8 428 600" role="img" aria-label="Mapa del Perú por departamentos"></svg>
+        <div class="legend"><span><i class="sw min"></i>Alta actividad de minería en pequeña escala</span><span><i class="sw bos"></i>Bosque amazónico</span><span><i class="sw min bos"></i>Ambas</span><span><i class="sw ola"></i>Rompiente protegida</span></div>
+        <p class="note">Capas de ejemplo, a confirmar con datos oficiales. Las rompientes marcadas son algunas de las olas inscritas; falta compararlas con el Registro Nacional de Rompientes.</p>
+      </div>
+      <div class="card min0" id="panelRegion" aria-live="polite"></div>
+    </div>
   </div></section>
 
   <section id="acerca"><div class="wrap">
@@ -82,6 +103,7 @@
 <footer><div class="wrap"><span>Norma Viva · Proyecto sin fines de lucro · Información general, no asesoría legal</span><span class="mono">Beta · dic. 2026</span></div></footer>
 
 <script src="datos/fichas.js"></script>
+<script src="datos/mapa-peru.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -110,12 +110,38 @@ ul.rel{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:.92rem}
 .acerca .card{display:grid;gap:8px;align-content:start}
 .acerca p{color:var(--muted)}
 
+/* Mapa */
+.mapwrap{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:28px;margin-top:20px;align-items:start}
+.pmap{width:100%;max-width:440px;height:auto;display:block}
+.pmap .dep{fill:var(--surface);stroke:var(--muted);stroke-width:.6;cursor:pointer;transition:fill .15s}
+.pmap .dep:hover{fill:var(--sunk)}
+.pmap .dep.min{fill:var(--ore-soft);stroke:var(--ore)}
+.pmap .dep.bos{fill:var(--ok-soft);stroke:var(--ok)}
+.pmap .dep.min.bos{fill:url(#both)}
+.pmap .dep.sel{stroke:var(--ink);stroke-width:2}
+.pmap .wave{fill:var(--accent);stroke:var(--surface);stroke-width:1.2;cursor:pointer}
+.pmap .wave.sel{fill:var(--ink)}
+.pmap .lbl{font:600 11px var(--f-body);fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--surface);stroke-width:3px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0 8px;font-size:.86rem;color:var(--muted)}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.sw{width:14px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
+.sw.min{background:var(--ore-soft);border-color:var(--ore)}
+.sw.bos{background:var(--ok-soft);border-color:var(--ok)}
+.sw.min.bos{background:linear-gradient(135deg,var(--ore-soft) 50%,var(--ok-soft) 50%);border-color:var(--ore)}
+.sw.ola{background:var(--accent);border-radius:50%;border-color:var(--accent)}
+#panelRegion h3{font-size:1.4rem}
+#panelRegion ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+#panelRegion li{display:grid;gap:4px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+#panelRegion li a{color:var(--ink);font-weight:600;text-decoration:none}
+#panelRegion li a:hover{text-decoration:underline}
+
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;margin-top:24px}
 footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media (max-width:900px){
   .hero,.ficha{grid-template-columns:1fr}
   .acerca{grid-template-columns:1fr}
+  .mapwrap{grid-template-columns:1fr}
   aside.side{position:static}
 }
 @media (max-width:520px){

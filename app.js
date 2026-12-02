@@ -53,7 +53,7 @@
   })();
 
   // ---------- Buscador y filtros ----------
-  var estado = { q: "", tema: "todos", sector: "todos" };
+  var estado = { q: "", tema: "todos", sector: "todos", soloRev: false };
   var q = document.getElementById("q");
   var ul = document.getElementById("resultados");
   var conteo = document.getElementById("conteo");
@@ -85,11 +85,16 @@
     var lista = FICHAS.filter(function (f) {
       if (estado.tema !== "todos" && f.tema !== estado.tema) return false;
       if (estado.sector !== "todos" && f.sector !== estado.sector) return false;
+      if (estado.soloRev && !f.revisada) return false;
       var t = textoBusqueda(f);
       return palabras.every(function (p) { return t.indexOf(p) !== -1; });
     });
     conteo.textContent = lista.length === 1 ? "1 norma encontrada" : lista.length + " normas encontradas";
     if (!lista.length) {
+      if (estado.soloRev && !FICHAS.some(function (f) { return f.revisada; })) {
+        ul.innerHTML = '<li><span class="sum">Todavía no hay fichas revisadas. Aparecerán aquí a medida que se revisen contra el texto oficial.</span></li>';
+        return;
+      }
       ul.innerHTML = '<li><span class="sum">No encontramos normas con esa búsqueda. Prueba con otra palabra, como "REINFO", "bosques" u "olas", o quita los filtros.</span></li>';
       return;
     }
@@ -107,6 +112,7 @@
   crearFiltros("filtroSector", SECTORES, "sector");
   document.getElementById("formBuscar").addEventListener("submit", function (e) { e.preventDefault(); estado.q = q.value; pintar(); });
   q.addEventListener("input", function () { estado.q = q.value; pintar(); });
+  document.getElementById("soloRev").addEventListener("change", function (e) { estado.soloRev = e.target.checked; pintar(); });
   pintar();
 
   // ---------- Ficha ----------
@@ -167,6 +173,99 @@
     h += "</aside></div>";
     return h;
   }
+
+  // ---------- Mapa del Perú ----------
+  (function () {
+    var PERU = window.PERU;
+    var svg = document.getElementById("pmap");
+    var panel = document.getElementById("panelRegion");
+    if (!PERU || !svg) return;
+    // Para cambiar qué regiones se pintan en cada capa, edita estas listas.
+    var MIN = ["Madre de Dios", "Puno", "La Libertad", "Arequipa"];
+    var BOS = ["Loreto", "Ucayali", "Madre de Dios", "San Martín", "Amazonas", "Huánuco", "Junín", "Pasco", "Cusco", "Puno"];
+    var EXTRA = { "Madre de Dios": "dleg-1100" }; // normas que solo rigen en zonas de esa región
+    var OLA = [];
+    PERU.b.forEach(function (w) { if (OLA.indexOf(w.dep) === -1) OLA.push(w.dep); });
+    var capa = "todas", sel = "Madre de Dios", selOla = null, NS = "http://www.w3.org/2000/svg";
+
+    svg.innerHTML = '<defs><pattern id="both" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--ok-soft)"/><rect width="3" height="6" fill="var(--ore-soft)"/></pattern></defs>';
+    var gDep = document.createElementNS(NS, "g"), gOla = document.createElementNS(NS, "g"), lbl = document.createElementNS(NS, "text");
+    Object.keys(PERU.r).forEach(function (n) {
+      var p = document.createElementNS(NS, "path");
+      p.setAttribute("d", PERU.r[n].d); p.setAttribute("class", "dep"); p.dataset.n = n;
+      p.setAttribute("tabindex", "0"); p.setAttribute("role", "button"); p.setAttribute("aria-label", n);
+      var t = document.createElementNS(NS, "title"); t.textContent = n; p.appendChild(t);
+      gDep.appendChild(p);
+    });
+    PERU.b.forEach(function (w, i) {
+      var c = document.createElementNS(NS, "circle");
+      c.setAttribute("cx", w.x); c.setAttribute("cy", w.y); c.setAttribute("r", "5"); c.setAttribute("class", "wave"); c.dataset.i = i;
+      c.setAttribute("tabindex", "0"); c.setAttribute("role", "button"); c.setAttribute("aria-label", "Rompiente " + w.n);
+      var t = document.createElementNS(NS, "title"); t.textContent = "Rompiente protegida: " + w.n; c.appendChild(t);
+      gOla.appendChild(c);
+    });
+    lbl.setAttribute("class", "lbl"); lbl.setAttribute("text-anchor", "middle");
+    svg.appendChild(gDep); svg.appendChild(gOla); svg.appendChild(lbl);
+
+    function item(id, porque) {
+      var f = porId[id];
+      if (!f) return "";
+      return '<li><span class="mono" style="color:var(--muted)">' + esc(porque) + '</span><a href="#ficha/' + esc(f.id) + '">' + esc(f.titulo) + "</a><span>" + chipRevision(f) + "</span></li>";
+    }
+    function dibujar() {
+      gDep.querySelectorAll(".dep").forEach(function (p) {
+        var n = p.dataset.n;
+        p.classList.toggle("min", (capa === "todas" || capa === "min") && MIN.indexOf(n) !== -1);
+        p.classList.toggle("bos", (capa === "todas" || capa === "bos") && BOS.indexOf(n) !== -1);
+        p.classList.toggle("sel", n === sel && selOla === null);
+      });
+      gOla.style.display = (capa === "todas" || capa === "ola") ? "" : "none";
+      gOla.querySelectorAll(".wave").forEach(function (c) { c.classList.toggle("sel", +c.dataset.i === selOla); });
+      var r = PERU.r[sel];
+      lbl.textContent = sel; lbl.setAttribute("x", r.c[0]); lbl.setAttribute("y", r.c[1] + 4);
+
+      if (selOla !== null) {
+        var w = PERU.b[selOla];
+        panel.innerHTML = '<p class="eyebrow">Rompiente protegida · ' + esc(w.dep) + '</p><h3 style="margin-top:4px">' + esc(w.n) + "</h3>" +
+          '<p style="margin-top:10px;color:var(--muted)">Una ola inscrita en el Registro Nacional de Rompientes no puede ser alterada por obras como muelles, espigones o rellenos. Cada inscripción se aprueba con una resolución directoral publicada en El Peruano.</p>' +
+          '<p class="eyebrow" style="margin-top:18px">Normas que la protegen</p><ul>' +
+          item("ley-27280", "Ley · nacional") + item("ds-015-2013-de", "Reglamento · nacional") + item("rd-rompientes", "Resolución directoral · esta ola") +
+          '</ul><p class="note" style="margin-top:12px">Falta enlazar la resolución exacta de esta ola.</p>';
+        return;
+      }
+      var esM = MIN.indexOf(sel) !== -1, esB = BOS.indexOf(sel) !== -1, esO = OLA.indexOf(sel) !== -1, items = "";
+      if (EXTRA[sel]) items += item(EXTRA[sel], "Rige en zonas de esta región");
+      if (esM) items += item("reinfo-ampliacion-2026", "Nacional · muy relevante aquí") + item("ley-mape", "Nacional · muy relevante aquí");
+      if (esB) items += item("ley-29763", "Nacional · muy relevante aquí");
+      if (esO) items += item("ley-27280", "Nacional · rompientes de esta costa") + item("rd-rompientes", "Olas inscritas en esta región");
+      items += item("ley-28611", "Nacional") + item("ley-27446", "Nacional");
+      var nO = PERU.b.filter(function (w) { return w.dep === sel; }).length;
+      var tags = (esM ? '<span class="chip alert">Minería en pequeña escala: alta actividad</span>' : "") +
+        (esB ? '<span class="chip vig">Bosque amazónico</span>' : "") +
+        (esO ? '<span class="chip">Rompientes protegidas: ' + nO + " en el mapa</span>" : "");
+      panel.innerHTML = '<p class="eyebrow">Departamento</p><h3 style="margin-top:4px">' + esc(sel) + "</h3>" +
+        '<div class="chips" style="margin-top:10px">' + (tags || '<span class="chip">Sin capas destacadas</span>') + "</div>" +
+        '<p class="eyebrow" style="margin-top:18px">Normas que aplican aquí</p><ul>' + items + "</ul>" +
+        '<p class="note" style="margin-top:12px">Además de las demás normas nacionales.</p>';
+    }
+    function elegir(e) {
+      var w = e.target.closest(".wave"), p = e.target.closest(".dep");
+      if (w) { selOla = +w.dataset.i; sel = PERU.b[selOla].dep; }
+      else if (p) { selOla = null; sel = p.dataset.n; }
+      else return;
+      dibujar();
+    }
+    svg.addEventListener("click", elegir);
+    svg.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); elegir(e); } });
+    document.getElementById("capas").addEventListener("click", function (e) {
+      var b = e.target.closest("button"); if (!b) return;
+      capa = b.dataset.l;
+      if (capa !== "todas" && capa !== "ola") selOla = null;
+      document.querySelectorAll("#capas button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      dibujar();
+    });
+    dibujar();
+  })();
 
   // ---------- Navegación ----------
   var vInicio = document.getElementById("v-inicio");
