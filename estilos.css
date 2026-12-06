@@ -150,3 +150,5 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
   nav.menu{margin-left:0;width:100%}
   .search{flex-direction:column}
 }
+.oficial{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:8px;margin:4px 0 8px}
+.oficial:hover{filter:brightness(1.08)}

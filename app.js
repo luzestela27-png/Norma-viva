@@ -126,13 +126,22 @@
     if (!f.revisada) {
       h += '<p class="aviso">Esta ficha fue preparada con ayuda de inteligencia artificial y todavía no tiene revisión completa. Compárala con el texto oficial antes de usarla.</p>';
     }
-    if (f.queCambia && f.queCambia.length) {
-      h += '<div class="fsec"><h2>Qué cambia</h2><ul>' + f.queCambia.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    if (f.urlOficial) {
+      h += '<p><a class="oficial" href="' + esc(f.urlOficial) + '" target="_blank" rel="noopener">Leer el texto oficial →</a></p>';
     }
     if (f.aQuienAfecta && f.aQuienAfecta.length) {
       h += '<div class="fsec"><h2>A quién afecta</h2><div class="impact">' + f.aQuienAfecta.map(function (x) {
         return "<div><b>" + esc(x.quien) + "</b><span>" + esc(x.como) + "</span></div>";
       }).join("") + "</div></div>";
+    }
+    if (f.queObliga && f.queObliga.length) {
+      h += '<div class="fsec"><h2>Qué obliga</h2><ul>' + f.queObliga.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    }
+    if (f.plazosSanciones && f.plazosSanciones.length) {
+      h += '<div class="fsec"><h2>Plazos y sanciones</h2><ul>' + f.plazosSanciones.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    }
+    if (f.queCambia && f.queCambia.length) {
+      h += '<div class="fsec"><h2>Qué cambia</h2><ul>' + f.queCambia.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
     }
     if (f.porQueImporta) {
       h += '<div class="fsec"><h2>Por qué importa</h2><p>' + esc(f.porQueImporta) + "</p></div>";
@@ -163,6 +172,7 @@
       "<dt>Sector</dt><dd>" + esc(SECTORES[f.sector] || f.sector) + "</dd>" +
       "<dt>Tema</dt><dd>" + esc(TEMAS[f.tema] || f.tema) + "</dd>" +
       "<dt>Estado</dt><dd>" + esc(f.estado) + "</dd>" +
+      (f.ultimaRevision ? "<dt>Última revisión</dt><dd>" + esc(f.ultimaRevision) + "</dd>" : "") +
       "</dl></div>";
     var rel = (f.relacionadas || []).map(function (id) { return porId[id]; }).filter(Boolean);
     if (rel.length) {
