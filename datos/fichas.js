@@ -58,7 +58,7 @@ window.FICHAS = [
     estado: "Vigente",
     plazo: "2026-12-31",
     urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2471915-1",
-    ultimaRevision: "6-dic-2026 · borrador con IA, falta verificar",
+    ultimaRevision: "6-dic-2026 · cifras verificadas con el texto oficial",
     etiquetas: ["REINFO", "formalización", "pequeña minería", "minería artesanal", "Ley MAPE", "Madre de Dios", "D. Leg. 1293", "D. Leg. 1107"],
     sumilla: "Modifica el D. Leg. 1293 para extender el proceso de formalización de la pequeña minería y la minería artesanal hasta el 31 de diciembre de 2026, o hasta que entre en vigencia la Ley MAPE, lo que ocurra primero. Además exige actualizar la ubicación de las operaciones y endurece los controles a quienes compran minerales.",
     aQuienAfecta: [
@@ -99,7 +99,7 @@ window.FICHAS = [
       "Fecha exacta de publicación en El Peruano.",
       "Si el Senado aprueba el cierre del REINFO, actualizar esta ficha."
     ],
-    revisada: false
+    revisada: true
   },
   {
     id: "ley-mape",
@@ -176,7 +176,7 @@ window.FICHAS = [
     sector: "midagri",
     estado: "Vigente",
     urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/330691-1",
-    ultimaRevision: "6-dic-2026 · borrador con IA, falta verificar",
+    ultimaRevision: "6-dic-2026 · cifras verificadas con el texto oficial",
     etiquetas: ["ANA", "agua", "licencias de uso", "calidad del agua", "vertimientos", "multas"],
     sumilla: "Define quién puede usar el agua, cómo se otorgan los derechos de uso, cómo se autorizan los vertimientos y qué multas hay por usarla o contaminarla sin permiso. La autoridad es la Autoridad Nacional del Agua (ANA).",
     aQuienAfecta: [
@@ -198,7 +198,7 @@ window.FICHAS = [
     fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/330691-1" }],
     relacionadas: ["ley-28611"],
     pendientes: ["Escala de multas del Reglamento de la ley."],
-    revisada: false
+    revisada: true
   },
   {
     id: "dleg-1278",
@@ -211,7 +211,7 @@ window.FICHAS = [
     sector: "minam",
     estado: "Vigente",
     urlOficial: "https://busquedas.elperuano.pe/normaslegales/decreto-legislativo-que-aprueba-la-ley-de-gestion-integral-d-decreto-legislativo-n-1278-1466666-4/",
-    ultimaRevision: "6-dic-2026 · borrador con IA, falta verificar",
+    ultimaRevision: "6-dic-2026 · cifras verificadas con el texto oficial",
     etiquetas: ["residuos", "basura", "municipios", "reciclaje", "SIGERSOL", "residuos peligrosos", "economía circular", "Ley 32212"],
     sumilla: "Establece las obligaciones de hogares, empresas y municipios para separar, almacenar, valorizar y disponer los residuos. Fue modificada por la Ley 32212 (diciembre de 2024).",
     aQuienAfecta: [
@@ -244,7 +244,7 @@ window.FICHAS = [
       "Revisar si la Ley 32212 cambió el texto de los arts. 34, 55, 81 y 82.",
       "Fecha límite anual para presentar la Declaración de Manejo de Residuos (está en el Reglamento)."
     ],
-    revisada: false
+    revisada: true
   },
   {
     id: "ley-30754",
@@ -273,7 +273,7 @@ window.FICHAS = [
     sector: "minam",
     estado: "Vigente",
     urlOficial: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=89",
-    ultimaRevision: "6-dic-2026 · borrador con IA, falta verificar",
+    ultimaRevision: "6-dic-2026 · cifras verificadas con el texto oficial",
     etiquetas: ["SEIA", "SENACE", "estudio de impacto ambiental", "certificación ambiental", "EIA", "DIA", "OEFA"],
     sumilla: "Indica que ningún proyecto que pueda causar impactos ambientales negativos significativos puede empezar sin certificación ambiental, y qué tipo de estudio debe presentar según su nivel de riesgo.",
     aQuienAfecta: [
@@ -295,7 +295,7 @@ window.FICHAS = [
     fuentes: [{ texto: "Texto oficial en El Peruano (con su reglamento)", url: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=89" }],
     relacionadas: ["ley-28611"],
     pendientes: [],
-    revisada: false
+    revisada: true
   },
   {
     id: "ley-27280",
@@ -366,7 +366,7 @@ window.FICHAS = [
     sector: "minam",
     estado: "Vigente",
     urlOficial: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=74",
-    ultimaRevision: "6-dic-2026 · borrador con IA, falta verificar",
+    ultimaRevision: "6-dic-2026 · cifras verificadas con el texto oficial",
     etiquetas: ["ambiente", "principios", "derechos ambientales", "norma base", "sanciones", "OEFA", "daño ambiental"],
     sumilla: "Es la norma base del derecho ambiental peruano. Reúne los principios, derechos y deberes ambientales, y fija las sanciones que usan muchas otras normas: multas de hasta 30,000 UIT, paralización de actividades o clausura.",
     aQuienAfecta: [
@@ -390,6 +390,6 @@ window.FICHAS = [
     fuentes: [{ texto: "Texto oficial en El Peruano (versión actualizada)", url: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=74" }],
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
-    revisada: false
+    revisada: true
   }
 ];
