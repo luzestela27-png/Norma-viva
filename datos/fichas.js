@@ -42,7 +42,9 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  produce: "Producción (PRODUCE)",
+  municipal: "Municipalidades"
 };
 
 window.FICHAS = [
@@ -391,5 +393,249 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ds-031-2026-em",
+    titulo: "Reglamento de Generación Distribuida: usuarios pueden producir su propia energía renovable y vender excedentes",
+    tipo: "Decreto Supremo",
+    numero: "031-2026-EM",
+    emisor: "Ministerio de Energía y Minas",
+    publicada: "8 de diciembre de 2026",
+    tema: "clima",
+    sector: "minem",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582376-7",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["generación distribuida", "energía solar", "energía renovable", "autoconsumo", "excedentes", "OSINERGMIN", "distribuidoras"],
+    sumilla: "Aprueba las reglas para que hogares, comercios y empresas conectados a la red eléctrica instalen paneles solares u otras fuentes renovables (hidráulica, biomasa, eólica) o de cogeneración, consuman su propia energía e inyecten lo que les sobre a la red. Lo que inyectan se descuenta de su recibo.",
+    aQuienAfecta: [
+      { quien: "Usuarios regulados del servicio eléctrico", como: "Pueden instalar generación propia hasta 10 kW (monofásico), 50 kW (trifásico en baja tensión) o 200 kW (media tensión), siempre que no superen su potencia contratada." },
+      { quien: "Empresas distribuidoras de electricidad", como: "Deben evaluar las solicitudes en plazo, publicar la capacidad de sus redes y descontar los excedentes del recibo." },
+      { quien: "Usuarios que ya tienen paneles conectados", como: "Tienen un plazo para adecuar sus equipos y firmar el convenio con la distribuidora." },
+      { quien: "OSINERGMIN", como: "Supervisa, fiscaliza y sanciona, y debe dictar las reglas de compensación." }
+    ],
+    queObliga: [
+      "La potencia máxima es el menor valor entre la potencia contratada y 10 kW (monofásico en baja tensión), 50 kW (trifásico en baja tensión) o 200 kW (media tensión) (art. 7).",
+      "El usuario debe tener medidor bidireccional con registros cada 15 minutos, protecciones anti-isla y factor de potencia entre 0,95 en adelanto y 0,95 en atraso (art. 11.1).",
+      "La distribuidora debe responder la solicitud en 15 días hábiles y solo puede rechazarla con sustento técnico; la carga de la prueba es suya (arts. 10.2.2 y 8.1).",
+      "La distribuidora debe publicar en su web la capacidad disponible de sus redes y los formatos de solicitud (arts. 8.2, 9.2 y 10.2.1).",
+      "Los excedentes se valorizan solo con la componente de generación de la tarifa y se descuentan del recibo; si superan lo facturado, el saldo se acumula (art. 14.2)."
+    ],
+    plazosSanciones: [
+      "15 días hábiles: la distribuidora evalúa y responde la solicitud (art. 10.2.2); 10 días hábiles para firmar el convenio de conexión (arts. 9.1 y 10.2.2).",
+      "180 días calendario: la distribuidora determina valores técnicos (Segunda DCT) y OSINERGMIN emite disposiciones de compensación (Cuarta DCF).",
+      "Hasta 360 días calendario: los usuarios con equipos ya conectados deben adecuarlos y firmar el convenio (Tercera DCT); si no lo hacen, se puede suspender la conexión o bloquear la inyección a su costo.",
+      "Los saldos a favor pueden usarse o reclamarse en un plazo de diez años (Segunda DCF).",
+      "OSINERGMIN supervisa, fiscaliza y sanciona (Primera DCF). La norma no fija montos de multas."
+    ],
+    porQueImporta: "Abre la puerta a que más usuarios generen energía limpia en sus techos y reciban un descuento por lo que aportan a la red, lo que ayuda a reducir emisiones del sector eléctrico.",
+    fuentes: [{ texto: "Texto oficial del D.S. 031-2026-EM en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582376-7" }],
+    relacionadas: [],
+    pendientes: [
+      "Fecha de entrada en vigencia: no aparece en el texto leído.",
+      "Confirmar los plazos de las disposiciones transitorias contra el texto oficial (desde cuándo se cuentan).",
+      "Verificar si el tema 'Cambio climático' es el más adecuado para esta norma de energía."
+    ],
+    revisada: false
+  },
+  {
+    id: "ordenanza-401-2026-pucusana",
+    titulo: "Pucusana regula la gestión de residuos sólidos: segregación, horarios y grandes generadores",
+    tipo: "Ordenanza",
+    numero: "401-2026/MDP",
+    emisor: "Municipalidad Distrital de Pucusana",
+    publicada: "8 de diciembre de 2026 (aprobada el 27 de octubre de 2026)",
+    tema: "residuos",
+    sector: "municipal",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582126-1",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["residuos sólidos", "segregación", "reciclaje", "recicladores", "desmonte", "Pucusana", "Lima", "playas", "gobiernos locales"],
+    sumilla: "Ordena cómo se manejan los residuos en Pucusana (Lima), desde que se generan hasta su disposición final. Obliga a separar la basura en orgánica e inorgánica, fija horarios para sacarla, prohíbe botar desmonte en calles, playas o litoral, y exige a los grandes generadores comerciales contratar su propio recojo.",
+    aQuienAfecta: [
+      { quien: "Vecinos y predios del distrito", como: "Deben separar sus residuos, sacarlos en el horario fijado y mantener limpias vías, techos y fachadas." },
+      { quien: "Comercios que generan más de 145 kg diarios", como: "Salen del recojo municipal ordinario: presentan un plan de minimización anual y contratan una EO-RS." },
+      { quien: "Laboratorios, lubricentros y veterinarias", como: "Deben separar los residuos peligrosos de los no peligrosos." },
+      { quien: "Recicladores formalizados", como: "Tienen la exclusividad del recojo selectivo puerta a puerta en sus rutas y deben reportar toneladas cada mes." },
+      { quien: "Organizadores de eventos privados", como: "Deben dejar limpio el espacio público antes, durante y después del evento." }
+    ],
+    queObliga: [
+      "Segregar en la fuente y entregar los residuos solo al programa municipal o a una EO-RS autorizada (art. 11).",
+      "Sacar los residuos domiciliarios solo entre las 05:00 y las 22:00 horas, de lunes a domingo (art. 12).",
+      "No abandonar desmonte de obras menores (hasta 1 m³ por día) en vías, veredas, bermas, parques, playas o litoral; entregarlo al servicio municipal o a una EO-RS, con manifiesto (art. 30).",
+      "Los grandes generadores comerciales (más de 145 kg diarios en promedio) presentan cada año un Plan de Minimización y contratan directamente una EO-RS (art. 31).",
+      "Los recicladores formalizados usan uniforme, EPP y fotocheck, y entregan reportes mensuales en toneladas (arts. 36 y 37)."
+    ],
+    plazosSanciones: [
+      "Plan de Minimización: se presenta una vez al año (art. 31).",
+      "La ordenanza no fija montos de multa: remite al régimen de sanciones (RASA) y al cuadro de infracciones (CUISA) de la Ordenanza 299-2021/MDP y a los códigos de su Anexo 01 (arts. 46 a 49).",
+      "Criterios para graduar la sanción: daño ambiental, riesgo sanitario, reincidencia, beneficio ilícito, intencionalidad y capacidad económica (art. 48)."
+    ],
+    porQueImporta: "Pucusana es un distrito costero con playas y caleta de pescadores: la prohibición de botar desmonte en playas y litoral y la separación de residuos protegen directamente el mar y la salud de los vecinos.",
+    fuentes: [{ texto: "Texto oficial de la Ordenanza 401-2026/MDP en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582126-1" }],
+    relacionadas: ["dleg-1278"],
+    pendientes: [
+      "Fecha de entrada en vigencia y disposiciones transitorias: no aparecen en el texto leído.",
+      "Montos de multas: están en la Ordenanza 299-2021/MDP (CUISA), no revisada.",
+      "El texto cita la NTP 900.058 con dos años distintos (2019 en el art. 21 y 2005 en el art. 23)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-00428-2026-produce",
+    titulo: "Niño Costero: PRODUCE actualiza la lista de recursos pesqueros de oportunidad y exige respetar vedas y tallas mínimas",
+    tipo: "Resolución Ministerial",
+    numero: "00428-2026-PRODUCE",
+    emisor: "Ministerio de la Producción",
+    publicada: "8 de diciembre de 2026",
+    tema: "agua",
+    sector: "produce",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582163-1",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca", "Fenómeno El Niño", "Niño Costero", "recursos de oportunidad", "IMARPE", "vedas", "tallas mínimas", "pesca artesanal"],
+    sumilla: "Modifica el régimen temporal que permite pescar especies que llegan a la costa por el Niño Costero (\"recursos de oportunidad\"). Actualiza la lista de especies y aclara que esa pesca debe cumplir las vedas, prohibiciones, zonas autorizadas y tallas mínimas vigentes.",
+    aQuienAfecta: [
+      { quien: "Pescadores artesanales y armadores", como: "Pueden aprovechar las especies de la lista, pero respetando vedas, zonas y tallas mínimas." },
+      { quien: "PRODUCE e IMARPE", como: "Deben fijar medidas de ordenamiento para las especies de la lista que estén en veda o prohibidas." },
+      { quien: "Gobiernos regionales y Capitanías (DICAPI)", como: "Mantienen sus acciones de control y vigilancia." }
+    ],
+    queObliga: [
+      "Se modifica el \"Listado de recursos hidrobiológicos de oportunidad frente al Fenómeno El Niño Costero\" de la R.M. 00266-2026-PRODUCE, según el Anexo (art. 1).",
+      "Las actividades extractivas deben cumplir las medidas sanitarias y de ordenamiento pesquero: vedas, prohibiciones, zonas autorizadas y tallas mínimas de captura (art. 2, agrega el literal j al art. 3 de la R.M. 00266-2026-PRODUCE).",
+      "PRODUCE, con base científica del IMARPE, establecerá medidas de ordenamiento para los recursos de la lista sujetos a vedas o prohibiciones (art. 3).",
+      "Las direcciones generales de PRODUCE se encargan de difundir y hacer cumplir la norma, sin perjuicio de los gobiernos regionales y la DICAPI (art. 4)."
+    ],
+    plazosSanciones: [
+      "El régimen especial temporal de la R.M. 00266-2026-PRODUCE rige hasta el 30 de abril de 2027 (según los considerandos).",
+      "La resolución no fija sanciones propias."
+    ],
+    porQueImporta: "El Niño cambia qué especies llegan a la costa. Este régimen busca que los pescadores puedan aprovecharlas sin dañar especies en veda o capturar ejemplares juveniles.",
+    fuentes: [
+      { texto: "Texto oficial de la R.M. 00428-2026-PRODUCE en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582163-1" },
+      { texto: "Portal de PRODUCE (donde se publica el Anexo)", url: "https://www.gob.pe/produce" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Revisar el Anexo con la lista de especies (publicado en gob.pe/produce, no leído).",
+      "Confirmar el plazo del régimen temporal (30-04-2027) en la R.M. 00266-2026-PRODUCE.",
+      "No hay tema 'Pesca y mar': se usó 'Agua'. Decidir si se crea un tema nuevo."
+    ],
+    revisada: false
+  },
+  {
+    id: "rd-776-2026-dicapi",
+    titulo: "Consulta pública: lineamientos para empresas que responden a derrames de hidrocarburos en el mar, ríos y lagos",
+    tipo: "Resolución Directoral (proyecto en consulta)",
+    numero: "776-2026 MGP/DICAPI",
+    emisor: "Dirección General de Capitanías y Guardacostas (DICAPI)",
+    publicada: "8 de diciembre de 2026 (firmada el 13 de noviembre de 2026)",
+    tema: "agua",
+    sector: "defensa",
+    estado: "En consulta",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582157-1",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["derrames", "hidrocarburos", "consulta pública", "medio acuático", "licencia de operación", "D. Leg. 1147", "contaminación marina"],
+    sumilla: "La DICAPI publica, para comentarios, un proyecto de lineamientos sobre la memoria descriptiva que deben presentar las empresas que quieren licencia para atender derrames de sustancias contaminantes, hidrocarburos y derivados en el medio acuático. Cualquier persona u organización puede opinar.",
+    aQuienAfecta: [
+      { quien: "Empresas de respuesta ante derrames", como: "Tendrían que presentar su memoria descriptiva según estos lineamientos para obtener la licencia de operación." },
+      { quien: "Ciudadanía, sociedad civil y comunidad acuática", como: "Pueden enviar comentarios al proyecto durante la consulta." },
+      { quien: "Propietarios o armadores de naves que transportan hidrocarburos", como: "El mecanismo de respuesta ante derrames del art. 10-A del D. Leg. 1147 los involucra." }
+    ],
+    queObliga: [
+      "Se publica el proyecto de lineamientos (Anexo A) por 15 días calendario para recibir opiniones de entidades públicas y privadas, sociedad civil, comunidad acuática y ciudadanía (art. 1).",
+      "Los comentarios se envían a normascomplementarias@dicapi.mil.pe usando el formato del Anexo B; los recibe la Dirección de Administración Marítima (art. 2).",
+      "Los anexos se publican en el portal de la DICAPI el mismo día de la publicación oficial (art. 3)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para enviar comentarios (art. 1). La norma no dice desde cuándo se cuentan.",
+      "Es un proyecto: todavía no crea obligaciones ni sanciones."
+    ],
+    porQueImporta: "Los derrames de petróleo, como el de Repsol en Ventanilla (2022), muestran que la capacidad de respuesta es clave. Esta consulta es una oportunidad para que la sociedad civil opine sobre qué se exige a las empresas que atienden derrames.",
+    fuentes: [
+      { texto: "Texto oficial de la R.D. 776-2026 MGP/DICAPI en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582157-1" },
+      { texto: "Portal de la DICAPI (anexos del proyecto)", url: "https://www.dicapi.mil.pe" }
+    ],
+    relacionadas: ["rd-797-2026-dicapi"],
+    pendientes: [
+      "Fecha exacta en que vence la consulta (15 días calendario: si se cuentan desde el 9-12-2026, vencería el 23-12-2026; confirmar).",
+      "Leer el proyecto de lineamientos (Anexo A) en el portal de la DICAPI.",
+      "Cuando se apruebe la versión final, actualizar esta ficha."
+    ],
+    revisada: false
+  },
+  {
+    id: "rd-797-2026-dicapi",
+    titulo: "Buques con sustancias nocivas líquidas: DICAPI actualiza las reglas para eximir el prelavado de tanques (MARPOL)",
+    tipo: "Resolución Directoral",
+    numero: "797-2026 MGP/DICAPI",
+    emisor: "Dirección General de Capitanías y Guardacostas (DICAPI)",
+    publicada: "8 de diciembre de 2026 (firmada el 19 de noviembre de 2026)",
+    tema: "agua",
+    sector: "defensa",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582322-1",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["MARPOL", "sustancias nocivas líquidas", "buques", "prelavado de tanques", "contaminación marina", "puertos", "D. Leg. 1147"],
+    sumilla: "Actualiza los lineamientos que usa la DICAPI para decidir si un buque que transportó sustancias nocivas líquidas a granel puede saltarse el prelavado de sus tanques en puerto, como permite el Convenio MARPOL. La exención solo se da si se verifica que el buque gestiona bien sus residuos de carga.",
+    aQuienAfecta: [
+      { quien: "Buques nacionales y extranjeros que transportan sustancias nocivas líquidas a granel", como: "Si piden la exención del prelavado, deben cumplir los nuevos lineamientos." },
+      { quien: "Capitanes de puerto e inspectores", como: "Evalúan las solicitudes con estos criterios." }
+    ],
+    queObliga: [
+      "Aprueba la actualización de los lineamientos para atender pedidos de exención del prelavado, según la Regla 13.4 del Anexo II del Convenio MARPOL 73/78 (art. 1).",
+      "Deroga la Resolución Directoral 0321-2013-MGP/DCG (art. 2).",
+      "Los lineamientos (anexo) se publican en www.dicapi.mil.pe (art. 3)."
+    ],
+    plazosSanciones: [
+      "Rige desde el día siguiente de su publicación: 9 de diciembre de 2026 (art. 4).",
+      "La resolución no fija sanciones. El Reglamento del D. Leg. 1147 prohíbe descargar sustancias nocivas líquidas a granel (art. 273.1) y permite medidas correctivas, detención o impedir el ingreso a puerto (arts. 666 y 667)."
+    ],
+    porQueImporta: "El prelavado evita que restos de químicos peligrosos terminen en el mar. Saber cuándo se puede omitir ayuda a vigilar la contaminación en puertos.",
+    fuentes: [
+      { texto: "Texto oficial de la R.D. 797-2026 MGP/DICAPI en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582322-1" },
+      { texto: "Portal de la DICAPI (anexo con los lineamientos)", url: "https://www.dicapi.mil.pe" }
+    ],
+    relacionadas: ["rd-776-2026-dicapi"],
+    pendientes: [
+      "Requisitos, condiciones y documentos para la exención: están en el anexo (portal de la DICAPI), no leído.",
+      "Confirmar los artículos del Reglamento del D. Leg. 1147 citados (273.1, 666 y 667)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rd-798-2026-dicapi",
+    titulo: "Paracas: DICAPI deroga la norma de 2004 que declaraba la reserva no apta para desguazar naves",
+    tipo: "Resolución Directoral",
+    numero: "798-2026 MGP/DICAPI",
+    emisor: "Dirección General de Capitanías y Guardacostas (DICAPI)",
+    publicada: "8 de diciembre de 2026 (firmada el 19 de noviembre de 2026)",
+    tema: "agua",
+    sector: "defensa",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582325-1",
+    ultimaRevision: "8-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Reserva Nacional de Paracas", "áreas naturales protegidas", "desguace de naves", "Pisco", "Ica", "zona de amortiguamiento", "D. Leg. 1147"],
+    sumilla: "Deroga la R.D. 117-2004/DCG, que declaraba no aptas para desguazar o desmantelar naves las áreas acuáticas y zonas ribereñas de la Reserva Nacional de Paracas y su zona de amortiguamiento. La DICAPI dice que esa protección ya está en el Reglamento del D. Leg. 1147 y en la R.D. 282-2021-MGP/DICAPI, y que mantenerla duplicaba normas.",
+    aQuienAfecta: [
+      { quien: "Empresas de desguace y desmantelamiento de naves", como: "Deben guiarse por el Reglamento del D. Leg. 1147 y la R.D. 282-2021-MGP/DICAPI." },
+      { quien: "Reserva Nacional de Paracas y comunidades de Pisco", como: "La protección frente al desguace ya no está en una norma específica para Paracas, sino en normas generales." }
+    ],
+    queObliga: [
+      "Deroga la Resolución Directoral 117-2004/DCG del 17 de marzo de 2004 (art. 1).",
+      "Motivo: la norma de 2004 se basaba en la Ley 26620, derogada por el D. Leg. 1147; su contenido está incorporado en el Reglamento de ese decreto y en la R.D. 282-2021-MGP/DICAPI (considerandos)."
+    ],
+    plazosSanciones: [
+      "Rige desde el día siguiente de su publicación: 9 de diciembre de 2026 (art. 3).",
+      "La resolución no fija sanciones."
+    ],
+    porQueImporta: "Paracas es una de las reservas marinas más importantes del Perú. Conviene vigilar que la prohibición de desguazar naves en la reserva siga vigente en las normas que la reemplazan.",
+    fuentes: [{ texto: "Texto oficial de la R.D. 798-2026 MGP/DICAPI en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582325-1" }],
+    relacionadas: ["rd-797-2026-dicapi"],
+    pendientes: [
+      "Verificar que la R.D. 282-2021-MGP/DICAPI y el Reglamento del D. Leg. 1147 mantienen expresamente la prohibición de desguace en la Reserva de Paracas.",
+      "Confirmar la fecha de entrada en vigencia en el texto oficial."
+    ],
+    revisada: false
   }
 ];
