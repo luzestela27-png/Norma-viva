@@ -391,5 +391,129 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rm-523-2026-minem",
+    titulo: "Proyecto para cambiar el reglamento ambiental de la explotación minera (D.S. 040-2014-EM): abierto a comentarios",
+    tipo: "Resolución ministerial (prepublicación de proyecto)",
+    numero: "523-2026-MINEM/DM",
+    emisor: "Ministerio de Energía y Minas",
+    publicada: "9 de diciembre de 2026 (firmada el 7-12-2026)",
+    tema: "eia",
+    sector: "minem",
+    estado: "Proyecto en consulta",
+    plazo: "2026-12-24",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582386-1",
+    ultimaRevision: "10-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["minería", "ITS", "Informe Técnico Sustentatorio", "instrumento de gestión ambiental", "D.S. 040-2014-EM", "prepublicación", "participación ciudadana"],
+    sumilla: "El MINEM publica, para recibir comentarios, un proyecto de decreto supremo que modifica los artículos 31 y 132 del Reglamento de Protección y Gestión Ambiental para la explotación, beneficio, labor general, transporte y almacenamiento minero (D.S. 040-2014-EM). Busca simplificar la evaluación de los Informes Técnicos Sustentatorios (ITS) de proyectos que ya tienen un instrumento ambiental aprobado. Cualquier persona o entidad puede opinar durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Titulares mineros con instrumento ambiental aprobado", como: "Podrían tramitar cambios a sus proyectos por ITS con un procedimiento más simple." },
+      { quien: "Ciudadanos, comunidades y organizaciones", como: "Pueden enviar comentarios al proyecto dentro del plazo." },
+      { quien: "Dirección General de Asuntos Ambientales Mineros (DGAAM)", como: "Recibe, evalúa y sistematiza los comentarios." }
+    ],
+    queObliga: [
+      "Publicar el proyecto de decreto supremo y su exposición de motivos en www.gob.pe/minem el mismo día de esta resolución, para recibir opiniones durante 15 días calendario (art. 1).",
+      "Los comentarios se envían a la DGAAM: Av. Las Artes Sur 260, San Borja, Lima, o al correo NOTIFICACIONDGAAM@minem.gob.pe (art. 2).",
+      "La DGAAM se encarga de recibir, evaluar y sistematizar los comentarios (art. 3).",
+      "El proyecto modificaría el art. 31 (estudios e investigaciones para elaborar el estudio ambiental) y el art. 132 (ITS) del D.S. 040-2014-EM (considerandos)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para comentarios, contados desde el día siguiente de la publicación (art. 1). Si la publicación fue el 9-12-2026, el plazo iría del 10 al 24 de diciembre de 2026 (cálculo propio).",
+      "La resolución no fija sanciones: es solo una prepublicación; el decreto supremo todavía no está aprobado."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.M. 523-2026-MINEM/DM en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582386-1" }
+    ],
+    relacionadas: ["ley-27446"],
+    pendientes: [
+      "Leer el texto del proyecto de decreto supremo en www.gob.pe/minem: qué dice exactamente la nueva redacción de los arts. 31 y 132.",
+      "Confirmar la fecha de cierre de comentarios (calculada: 24-12-2026).",
+      "Cuando se apruebe el decreto supremo, actualizar esta ficha."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-524-2026-minem",
+    titulo: "Proyecto para ampliar las obras mineras que no necesitan nuevo trámite (Reglamento de Procedimientos Mineros): abierto a comentarios",
+    tipo: "Resolución ministerial (prepublicación de proyecto)",
+    numero: "524-2026-MINEM/DM",
+    emisor: "Ministerio de Energía y Minas",
+    publicada: "9 de diciembre de 2026 (firmada el 7-12-2026)",
+    tema: "mineria",
+    sector: "minem",
+    estado: "Proyecto en consulta",
+    plazo: "2026-12-24",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582387-1",
+    ultimaRevision: "10-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["minería", "obras preliminares", "concesión de beneficio", "autorización de explotación", "Informe Técnico Minero", "D.S. 020-2020-EM", "prepublicación"],
+    sumilla: "El MINEM publica, para recibir comentarios, un proyecto de resolución ministerial que amplía la lista de \"obras preliminares\" y agrega nuevos casos en los que un titular minero no tendría que pedir una modificación de su concesión de beneficio o de su autorización de explotación, ni la conformidad de un Informe Técnico Minero. Según la resolución, esto aplicaría a componentes ubicados dentro del área del instrumento ambiental vigente y que cuenten con su instrumento ambiental.",
+    aQuienAfecta: [
+      { quien: "Titulares de concesiones de beneficio y de autorizaciones de explotación", como: "Podrían hacer más obras o cambios sin iniciar un nuevo trámite ante el MINEM." },
+      { quien: "Ciudadanos, comunidades y organizaciones", como: "Pueden enviar comentarios al proyecto dentro del plazo." },
+      { quien: "Dirección General de Minería", como: "Recibe y analiza los comentarios." }
+    ],
+    queObliga: [
+      "Publicar el proyecto, su exposición de motivos y sus anexos en www.gob.pe/minem el mismo día de esta resolución, para recibir comentarios durante 15 días calendario (art. 1).",
+      "Los comentarios se envían a la Dirección General de Minería: Av. Las Artes Sur 260, San Borja, Lima, o al correo crobledo@minem.gob.pe (art. 2).",
+      "La Dirección General de Minería recibe, sistematiza y analiza los comentarios (art. 3).",
+      "El proyecto ampliaría el listado del numeral 83.6 del art. 83 (obras preliminares) y agregaría excepciones a los numerales 89.1 (Anexo IV, concesión de beneficio) y 105.1 (Anexo X, autorización de explotación) del D.S. 020-2020-EM (considerandos)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para comentarios, contados desde el día siguiente de la publicación (art. 1). Si la publicación fue el 9-12-2026, el plazo iría del 10 al 24 de diciembre de 2026 (cálculo propio).",
+      "La resolución no fija sanciones: es solo una prepublicación."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.M. 524-2026-MINEM/DM en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582387-1" }
+    ],
+    relacionadas: ["rm-523-2026-minem"],
+    pendientes: [
+      "Leer el proyecto y sus anexos en www.gob.pe/minem: qué obras y qué casos nuevos se agregan.",
+      "Confirmar la fecha de cierre de comentarios (calculada: 24-12-2026)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rd-204-2026-minem-dgh",
+    titulo: "Suspenden por hasta 30 días la mezcla obligatoria de biocombustibles y las existencias mínimas de combustibles",
+    tipo: "Resolución directoral",
+    numero: "204-2026-MINEM/DGH",
+    emisor: "Dirección General de Hidrocarburos (MINEM)",
+    publicada: "9 de diciembre de 2026 (firmada el 4-12-2026)",
+    tema: "clima",
+    sector: "minem",
+    estado: "Vigente (temporal)",
+    plazo: "2027-01-02",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582385-1",
+    ultimaRevision: "10-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["hidrocarburos", "biocombustibles", "biodiésel", "etanol", "alcohol carburante", "Diésel B5", "gasoholes", "Fenómeno El Niño", "Osinergmin"],
+    sumilla: "Por problemas de abastecimiento (puertos cerrados por oleajes del Fenómeno El Niño 2026-2027 y carreteras cortadas por lluvias), el MINEM exceptúa temporalmente, a nivel nacional, dos obligaciones: mantener existencias mínimas de gasolinas, gasoholes y Diésel B5, y mezclar alcohol carburante con gasolinas y biodiésel B100 con Diésel 2. Rige del 4 de diciembre de 2026 al 2 de enero de 2027 como máximo.",
+    aQuienAfecta: [
+      { quien: "Productores y distribuidores mayoristas de combustibles", como: "Quedan exceptuados de mantener las existencias mínimas mientras dure la medida." },
+      { quien: "Agentes que mezclan biocombustibles", como: "Quedan exceptuados de la mezcla obligatoria de etanol y biodiésel." },
+      { quien: "Osinergmin", como: "Debe considerar la medida en sus sistemas de control." },
+      { quien: "Ciudadanos", como: "Parte del combustible vendido podría no llevar la mezcla con biocombustibles durante este periodo." }
+    ],
+    queObliga: [
+      "Exceptúa a productores y distribuidores mayoristas del art. 43 del D.S. 045-2001-EM (existencias mínimas de gasolinas, gasoholes y Diésel B5) (art. 1).",
+      "Exceptúa de los arts. 7 y 9, y del segundo párrafo de los arts. 12 y 13 del D.S. 021-2007-EM (mezcla de alcohol carburante con gasolinas y de biodiésel B100 con Diésel 2) (art. 2).",
+      "Las medidas rigen a nivel nacional por hasta 30 días calendario, del 4-12-2026 al 2-01-2027, y pueden terminar antes si cesa la afectación del abastecimiento (art. 3).",
+      "Se comunica a Osinergmin para que actúe en sus sistemas de control (art. 4)."
+    ],
+    plazosSanciones: [
+      "Del 4-12-2026 al 2-01-2027, inclusive (art. 3).",
+      "Al terminar la excepción, productores y distribuidores mayoristas tienen hasta 15 días calendario para volver a cumplir (Disposición Complementaria Final Única).",
+      "La resolución no fija sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.D. 204-2026-MINEM/DGH en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582385-1" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "La Disposición Complementaria Final menciona el \"plazo previsto en el artículo 2\", pero el plazo está en el artículo 3: confirmar si hay fe de erratas.",
+      "Revisar si se publica una resolución que termine la medida antes del 2-01-2027.",
+      "Confirmar si el tema \"Cambio climático\" es el más adecuado para esta ficha."
+    ],
+    revisada: false
   }
 ];
