@@ -42,7 +42,11 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  produce: "Producción (PRODUCE)",
+  mincetur: "Comercio Exterior y Turismo (MINCETUR)",
+  regional: "Gobiernos regionales",
+  rree: "Relaciones Exteriores (RREE)"
 };
 
 window.FICHAS = [
@@ -391,5 +395,171 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ds-013-2026-mincetur",
+    titulo: "D.S. 013-2026-MINCETUR: reglamento de la ley de pesca deportiva y eventos náuticos",
+    tipo: "Decreto supremo",
+    numero: "013-2026-MINCETUR",
+    emisor: "Ministerio de Comercio Exterior y Turismo (MINCETUR), con refrendo de PRODUCE y MEF",
+    publicada: "11 de diciembre de 2026 (dado el 10-12-2026)",
+    tema: "agua",
+    sector: "mincetur",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582737-3",
+    ultimaRevision: "12-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca deportiva", "captura y liberación", "eventos náuticos", "surf", "Ley 31815", "SERNANP", "IMARPE", "PRODUCE", "DICAPI", "especies exóticas"],
+    sumilla: "Reglamenta la Ley 31815, que promueve la pesca deportiva y los eventos náuticos (regatas, remo, surf, pesca deportiva, exposiciones de embarcaciones). Busca impulsar el turismo sin afectar la conservación de los recursos hidrobiológicos: los torneos de pesca deportiva deben hacerse bajo captura y liberación, y en áreas naturales protegidas mandan las reglas del SERNANP.",
+    aQuienAfecta: [
+      { quien: "Pescadores deportivos y organizadores de torneos", como: "Deben aplicar captura y liberación según las normas de PRODUCE." },
+      { quien: "Organizadores de eventos náuticos (regatas, remo, surf)", como: "Deben cumplir la normativa ambiental y sectorial y las medidas de prevención y mitigación." },
+      { quien: "Turistas extranjeros con embarcaciones recreativas", como: "Tramitan permisos de navegación ante DICAPI y siguen reglas de aduanas y bioseguridad." },
+      { quien: "PRODUCE, SERNANP, IMARPE, DICAPI y otras 5 entidades", como: "Implementan, fiscalizan y dictan normas complementarias." }
+    ],
+    queObliga: [
+      "La pesca deportiva es solo recreativa, sin fines comerciales, y los eventos se realizan bajo la modalidad de captura y liberación (art. 5).",
+      "Los eventos náuticos deben cumplir la normativa ambiental y sectorial, y las medidas de prevención y mitigación que dicten las autoridades (art. 6).",
+      "Dentro de áreas naturales protegidas, las actividades deben cumplir la normativa del SERNANP y las medidas de PRODUCE y DICAPI (art. 8).",
+      "Las autoridades deben prevenir el ingreso y la dispersión de especies exóticas que afecten ecosistemas acuáticos al entrar embarcaciones extranjeras (art. 9).",
+      "Las naves recreativas extranjeras tramitan permisos de navegación según el D. Leg. 1147 y el D.S. 015-2014-DE (art. 11)."
+    ],
+    plazosSanciones: [
+      "El reglamento no fija multas ni plazos propios.",
+      "Sancionan, cada uno en su ámbito: DICAPI, PRODUCE, Cultura, SUNAT, Migraciones y SERNANP; en turismo, los gobiernos regionales (art. 12).",
+      "PRODUCE aprobará por resolución ministerial los lineamientos de captura y liberación (4.ª disposición complementaria final), sin plazo fijado.",
+      "IMARPE recomendará medidas de manejo, como límites de captura o restricciones temporales o espaciales (3.ª disposición complementaria final)."
+    ],
+    porQueImporta: "Abre la puerta a más torneos y eventos en el mar, ríos y lagos. Lo clave para el ambiente es que la pesca deportiva queda atada a la captura y liberación y a la ciencia del IMARPE, pero las reglas concretas (lineamientos de PRODUCE y del SERNANP) todavía no existen.",
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582737-3" }],
+    relacionadas: [],
+    pendientes: [
+      "Confirmar el texto exacto de cada artículo contra el PDF oficial.",
+      "Seguir la publicación de los lineamientos de captura y liberación de PRODUCE.",
+      "Confirmar si el tema más adecuado es Agua u Olas y rompientes."
+    ],
+    revisada: false
+  },
+  {
+    id: "or-061-2026-huanuco-totoral",
+    titulo: "Ordenanza Regional 061-2026-GRH-CR: reduce el área del humedal El Totoral (Huánuco)",
+    tipo: "Ordenanza regional",
+    numero: "061-2026-GRH-CR",
+    emisor: "Gobierno Regional Huánuco (Consejo Regional)",
+    publicada: "11 de diciembre de 2026 (aprobada el 27-11-2026, promulgada el 8-12-2026)",
+    tema: "agua",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582624-1",
+    ultimaRevision: "12-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["humedal", "El Totoral", "Huánuco", "Colpa Baja", "área de conservación", "faja marginal", "ANA", "Ordenanza 058-2016-GRHCO"],
+    sumilla: "Modifica la ordenanza de 2016 que declaró de prioridad e interés regional la recuperación y conservación del humedal El Totoral (sector Huachog, Colpa Baja, Huánuco). El área pasa de unas 9.37 hectáreas a 0.88 hectáreas de humedal más 0.65 hectáreas de faja marginal, declaradas como \"área en estudio\".",
+    aQuienAfecta: [
+      { quien: "Vecinos del Centro Poblado de Colpa Baja (Huánuco)", como: "El humedal protegido junto a su comunidad se reduce." },
+      { quien: "Gerencia Regional de Recursos Naturales y Gestión Ambiental", como: "Debe impulsar la recuperación, conservación y manejo sostenible del humedal." },
+      { quien: "Proyectos de obra en la zona", como: "La ordenanza menciona al Programa Nacional de Saneamiento Urbano (Vivienda) entre las entidades involucradas." }
+    ],
+    queObliga: [
+      "Fija la nueva extensión: 0.88 ha (8,800 m²) de ecosistema de humedal y 0.65 ha (6,500 m²) de faja marginal, como área en estudio (art. 1).",
+      "Mantiene vigente todo lo demás de la Ordenanza 058-2016-GRHCO que no se oponga (art. 2).",
+      "Encarga a la Gerencia de Recursos Naturales impulsar acciones de recuperación, conservación y manejo sostenible del humedal (art. 3).",
+      "Rige desde el día siguiente de su publicación (art. 5)."
+    ],
+    plazosSanciones: [
+      "La ordenanza no fija plazos ni sanciones.",
+      "Antes (2016): 9 ha con 3,673 m² y 1,857.58 m de perímetro."
+    ],
+    porQueImporta: "Es una reducción de más del 80 % del área declarada en 2016. Los humedales andinos regulan agua y albergan aves; conviene entender por qué se redujo y si el MINAM y la ANA validaron el cambio.",
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582624-1" }],
+    relacionadas: [],
+    pendientes: [
+      "Confirmar en el texto oficial el motivo de la reducción (considerandos) y el rol del PNSU.",
+      "Confirmar si el MINAM y la ANA validaron la nueva delimitación.",
+      "Revisar las cifras de área contra el PDF oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "rpe-132-2026-sanipes",
+    titulo: "SANIPES actualiza la lista de enfermedades de peces, moluscos y otros recursos hidrobiológicos",
+    tipo: "Resolución de presidencia ejecutiva",
+    numero: "000132-2026-SANIPES/PE",
+    emisor: "Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (SANIPES)",
+    publicada: "11 de diciembre de 2026 (emitida el 10-12-2026)",
+    tema: "agua",
+    sector: "produce",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582701-1",
+    ultimaRevision: "12-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["acuicultura", "sanidad acuícola", "enfermedades", "especies susceptibles", "OMSA", "D.S. 027-2021-PRODUCE"],
+    sumilla: "Actualiza la lista oficial de enfermedades infecciosas y especies susceptibles de los recursos hidrobiológicos, prevista en el Reglamento de Sanidad (D.S. 027-2021-PRODUCE). Reemplaza la lista de diciembre de 2025.",
+    aQuienAfecta: [
+      { quien: "Acuicultores (AREL, AMYPE, AMYGE)", como: "Deben observar la lista actualizada." },
+      { quien: "Laboratorios de diagnóstico", como: "Deben tomarla como referencia." },
+      { quien: "Operadores de poblamiento, repoblamiento y comercio (incluye peces ornamentales)", como: "Deben observar la lista." }
+    ],
+    queObliga: [
+      "Aprueba la lista actualizada, que va como anexo (art. 1).",
+      "Es de observancia para SANIPES, acuicultores, laboratorios y operadores vinculados a recursos hidrobiológicos (art. 2).",
+      "Son especies susceptibles las afectadas por las enfermedades de la lista, las del Manual de la OMSA y las que se consideren por evidencia científica con enfoque precautorio (art. 3).",
+      "Deja sin efecto la RPE 138-2025-SANIPES/PE (art. 5)."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos ni sanciones; las obligaciones de notificación están en el Reglamento de Sanidad (D.S. 027-2021-PRODUCE)."
+    ],
+    porQueImporta: "Detectar a tiempo enfermedades en la acuicultura evita brotes que pasen a poblaciones silvestres y ríos.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582701-1" },
+      { texto: "Anexo publicado en el portal de SANIPES", url: "https://www.sanipes.gob.pe" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Revisar el anexo (lista de enfermedades) en el portal de SANIPES.",
+      "Confirmar las obligaciones de notificación en el D.S. 027-2021-PRODUCE."
+    ],
+    revisada: false
+  },
+  {
+    id: "acuerdo-ceela-fase2",
+    titulo: "Acuerdo Perú-Suiza CEELA Fase 2: eficiencia energética en edificios",
+    tipo: "Tratado / acuerdo internacional",
+    numero: "Ratificado por D.S. 046-2026-RE",
+    emisor: "Ministerio de Relaciones Exteriores y Confederación Suiza (COSUDE)",
+    publicada: "11 de diciembre de 2026 (texto y aviso de entrada en vigor)",
+    tema: "clima",
+    sector: "rree",
+    estado: "Por entrar en vigor",
+    plazo: "2026-12-23",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2582526-1",
+    ultimaRevision: "12-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["eficiencia energética", "edificios", "CO2", "COSUDE", "Suiza", "vivienda social", "confort térmico", "MINAM", "VIVIENDA", "MINEM"],
+    sumilla: "Acuerdo de cooperación con Suiza para reducir emisiones de CO2 en la construcción y mejorar el confort de los edificios, sobre todo en zonas cálidas. Suiza aporta hasta 1,240,342 francos suizos para Perú; VIVIENDA, MINEM y MINAM aportan en especie. Entra en vigor el 23 de diciembre de 2026.",
+    aQuienAfecta: [
+      { quien: "VIVIENDA, MINEM y MINAM", como: "Son contrapartes técnicas: designan representantes y dan aportes en especie." },
+      { quien: "APCI", como: "Vela por el cumplimiento del acuerdo." },
+      { quien: "Sector construcción y vivienda social", como: "El proyecto busca mejorar normas e incentivos de eficiencia energética." }
+    ],
+    queObliga: [
+      "Objetivos: diseño integrado (incluye adaptar la certificación Minergie Barrio), fortalecer capacidades con enfoque de género, y mejorar el marco regulatorio e incentivos, con énfasis en vivienda social.",
+      "Suiza aporta CHF 5,060,000 para todo el proyecto regional (Colombia, Ecuador, México y Perú), de los cuales hasta CHF 1,240,342 son para Perú.",
+      "Aportes en especie de Perú: VIVIENDA S/ 246,000.00; MINEM S/ 75,600.00; MINAM S/ 140,349.13.",
+      "Lo ejecuta un consorcio (Ernst Basler und Partner, Colbun y Carbon Trust); APCI vela por su cumplimiento."
+    ],
+    plazosSanciones: [
+      "Entrada en vigor: 23-12-2026 (aviso de entrada en vigor; ratificado por D.S. 046-2026-RE del 14-11-2026).",
+      "No tiene plazo fijo: rige hasta que ambas partes cumplan sus obligaciones.",
+      "Cualquier parte puede denunciarlo con 60 días de preaviso.",
+      "No contiene sanciones."
+    ],
+    porQueImporta: "Los edificios consumen mucha energía. Este acuerdo puede traducirse en nuevas normas o incentivos de construcción sostenible en el Perú, sobre todo para vivienda social.",
+    fuentes: [
+      { texto: "Texto del acuerdo en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582526-1" },
+      { texto: "Aviso de entrada en vigor en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582521-1" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "La cifra del MINAM aparece escrita de forma inconsistente en el texto (S/ 140,349.13 vs. \"130/100\" en letras): confirmar en el PDF.",
+      "Confirmar la fecha de suscripción (14-08-2025) y los montos contra el PDF oficial."
+    ],
+    revisada: false
   }
 ];
