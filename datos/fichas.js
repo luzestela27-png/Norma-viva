@@ -391,5 +391,48 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rd-0232-2026-minem-dgaah",
+    titulo: "RD 0232-2026-MINEM/DGAAH: metodología para liberar la garantía de los planes de abandono en hidrocarburos",
+    tipo: "Resolución Directoral",
+    numero: "0232-2026-MINEM/DGAAH",
+    emisor: "Dirección General de Asuntos Ambientales de Hidrocarburos (MINEM)",
+    publicada: "12 de diciembre de 2026 (emitida el 3 de diciembre de 2026)",
+    tema: "eia",
+    sector: "minem",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583115-1",
+    ultimaRevision: "13-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["hidrocarburos", "plan de abandono", "garantía", "carta fianza", "DGAAH", "OEFA", "D.S. 039-2014-EM"],
+    sumilla: "Cuando una empresa petrolera o gasífera cierra sus instalaciones, debe ejecutar un plan de abandono y dejar una garantía (por ejemplo, una carta fianza) para asegurar que lo cumpla. Esta resolución aprueba la metodología con la que el MINEM calculará qué porcentaje de esa garantía puede devolver, según lo que la fiscalización ambiental compruebe que se hizo.",
+    aQuienAfecta: [
+      { quien: "Empresas de hidrocarburos con planes de abandono", como: "Su garantía se liberará según el porcentaje que resulte de esta metodología, incluidas las solicitudes que ya estaban en trámite." },
+      { quien: "MINEM (DGAAH)", como: "Es la autoridad que aplica la metodología y decide la liberación." },
+      { quien: "OEFA", como: "Su informe de fiscalización es la base para aplicar la metodología." },
+      { quien: "Comunidades cerca de pozos, ductos o plantas en cierre", como: "La garantía es lo que respalda que el sitio quede limpio; liberarla antes de tiempo reduciría ese respaldo." }
+    ],
+    queObliga: [
+      "Aprueba la metodología para determinar el porcentaje de liberación de la Garantía de Seriedad de Cumplimiento de los Planes de Abandono; va como anexo de la resolución (art. 1).",
+      "La DGAAH, como Autoridad Ambiental Competente, aplica la metodología según el numeral 100.5 del art. 100 del D.S. 039-2014-EM, previo informe de la autoridad de fiscalización ambiental (art. 2).",
+      "Las solicitudes de liberación que estaban en trámite se resolverán con esta metodología, sobre la base del informe de fiscalización (art. 3).",
+      "La resolución, su anexo y el informe que la sustenta se publican en El Peruano y en www.gob.pe/minem (art. 4)."
+    ],
+    plazosSanciones: [
+      "La resolución no fija sanciones.",
+      "No fija plazos para las empresas. Según el informe citado en sus considerandos, la metodología no crea ni modifica obligaciones ni procedimientos para los administrados."
+    ],
+    porQueImporta: "El abandono de lotes y ductos de hidrocarburos deja pasivos ambientales si no se hace bien. La forma de calcular cuánto de la garantía se devuelve define cuánto respaldo económico queda mientras el sitio no esté remediado.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583115-1" },
+      { texto: "Resoluciones de la DGAAH en gob.pe (para el anexo y el informe)", url: "https://www.gob.pe/institucion/minem/colecciones/34410-resoluciones-de-la-dgaah" }
+    ],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Revisar el anexo con la metodología (criterios y porcentajes): no se pudo leer en esta revisión.",
+      "Confirmar la fecha de entrada en vigencia: el texto leído no la indica expresamente.",
+      "El texto se leyó mediante un resumen automático; comparar la redacción de cada artículo con el original."
+    ],
+    revisada: false
   }
 ];
