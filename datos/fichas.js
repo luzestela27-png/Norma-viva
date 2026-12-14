@@ -391,5 +391,50 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rj-0299-2026-ana",
+    titulo: "RJ 0299-2026-ANA: la ANA pide comentarios a su nuevo reglamento de trámites para derechos de uso de agua y autorizaciones de obras",
+    tipo: "Resolución Jefatural",
+    numero: "0299-2026-ANA",
+    emisor: "Autoridad Nacional del Agua (ANA)",
+    publicada: "13 de diciembre de 2026 (firmada el 11 de diciembre de 2026)",
+    tema: "agua",
+    sector: "midagri",
+    estado: "En consulta pública",
+    plazo: "2026-12-28",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583208-1",
+    ultimaRevision: "14-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["ANA", "derechos de uso de agua", "licencia de agua", "autorización de obras", "infraestructura hidráulica", "consulta pública", "Ley 29338", "D.S. 001-2010-AG"],
+    sumilla: "La Autoridad Nacional del Agua publicó un proyecto de reglamento que ordena los trámites para obtener derechos de uso de agua y permisos para construir obras en ríos, lagunas y otros bienes asociados al agua, o en la infraestructura hidráulica pública. Todavía no está vigente: cualquier persona puede enviar comentarios durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Quienes usan agua o piden una licencia", como: "Empresas, agricultores, juntas de usuarios, EPS y otros usuarios tramitarían sus derechos de uso de agua con las nuevas reglas." },
+      { quien: "Quienes construyen obras en cauces o en infraestructura hidráulica", como: "Las autorizaciones de ejecución de obras en bienes asociados al agua seguirían este procedimiento." },
+      { quien: "Ciudadanía, comunidades y organizaciones", como: "Pueden enviar observaciones al proyecto hasta que venza el plazo." },
+      { quien: "ANA (Dirección de Administración de Recursos Hídricos)", como: "Recibe y sistematiza los aportes antes de aprobar la versión final." }
+    ],
+    queObliga: [
+      "Ordena publicar en el portal de la ANA (www.gob.pe/ana), el mismo día, el proyecto de resolución que aprobaría el reglamento, con su fórmula normativa y anexos (art. 1).",
+      "Abre un plazo de 15 días calendario, desde el día siguiente a la publicación, para enviar observaciones, comentarios o aportes por correo electrónico o por mesa de partes de la sede central de la ANA (Calle Diecisiete 355, Urb. El Palomar, San Isidro, Lima), con el formato de aportes adjunto (art. 2).",
+      "Encarga a la Dirección de Administración de Recursos Hídricos recibir, procesar y sistematizar los aportes (art. 3).",
+      "Según los considerandos, el proyecto busca estandarizar el trámite digital, precisar la evaluación de fondo, simplificar la publicidad y la verificación de campo, y complementar el Reglamento de la Ley de Recursos Hídricos (D.S. 001-2010-AG)."
+    ],
+    plazosSanciones: [
+      "Comentarios: 15 días calendario contados desde el 14-12-2026; vencería el 28-12-2026 (cálculo propio, confirmar).",
+      "La resolución no fija sanciones: solo abre la consulta pública. Las obligaciones nuevas recién existirían cuando la ANA apruebe el reglamento final."
+    ],
+    porQueImporta: "Las licencias de agua y los permisos de obras en ríos definen quién puede usar el agua y cómo se intervienen los cauces. Es una oportunidad concreta para que usuarios, comunidades y organizaciones opinen antes de que las reglas queden fijas.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583208-1" },
+      { texto: "Portal de la ANA (proyecto de reglamento y formato de aportes)", url: "https://www.gob.pe/ana" }
+    ],
+    relacionadas: ["ley-29338"],
+    pendientes: [
+      "Confirmar el correo para enviar comentarios en el texto oficial (la lectura automática dio una dirección con \"ñ\", poco común en correos).",
+      "Leer el proyecto de reglamento en el portal de la ANA: no se revisó su contenido (plazos de los trámites, requisitos, si deroga normas vigentes).",
+      "Confirmar la fecha exacta en que vence la consulta (cálculo propio: 28-12-2026).",
+      "El texto se leyó mediante un resumen automático; comparar la redacción de cada artículo con el original."
+    ],
+    revisada: false
   }
 ];
