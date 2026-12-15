@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  regional: "Gobiernos regionales"
 };
 
 window.FICHAS = [
@@ -391,5 +392,43 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rgr-221-2026-grll-gremh",
+    titulo: "La Libertad publica 11 nuevas concesiones mineras (julio a setiembre de 2026)",
+    tipo: "Resolución gerencial regional",
+    numero: "000221-2026-GRLL-GGR-GREMH",
+    emisor: "Gobierno Regional La Libertad · Gerencia Regional de Energía, Minas e Hidrocarburos",
+    publicada: "14 de diciembre de 2026 (firmada el 4-11-2026)",
+    tema: "mineria",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583029-1",
+    ultimaRevision: "15-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["concesiones mineras", "La Libertad", "gobierno regional", "títulos mineros", "pequeña minería", "transparencia"],
+    sumilla: "El Gobierno Regional La Libertad hace pública la lista de 11 concesiones mineras cuyos títulos aprobó entre julio y setiembre de 2026. Para cada una indica el nombre, el código, el titular, la resolución que la otorgó y las coordenadas de sus vértices. Sirve para saber dónde se otorgaron nuevos derechos mineros en la región.",
+    aQuienAfecta: [
+      { quien: "Titulares de las 11 concesiones", como: "Su título queda publicado oficialmente en El Peruano." },
+      { quien: "Comunidades y propietarios en La Libertad", como: "Pueden revisar las coordenadas para saber si una concesión nueva se superpone con sus tierras o fuentes de agua." },
+      { quien: "Autoridades y fiscalizadores ambientales", como: "Tienen la ubicación oficial de los nuevos derechos mineros de la región." }
+    ],
+    queObliga: [
+      "Ordena publicar en El Peruano la relación de concesiones mineras con títulos aprobados en julio, agosto y setiembre de 2026, según el anexo (artículo único).",
+      "La publicación cumple el art. 124 del TUO de la Ley General de Minería (D.S. 014-92-EM), que exige publicar cada mes los títulos aprobados el mes anterior, y el art. 38 del Reglamento de Procedimientos Mineros (D.S. 020-2020-EM).",
+      "El anexo lista 2 concesiones de julio, 1 de agosto y 8 de setiembre, con coordenadas UTM (zonas 17 y 18).",
+      "Ojo: una concesión minera no autoriza por sí sola a explotar; antes se necesitan, entre otros, el instrumento de gestión ambiental aprobado y la autorización de inicio de actividades."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos ni sanciones.",
+      "La publicación llega en diciembre por títulos de julio a setiembre, aunque el art. 124 del TUO pide publicar cada mes."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583029-1" }],
+    relacionadas: [],
+    pendientes: [
+      "Confirmar en qué provincias y distritos están las 11 concesiones (la norma solo da coordenadas).",
+      "Confirmar si la publicación abre algún plazo para que terceros cuestionen los títulos (la norma no lo menciona).",
+      "La frase 'una concesión no autoriza por sí sola a explotar' viene de la Ley General de Minería, no de esta resolución: verificar el artículo exacto."
+    ],
+    revisada: false
   }
 ];
