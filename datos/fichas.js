@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  vivienda: "Vivienda, Construcción y Saneamiento"
 };
 
 window.FICHAS = [
@@ -391,5 +392,45 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "dleg-1758",
+    titulo: "D. Leg. 1758: agua potable y saneamiento para viviendas sociales de familias afectadas por El Niño",
+    tipo: "Decreto Legislativo",
+    numero: "1758",
+    emisor: "Poder Ejecutivo (Ministerio de Vivienda, Construcción y Saneamiento)",
+    publicada: "15 de diciembre de 2026",
+    tema: "agua",
+    sector: "vivienda",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583679-4",
+    ultimaRevision: "16-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["agua potable", "saneamiento", "D. Leg. 1280", "Fenómeno El Niño", "vivienda de interés social", "PRAS", "gobiernos regionales"],
+    sumilla: "Modifica la Ley del Servicio Universal de Agua Potable y Saneamiento (D. Leg. 1280) para que los proyectos de vivienda social destinados a familias afectadas por El Niño puedan conseguir agua y desagüe aunque la red todavía no alcance: permite soluciones alternativas, temporales o definitivas, y pide a los gobiernos regionales priorizar esos terrenos en sus planes de saneamiento.",
+    aQuienAfecta: [
+      { quien: "Promotores de proyectos de vivienda de interés social (VIS)", como: "Pueden proponer y construir soluciones alternativas de agua y saneamiento cuando su factibilidad está condicionada." },
+      { quien: "Empresas prestadoras de agua y saneamiento", como: "Evalúan y autorizan esas soluciones alternativas." },
+      { quien: "Gobiernos regionales", como: "Deben priorizar los terrenos VIS en sus Planes Regionales de Agua Potable y Saneamiento (PRAS)." },
+      { quien: "Familias directamente afectadas por El Niño", como: "Son las únicas beneficiarias de estas medidas." }
+    ],
+    queObliga: [
+      "Los gobiernos regionales deben incorporar y priorizar en sus PRAS los terrenos de vivienda de interés social para la población afectada por El Niño; esto no aprueba la habilitación urbana ni asigna financiamiento automático (art. 3, modifica el párrafo 4.3 del art. 4 del D. Leg. 1280).",
+      "Quien tenga un certificado de factibilidad condicionado puede proponer e implementar soluciones alternativas con infraestructura temporal y definitiva (art. 4, incorpora el párrafo 21.6 al art. 21 del D. Leg. 1280).",
+      "El prestador del servicio evalúa y autoriza la solución alternativa, que se incorpora al certificado de factibilidad (art. 4, párrafo 21.6, numerales 1 y 2).",
+      "Las soluciones alternativas no eximen de autorizaciones ni de cumplir los requisitos de calidad, continuidad, seguridad sanitaria, protección ambiental y sostenibilidad (art. 4, párrafo 21.6, numeral 3).",
+      "Vivienda debe adecuar el reglamento del D. Leg. 1280 (DS 009-2024-VIVIENDA) y el Reglamento Nacional de Edificaciones (Disposición Complementaria Final Única)."
+    ],
+    plazosSanciones: [
+      "30 días calendario para adecuar el reglamento del D. Leg. 1280, y 90 días calendario para adecuar el Reglamento Nacional de Edificaciones, contados desde la entrada en vigor (Disposición Complementaria Final Única).",
+      "La norma no establece sanciones propias."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583679-4" }],
+    relacionadas: ["ley-29338"],
+    pendientes: [
+      "Fecha de entrada en vigor: el texto revisado no la indica (si rige desde el 16-12-2026, los plazos vencerían en enero y marzo de 2027).",
+      "Qué parte exacta del párrafo 4.3 del D. Leg. 1280 es nueva (el texto reproduce también el numeral 1).",
+      "Confirmar si conviene incluirla: es más de vivienda y saneamiento que de protección ambiental."
+    ],
+    revisada: false
   }
 ];
