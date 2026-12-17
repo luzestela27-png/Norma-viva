@@ -391,5 +391,44 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+    },
+  {
+    id: "rm-390-2026-minam",
+    titulo: "R. M. D000390-2026-MINAM: crea la iniciativa \"Naturaleza, Clima y Empresa\"",
+    tipo: "Resolución Ministerial",
+    numero: "D000390-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "15 de diciembre de 2026 (edición extraordinaria)",
+    tema: "clima",
+    sector: "minam",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/EX/2583816-1",
+    ultimaRevision: "17-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Naturaleza, Clima y Empresa", "sector privado", "biodiversidad", "acción climática", "restauración", "inversión sostenible", "financiamiento ambiental", "DGEFA"],
+    sumilla: "El MINAM crea \"Naturaleza, Clima y Empresa\", un espacio para trabajar con las empresas en biodiversidad, acción climática, restauración de la naturaleza e inversión sostenible. Busca que las empresas usen la información y herramientas del sector ambiental para manejar sus riesgos de clima y naturaleza. La participación de las empresas es voluntaria y no reemplaza ninguna obligación ambiental.",
+    aQuienAfecta: [
+      { quien: "Empresas privadas", como: "Pueden participar de forma voluntaria; participar no les da derechos, beneficios ni reconocimiento de cumplimiento ambiental." },
+      { quien: "Dirección General de Economía y Financiamiento Ambiental (DGEFA) del MINAM", como: "Implementa la iniciativa a través de su Dirección de Financiamiento Ambiental y aprueba los planes de trabajo anuales." },
+      { quien: "Otras unidades del MINAM y organismos adscritos", como: "Coordinan y dan conformidad a los planes anuales cuando participan." }
+    ],
+    queObliga: [
+      "Crea la iniciativa con cuatro objetivos: identificar oportunidades de colaboración público-privada, conectar las necesidades de información de las empresas con los datos del sector ambiental, hacer útiles las herramientas del sector para la gestión de riesgos de clima y naturaleza, e identificar incentivos y barreras para la participación privada (art. 1).",
+      "La Dirección de Financiamiento Ambiental de la DGEFA elabora planes de trabajo anuales, en coordinación con las unidades del MINAM y, si corresponde, sus organismos adscritos (art. 2.1).",
+      "Cada plan anual lo aprueba la DGEFA, con la conformidad de las unidades participantes (art. 2.2).",
+      "La participación privada es voluntaria y colaborativa; no reemplaza las obligaciones ambientales o sectoriales vigentes ni otorga por sí misma derechos, beneficios o reconocimiento de cumplimiento ambiental (art. 2.3).",
+      "Se financia con el presupuesto de las unidades participantes del MINAM, sin demandar recursos adicionales al Tesoro Público (art. 3)."
+    ],
+    plazosSanciones: [
+      "No fija plazos concretos; solo pide planes de trabajo anuales (art. 2.1).",
+      "La norma no establece sanciones: la participación de las empresas es voluntaria (art. 2.3)."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano (edición extraordinaria)", url: "https://busquedas.elperuano.pe/dispositivo/EX/2583816-1" }],
+    relacionadas: [],
+    pendientes: [
+      "Fecha de entrada en vigor: el texto revisado no la indica (se asume desde su publicación, 15-12-2026).",
+      "No se encontraron anexos ni el primer plan de trabajo anual; revisar si el MINAM los publica en gob.pe/minam.",
+      "Confirmar si conviene incluirla: no crea obligaciones nuevas para las empresas."
+    ],
+    revisada: false
   }
 ];
