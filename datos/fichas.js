@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  sernanp: "Áreas Naturales Protegidas (SERNANP)"
 };
 
 window.FICHAS = [
@@ -391,5 +392,94 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rm-392-2026-minam",
+    titulo: "Proyecto del MINAM: cambia qué proyectos de residuos sólidos necesitan certificación ambiental (SEIA)",
+    tipo: "Resolución ministerial (prepublicación de proyecto)",
+    numero: "D000392-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "17-12-2026",
+    tema: "residuos",
+    sector: "minam",
+    estado: "En consulta pública",
+    plazo: "2027-01-01",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2584468-1",
+    ultimaRevision: "18-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["SEIA", "listado de inclusión", "residuos sólidos", "certificación ambiental", "consulta pública", "RM 157-2011-MINAM"],
+    sumilla: "El MINAM publica, para recibir comentarios, un proyecto que modifica la lista oficial de proyectos de inversión que deben pasar por el Sistema Nacional de Evaluación del Impacto Ambiental (SEIA), en la parte de proyectos de residuos sólidos del sector Ambiente. Todavía no es obligatorio: es un borrador abierto a opiniones durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Empresas y municipios con proyectos de residuos sólidos", como: "El cambio puede definir si sus rellenos sanitarios, plantas u otras infraestructuras de residuos necesitan certificación ambiental antes de construirse." },
+      { quien: "Consultoras ambientales", como: "Preparan los estudios ambientales que exigiría el nuevo listado." },
+      { quien: "Ciudadanía y organizaciones", como: "Pueden enviar comentarios al MINAM mientras dure la consulta." }
+    ],
+    queObliga: [
+      "Dispone publicar el proyecto que modifica la Primera Actualización del Listado de Inclusión de los Proyectos de Inversión sujetos al SEIA (aprobada por RM 157-2011-MINAM), en lo referido a proyectos de residuos sólidos del sector Ambiente (artículo por confirmar).",
+      "Abre un plazo de 15 días calendario, desde el día siguiente a la publicación, para enviar comentarios, aportes u opiniones (artículo por confirmar).",
+      "Los comentarios se envían por escrito a la sede del MINAM (Av. Antonio Miroquesada 425, primer piso, Magdalena del Mar, Lima) o al correo seia@minam.gob.pe (artículo por confirmar).",
+      "La Dirección General de Políticas e Instrumentos de Gestión Ambiental recibe, sistematiza y analiza los comentarios (artículo por confirmar)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para comentarios, contados desde el día siguiente a la publicación (17-12-2026): vencería el 01-01-2027 (cálculo propio, confirmar).",
+      "La norma no fija sanciones: es la prepublicación de un proyecto."
+    ],
+    porQueImporta: "El listado de inclusión decide qué proyectos necesitan un estudio de impacto ambiental antes de ejecutarse. Si un tipo de proyecto de residuos sale o entra de la lista, cambia el nivel de control ambiental sobre rellenos sanitarios y plantas de tratamiento cercanos a las comunidades.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano (RM D000392-2026-MINAM)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2584468-1" },
+      { texto: "El Peruano: Minam recibe comentarios sobre proyecto que modifica reglas de evaluación ambiental para residuos sólidos", url: "https://elperuano.pe/noticia/311332-minam-recibe-comentarios-sobre-proyecto-que-modifica-reglas-de-evaluacion-ambiental-para-residuos-solidos" },
+      { texto: "Andina: normas legales más importantes del 17-12-2026", url: "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-jueves-17-diciembre-2026-1104089.aspx" }
+    ],
+    relacionadas: ["ley-27446", "dleg-1278"],
+    pendientes: [
+      "No se pudo abrir el texto oficial (El Peruano pidió un CAPTCHA): confirmar números de artículo.",
+      "Qué proyectos de residuos sólidos entran, salen o cambian en el listado (detalle del anexo).",
+      "Fecha exacta de cierre de la consulta (cálculo: 01-01-2027).",
+      "Si los comentarios también pueden enviarse por la sede digital del MINAM (lo menciona Andina)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rpe-213-2026-sernanp",
+    titulo: "Proyecto del SERNANP: nuevas reglas para los contratos de administración de áreas naturales protegidas",
+    tipo: "Resolución de presidencia ejecutiva (prepublicación de proyecto)",
+    numero: "000213-2026-SERNANP/PE",
+    emisor: "Servicio Nacional de Áreas Naturales Protegidas (SERNANP)",
+    publicada: "17-12-2026",
+    tema: "bosques",
+    sector: "sernanp",
+    estado: "En consulta pública",
+    plazo: "2027-01-01",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583798-1",
+    ultimaRevision: "18-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["áreas naturales protegidas", "ANP", "SINANPE", "contratos de administración", "consulta pública", "SERNANP"],
+    sumilla: "El SERNANP publica, para recibir comentarios, el proyecto de \"Disposiciones Complementarias en materia de Contratos de Administración en Áreas Naturales Protegidas del SINANPE\". Estos contratos permiten que una organización sin fines de lucro u otra entidad asuma parte de la gestión de un área protegida. Todavía es un borrador abierto a opiniones durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Organizaciones que administran o quieren administrar un área protegida", como: "Las nuevas disposiciones fijarían las reglas de sus contratos con el SERNANP." },
+      { quien: "Comunidades y poblaciones dentro o cerca de áreas protegidas", como: "La forma de gestionar el área influye en sus actividades y en su participación." },
+      { quien: "Entidades públicas, privadas y ciudadanía", como: "Pueden enviar comentarios al SERNANP mientras dure la consulta." }
+    ],
+    queObliga: [
+      "Dispone publicar el proyecto de Disposiciones Complementarias en materia de Contratos de Administración en ANP del SINANPE en la sede digital del SERNANP (www.gob.pe/sernanp) (artículo por confirmar).",
+      "Abre un plazo de 15 días calendario para comentarios de entidades públicas, privadas y ciudadanía (artículo por confirmar).",
+      "Los comentarios se envían por escrito a la sede del SERNANP (Calle Diecisiete 355, Urb. El Palomar, San Isidro, Lima) o al correo gobernanza@sernanp.gob.pe (artículo por confirmar).",
+      "La Dirección de Gestión Territorial de Áreas Naturales Protegidas recibe y analiza los comentarios (artículo por confirmar)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para comentarios. Si se cuentan desde el día siguiente a la publicación (17-12-2026), vencería el 01-01-2027 (cálculo propio, confirmar).",
+      "La norma no fija sanciones: es la prepublicación de un proyecto."
+    ],
+    porQueImporta: "Los contratos de administración son una de las principales formas en que la sociedad civil participa en la gestión de las áreas protegidas del Perú. Cambiar sus reglas puede afectar cómo se cuidan y financian estas áreas.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano (RPE 000213-2026-SERNANP/PE)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583798-1" },
+      { texto: "El Peruano: Áreas naturales protegidas, conoce las nuevas reglas propuestas para sus contratos de administración", url: "https://elperuano.pe/noticia/311331-areas-naturales-protegidas-conoce-las-nuevas-reglas-propuestas-para-sus-contratos-de-administracion" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "No se pudo abrir el texto oficial (El Peruano pidió un CAPTCHA): confirmar números de artículo.",
+      "Contenido del proyecto (requisitos, duración de los contratos, obligaciones, supervisión) y qué norma reemplaza o modifica.",
+      "Desde cuándo se cuentan los 15 días y fecha exacta de cierre (cálculo: 01-01-2027).",
+      "Tema: no hay un tema \"Áreas protegidas\" en la lista; se usó \"Bosques\" de forma provisional."
+    ],
+    revisada: false
   }
 ];
