@@ -77,10 +77,21 @@
   }
 
   function textoBusqueda(f) {
-    return norm([f.titulo, f.tipo, f.numero, f.emisor, f.sumilla, TEMAS[f.tema], SECTORES[f.sector], (f.etiquetas || []).join(" ")].join(" "));
+    // También busca dentro del contenido de la ficha, para que "multa" o "comunidades" den resultados.
+    var extra = (f.aQuienAfecta || []).map(function (x) { return x.quien + " " + x.como; })
+      .concat(f.queObliga || [], f.plazosSanciones || [], f.queCambia || [], [f.porQueImporta || ""]);
+    return norm([f.titulo, f.tipo, f.numero, f.emisor, f.sumilla, TEMAS[f.tema], SECTORES[f.sector], (f.etiquetas || []).join(" "), extra.join(" ")].join(" "));
   }
 
+  // Las fichas cuyo título o etiquetas coinciden salen primero.
+  function puntaje(f, palabras) {
+    var t = norm(f.titulo + " " + f.numero + " " + (f.etiquetas || []).join(" "));
+    return palabras.filter(function (p) { return t.indexOf(p) !== -1; }).length;
+  }
+  var limpiar = document.getElementById("limpiar");
+
   function pintar() {
+    limpiar.hidden = !(estado.q || estado.tema !== "todos" || estado.sector !== "todos" || estado.soloRev);
     var palabras = norm(estado.q).split(/\s+/).filter(Boolean);
     var lista = FICHAS.filter(function (f) {
       if (estado.tema !== "todos" && f.tema !== estado.tema) return false;
@@ -89,6 +100,11 @@
       var t = textoBusqueda(f);
       return palabras.every(function (p) { return t.indexOf(p) !== -1; });
     });
+    if (palabras.length) {
+      lista = lista.map(function (f, i) { return { f: f, p: puntaje(f, palabras), i: i }; })
+        .sort(function (a, b) { return b.p - a.p || a.i - b.i; })
+        .map(function (x) { return x.f; });
+    }
     conteo.textContent = lista.length === 1 ? "1 norma encontrada" : lista.length + " normas encontradas";
     if (!lista.length) {
       if (estado.soloRev && !FICHAS.some(function (f) { return f.revisada; })) {
@@ -113,6 +129,16 @@
   document.getElementById("formBuscar").addEventListener("submit", function (e) { e.preventDefault(); estado.q = q.value; pintar(); });
   q.addEventListener("input", function () { estado.q = q.value; pintar(); });
   document.getElementById("soloRev").addEventListener("change", function (e) { estado.soloRev = e.target.checked; pintar(); });
+  limpiar.addEventListener("click", function () {
+    estado = { q: "", tema: "todos", sector: "todos", soloRev: false };
+    q.value = "";
+    document.getElementById("soloRev").checked = false;
+    document.querySelectorAll("#filtroTema button, #filtroSector button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.v === "todos" ? "true" : "false");
+    });
+    pintar();
+    q.focus();
+  });
   pintar();
 
   // ---------- Ficha ----------
@@ -280,6 +306,8 @@
   // ---------- Navegación ----------
   var vInicio = document.getElementById("v-inicio");
   var vFicha = document.getElementById("v-ficha");
+  var vPaginas = document.getElementById("v-paginas");
+  var PAGINAS = { "que-es": "Qué es Norma Viva", "fuentes": "Fuentes", "aviso-legal": "Aviso legal" };
   var cont = document.getElementById("ficha");
   var tituloBase = document.title;
 
@@ -288,6 +316,7 @@
     if (hash.indexOf("ficha/") === 0) {
       var f = porId[hash.slice(6)];
       vInicio.hidden = true;
+      vPaginas.hidden = true;
       vFicha.hidden = false;
       if (f) {
         cont.innerHTML = pintarFicha(f);
@@ -300,6 +329,15 @@
       return;
     }
     vFicha.hidden = true;
+    if (PAGINAS[hash]) {
+      vInicio.hidden = true;
+      vPaginas.hidden = false;
+      vPaginas.querySelectorAll(".pagina").forEach(function (s) { s.hidden = s.id !== hash; });
+      document.title = PAGINAS[hash] + " · Norma Viva";
+      window.scrollTo(0, 0);
+      return;
+    }
+    vPaginas.hidden = true;
     vInicio.hidden = false;
     document.title = tituloBase;
     var destino = hash && document.getElementById(hash);

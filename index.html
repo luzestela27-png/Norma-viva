@@ -21,7 +21,7 @@
     <span>Norma Viva<small>Observatorio de regulación ambiental · Perú</small></span>
   </a>
   <nav class="menu" aria-label="Menú">
-    <a href="#buscar">Buscar normas</a><a href="#mapa">Mapa</a><a href="#acerca">Acerca</a>
+    <a href="#buscar">Buscar normas</a><a href="#mapa">Mapa</a><a href="#que-es">Qué es</a><a href="#fuentes">Fuentes</a>
   </nav>
 </div></header>
 
@@ -60,7 +60,7 @@
       <div class="fila" id="filtroSector" role="group" aria-label="Filtrar por sector"><span>Sector</span></div>
       <label class="note" for="soloRev" style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="soloRev"> Mostrar solo fichas revisadas</label>
     </div>
-    <p class="note conteo" id="conteo" aria-live="polite"></p>
+    <p class="note conteo"><span id="conteo" aria-live="polite"></span> <button type="button" class="linkbtn" id="limpiar" hidden>Quitar búsqueda y filtros</button></p>
     <ul class="results" id="resultados"></ul>
   </div></section>
 
@@ -92,7 +92,67 @@
       <div class="card"><h3>Cómo se hacen las fichas</h3><p>Cada ficha se prepara con ayuda de inteligencia artificial a partir del texto oficial y se revisa a mano. Los datos que faltan confirmar aparecen en naranja.</p></div>
       <div class="card"><h3>No es asesoría legal</h3><p>Las fichas son información general. En caso de duda prevalece el texto publicado en El Peruano. Para un caso concreto, consulta a un abogado o a una organización de defensa ambiental.</p></div>
     </div>
-    <p class="note" style="margin-top:16px">Esta web no usa cuentas, formularios ni cookies de seguimiento, y no guarda datos personales.</p>
+    <p class="note" style="margin-top:16px">Esta web no usa cuentas, formularios ni cookies de seguimiento, y no guarda datos personales. <a href="#que-es">Más sobre Norma Viva</a> · <a href="#fuentes">Fuentes</a> · <a href="#aviso-legal">Aviso legal</a></p>
+  </div></section>
+</div>
+
+<!-- ============ PÁGINAS ============ -->
+<div id="v-paginas" hidden>
+  <section id="que-es" class="pagina" hidden><div class="wrap prosa">
+    <a class="volver" href="#inicio">← Volver al inicio</a>
+    <p class="eyebrow">Qué es</p>
+    <h1>Qué es Norma Viva</h1>
+    <p>Norma Viva es un observatorio gratuito de regulación ambiental en el Perú. Reúne las normas ambientales más importantes y las explica en lenguaje claro: qué dicen, a quién aplican, qué obligan y desde cuándo.</p>
+    <h2>Para quién es</h2>
+    <p>Para comunidades, periodistas, estudiantes, ONG, consultores, pequeñas empresas y cualquier persona que quiera entender una norma sin pagar bases de datos legales.</p>
+    <h2>Qué encuentras</h2>
+    <ul>
+      <li><b>Buscador y filtros</b> por palabra, tema y sector del Estado.</li>
+      <li><b>Fichas</b> con un resumen, a quién afecta, qué obliga, plazos y sanciones, fechas clave y el enlace al texto oficial.</li>
+      <li><b>Mapa</b> que muestra qué normas pesan más en cada región.</li>
+      <li><b>Normas nuevas</b> que se revisan cada día en El Peruano.</li>
+    </ul>
+    <h2>Cómo se hacen las fichas</h2>
+    <p>Cada ficha se prepara con ayuda de inteligencia artificial a partir del texto oficial. Luego se revisa a mano. Las fichas revisadas llevan el sello «Revisada»; las demás muestran un aviso y los datos por confirmar aparecen en naranja.</p>
+    <h2>Quién está detrás</h2>
+    <p>Es un proyecto personal, sin fines de lucro y sin publicidad. No depende de ninguna empresa ni entidad del Estado.</p>
+  </div></section>
+
+  <section id="fuentes" class="pagina" hidden><div class="wrap prosa">
+    <a class="volver" href="#inicio">← Volver al inicio</a>
+    <p class="eyebrow">Fuentes</p>
+    <h1>De dónde sale la información</h1>
+    <p>Norma Viva solo usa fuentes públicas. Cada ficha enlaza al texto oficial de la norma.</p>
+    <h2>Fuentes oficiales</h2>
+    <ul>
+      <li><a href="https://diariooficial.elperuano.pe/normas" target="_blank" rel="noopener">Diario Oficial El Peruano</a>: donde se publican todas las normas. En caso de duda, prevalece este texto.</li>
+      <li><a href="https://sinia.minam.gob.pe/normas" target="_blank" rel="noopener">SINIA, Ministerio del Ambiente</a>: compendio de normas ambientales.</li>
+      <li><a href="https://www.leyes.congreso.gob.pe/" target="_blank" rel="noopener">Archivo de leyes del Congreso</a>: textos de leyes y textos actualizados.</li>
+      <li><a href="https://www.gob.pe/" target="_blank" rel="noopener">gob.pe</a>: normas publicadas por cada ministerio y entidad.</li>
+    </ul>
+    <h2>Fuentes de contexto</h2>
+    <p>Para explicar por qué importa una norma, algunas fichas citan noticias de medios públicos o de organizaciones ambientales. Se indican siempre en la sección «Fuentes» de la ficha.</p>
+    <h2>Cómo se actualiza</h2>
+    <p>Cada día se revisan las normas publicadas en El Peruano y se preparan fichas de las que tratan temas ambientales. Cada ficha muestra la fecha de su última revisión.</p>
+    <p class="note">¿Encontraste un error o falta una norma? Cuéntanos y lo corregimos.</p>
+  </div></section>
+
+  <section id="aviso-legal" class="pagina" hidden><div class="wrap prosa">
+    <a class="volver" href="#inicio">← Volver al inicio</a>
+    <p class="eyebrow">Aviso legal</p>
+    <h1>Aviso legal</h1>
+    <h2>No es asesoría legal</h2>
+    <p>La información de Norma Viva es general y educativa. No reemplaza la lectura del texto oficial ni la opinión de un abogado. Para un caso concreto, consulta a un profesional o a una organización de defensa ambiental.</p>
+    <h2>Prevalece el texto oficial</h2>
+    <p>Las fichas resumen normas publicadas en el Diario Oficial El Peruano. Si hay diferencias entre una ficha y la norma, prevalece siempre el texto oficial.</p>
+    <h2>Uso de inteligencia artificial</h2>
+    <p>Las fichas se preparan con ayuda de inteligencia artificial y pueden contener errores. Las que todavía no tienen revisión completa lo indican con un aviso.</p>
+    <h2>Datos personales</h2>
+    <p>Esta web no tiene cuentas, formularios ni cookies de seguimiento, y no recoge datos personales de quienes la visitan.</p>
+    <h2>Enlaces a otras webs</h2>
+    <p>Los enlaces llevan a páginas oficiales o de terceros. Norma Viva no controla su contenido ni su disponibilidad.</p>
+    <h2>Uso del contenido</h2>
+    <p>Puedes compartir y citar las fichas mencionando a Norma Viva. Las normas legales son de dominio público.</p>
   </div></section>
 </div>
 
@@ -100,7 +160,7 @@
 <section id="v-ficha" hidden><div class="wrap" id="ficha"></div></section>
 </main>
 
-<footer><div class="wrap"><span>Norma Viva · Proyecto sin fines de lucro · Información general, no asesoría legal</span><span class="mono">Beta · dic. 2026</span></div></footer>
+<footer><div class="wrap"><span>Norma Viva · Proyecto sin fines de lucro · Información general, no asesoría legal</span><span class="pie-links"><a href="#que-es">Qué es</a> · <a href="#fuentes">Fuentes</a> · <a href="#aviso-legal">Aviso legal</a></span><span class="mono">Beta · dic. 2026</span></div></footer>
 
 <script src="datos/fichas.js"></script>
 <script src="datos/mapa-peru.js"></script>
