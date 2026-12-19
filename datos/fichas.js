@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  sunass: "Servicios de Saneamiento (SUNASS)"
 };
 
 window.FICHAS = [
@@ -391,5 +392,86 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "sunass-052-2026-el-nino",
+    titulo: "SUNASS 052-2026: reglas extraordinarias de tarifas de agua y saneamiento por El Niño",
+    tipo: "Resolución de Consejo Directivo",
+    numero: "052-2026-SUNASS-CD",
+    emisor: "Superintendencia Nacional de Servicios de Saneamiento (SUNASS)",
+    publicada: "18 de diciembre de 2026",
+    tema: "agua",
+    sector: "sunass",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2584863-1",
+    ultimaRevision: "19-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["agua potable", "saneamiento", "tarifas", "El Niño", "emergencia", "SUNASS", "Tumbes"],
+    sumilla: "Por la emergencia del Fenómeno El Niño 2026-2027, la SUNASS da más tiempo y flexibilidad a las empresas de agua y saneamiento afectadas: pueden pedir más tarde la revisión de sus tarifas, suspender alzas de tarifa pendientes durante la emergencia y pedir que se cambien sus metas e inversiones.",
+    aQuienAfecta: [
+      { quien: "Empresas prestadoras de agua potable y saneamiento (incluida la Unidad Ejecutora 002 Servicios de Saneamiento de Tumbes)", como: "Solo las que tienen localidades o infraestructura dentro de las zonas declaradas en emergencia por El Niño 2026-2027." },
+      { quien: "Usuarios del servicio de agua en esas zonas", como: "Pueden ver suspendidas alzas de tarifa pendientes; la empresa debe avisarles." }
+    ],
+    queObliga: [
+      "Las empresas en periodo de transición, o cuyo periodo regulatorio termine hasta el 31-12-2027, pueden presentar su solicitud de revisión periódica de tarifas hasta 120 días hábiles después del plazo normal (Anexo, art. 4).",
+      "Durante la emergencia y hasta 30 días hábiles después, la empresa puede suspender, total o parcialmente, los incrementos de tarifa pendientes; si lo hace, debe comunicarlo a la Dirección de Regulación Económica y a los usuarios. Lo suspendido no se recupera después; el reajuste por IPM sigue (Anexo, art. 5).",
+      "Dentro de los 30 días hábiles siguientes al fin de la emergencia, la empresa puede pedir modificar sus metas de gestión, su Programa de Inversiones o el porcentaje que deposita en el Fondo de Inversiones y Reservas (Anexo, art. 6).",
+      "Modifica las disposiciones de fiscalización de la RCD 048-2026-SUNASS-CD para aplicar estas reglas también a años regulatorios ya terminados en los que hubo emergencia (art. 2)."
+    ],
+    plazosSanciones: [
+      "Rige desde el día siguiente de su publicación en El Peruano (art. 3).",
+      "120 días hábiles extra para pedir la revisión periódica de tarifas (Anexo, art. 4).",
+      "Revisión excepcional: la SUNASS puede observar la solicitud una vez en 10 días hábiles; la empresa tiene 10 días hábiles para corregirla o se tiene por no presentada; la SUNASS emite su informe en hasta 30 días hábiles (Anexo, art. 6).",
+      "La norma no fija sanciones ni multas: son reglas de flexibilización."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la RCD 052-2026-SUNASS-CD en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2584863-1" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Confirmar en el texto oficial los plazos (120, 30 y 10 días hábiles) y el ámbito (empresas en zonas de emergencia por DS 140-2026-PCM y DS 149-2026-PCM).",
+      "Confirmar el texto exacto del título oficial (la ficha usa un título propio).",
+      "Lista de empresas prestadoras comprendidas: no está en la norma."
+    ],
+    revisada: false
+  },
+  {
+    id: "ds-032-2026-em-lote-207",
+    titulo: "DS 032-2026-EM: aprueba el contrato para explotar hidrocarburos en el Lote 207 (Piura)",
+    tipo: "Decreto supremo",
+    numero: "032-2026-EM",
+    emisor: "Ministerio de Energía y Minas (MINEM)",
+    publicada: "18 de diciembre de 2026",
+    tema: "general",
+    sector: "minem",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585000-5",
+    ultimaRevision: "19-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["hidrocarburos", "petróleo", "Lote 207", "Paita", "Piura", "PERUPETRO", "contrato de licencia"],
+    sumilla: "El Gobierno crea el Lote 207, en la provincia de Paita (Piura), y aprueba el contrato de licencia para que la empresa Latin America Energy and Technology Corporation S.A.C. explote hidrocarburos ahí, firmado con PERUPETRO.",
+    aQuienAfecta: [
+      { quien: "Latin America Energy and Technology Corporation S.A.C. (subsidiaria de SPT Energy Group Inc.)", como: "Queda como contratista que explotará hidrocarburos en el Lote 207." },
+      { quien: "PERUPETRO S.A.", como: "Recibe el área del lote y queda autorizada a firmar el contrato." },
+      { quien: "Población y ecosistemas de la provincia de Paita (Piura)", como: "El lote está en su territorio; antes de operar, la empresa necesita su estudio ambiental aprobado (el decreto no lo menciona)." }
+    ],
+    queObliga: [
+      "Aprueba la conformación, extensión, delimitación y nombre del área inicial del Lote 207, la adjudica a PERUPETRO y la declara materia de un contrato de licencia; el mapa y la memoria descriptiva forman parte del decreto (art. 1).",
+      "Aprueba el contrato de licencia de explotación, con intervención del Banco Central de Reserva para garantizar al contratista lo previsto en los arts. 63 y 66 de la Ley Orgánica de Hidrocarburos (art. 2).",
+      "Autoriza a PERUPETRO a firmar el contrato con la empresa (art. 3)."
+    ],
+    plazosSanciones: [
+      "El decreto no fija plazos ni sanciones; el plazo del contrato y las obligaciones de la empresa están en el contrato (25 cláusulas y 11 anexos), que no se publica completo en esta norma.",
+      "El decreto no menciona estudios ambientales, áreas naturales protegidas ni consulta previa."
+    ],
+    fuentes: [
+      { texto: "Texto oficial del DS 032-2026-EM en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585000-5" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Confirmar si el Lote 207 está en tierra o en el mar (zócalo) y su extensión en hectáreas.",
+      "Plazo del contrato y compromisos de inversión (en el contrato, no en el decreto).",
+      "Si ya existe estudio ambiental (EIA) aprobado o en trámite para el lote.",
+      "Si el área se superpone con áreas naturales protegidas o territorios de comunidades."
+    ],
+    revisada: false
   }
 ];
