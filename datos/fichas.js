@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  produce: "Producción (PRODUCE)"
 };
 
 window.FICHAS = [
@@ -391,5 +392,90 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rm-394-2026-minam-estocolmo",
+    titulo: "MINAM publica para comentarios el Plan Nacional del Convenio de Estocolmo 2026-2030 (contaminantes orgánicos persistentes)",
+    tipo: "Resolución ministerial",
+    numero: "D000394-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "19 de diciembre de 2026",
+    tema: "residuos",
+    sector: "minam",
+    estado: "Proyecto en consulta",
+    plazo: "2027-01-03",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585059-1",
+    ultimaRevision: "20-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Convenio de Estocolmo", "COP", "contaminantes orgánicos persistentes", "sustancias químicas", "consulta pública", "calidad ambiental", "DS 010-2021-MINAM"],
+    sumilla: "El MINAM pone a consulta el proyecto de decreto supremo que aprobaría el nuevo Plan Nacional para aplicar el Convenio de Estocolmo entre 2026 y 2030. Este convenio busca eliminar o reducir los contaminantes orgánicos persistentes (COP): sustancias tóxicas que duran mucho en el ambiente y se acumulan en los seres vivos. El plan anterior (DS 010-2021-MINAM) rigió hasta 2025. Cualquier persona puede enviar comentarios durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Ciudadanos, organizaciones y empresas interesadas", como: "Pueden opinar sobre el proyecto de plan antes de que se apruebe." },
+      { quien: "Empresas que usan, importan o desechan sustancias químicas", como: "El plan final podría fijarles medidas; por ahora es solo un proyecto." },
+      { quien: "Dirección General de Calidad Ambiental del MINAM", como: "Recibe, ordena y analiza los comentarios." }
+    ],
+    queObliga: [
+      "Publica en la sede digital del MINAM el proyecto de decreto supremo, el proyecto del Plan Nacional 2026-2030 y su exposición de motivos (art. 1).",
+      "Abre un plazo de 15 días calendario, contados desde el día siguiente a la publicación, para enviar opiniones o sugerencias (art. 1).",
+      "Los comentarios se envían por escrito a la sede del MINAM (Av. Antonio Miroquesada 425, primer piso, Magdalena del Mar, Lima) o al correo normasdgca@minam.gob.pe (art. 2).",
+      "La Dirección General de Calidad Ambiental recibe, sistematiza y analiza los comentarios (art. 2)."
+    ],
+    plazosSanciones: [
+      "15 días calendario desde el 20-12-2026 para enviar comentarios (art. 1); por cálculo, el plazo vence el 3-1-2027.",
+      "La resolución no fija sanciones: solo abre la consulta pública."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.M. D000394-2026-MINAM en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585059-1" }
+    ],
+    pendientes: [
+      "Confirmar la fecha de vencimiento del plazo de comentarios (3-1-2027 es un cálculo propio).",
+      "Agregar el enlace a la sede digital del MINAM donde está el proyecto del plan.",
+      "Revisar el contenido del proyecto de plan (metas, sustancias, plazos) y si conviene un tema \"Calidad ambiental\" en lugar de \"Residuos\".",
+      "Cuando se apruebe el decreto supremo, crear su ficha."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-449-2026-produce-bonito",
+    titulo: "PRODUCE autoriza al IMARPE la pesca exploratoria de bonito durante El Niño 2026-2027",
+    tipo: "Resolución ministerial",
+    numero: "00449-2026-PRODUCE",
+    emisor: "Ministerio de la Producción (PRODUCE)",
+    publicada: "19 de diciembre de 2026",
+    tema: "general",
+    sector: "produce",
+    estado: "Vigente",
+    plazo: "2026-12-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585360-1",
+    ultimaRevision: "20-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca", "bonito", "IMARPE", "El Niño", "pesca artesanal", "pesca exploratoria", "límite de captura", "SISESAT"],
+    sumilla: "Autoriza al IMARPE a hacer una pesca exploratoria de bonito en el mar peruano hasta el 31 de diciembre de 2026, para estudiar cómo afecta El Niño a su reproducción, distribución y tallas. Fija un límite total de 5 000 toneladas repartido por tipo de embarcación, y amplía la pesca exploratoria anterior (R.M. 00419-2026-PRODUCE, del 1 al 15 de diciembre), cuyas capturas cuentan dentro del mismo límite.",
+    aQuienAfecta: [
+      { quien: "Armadores de embarcaciones de hasta 32,6 m³ de bodega", como: "Pueden participar si cumplen las condiciones del art. 2 (permiso, habilitación sanitaria, listado de la R.M. 00169-2026-PRODUCE)." },
+      { quien: "Pescadores artesanales con cortina y otras artes pasivas", como: "Tienen un límite propio de 500 t y topes por faena." },
+      { quien: "IMARPE", como: "Monitorea la pesca, embarca observadores y entrega un informe final." },
+      { quien: "PRODUCE, gobiernos regionales y DICAPI", como: "Controlan las descargas y vigilan el cumplimiento." }
+    ],
+    queObliga: [
+      "Límite total de 5 000 t: 500 t para cortina y artes pasivas, 1 800 t para cerco menor a 10 m³, 600 t para cerco de 10 a 20 m³ y 2 100 t para cerco de más de 20 a 32,6 m³ (art. 1).",
+      "Cada faena de cerco puede llenar como máximo el 60 % de la bodega (con tolerancias de 0,7 t a 2 t según tamaño); cerco artesanal de hasta 6,48 de arqueo bruto, máximo 5,5 t; artes pasivas, 0,5 t (faena de hasta 24 h) o 2,5 t (faena de 2 a 5 días) (art. 2).",
+      "Las embarcaciones de cerco de más de 20 m³ deben tener SISESAT operativo o, si no, usar el precinto de la DGSFS-PA; sin SISESAT deben avisar al Ministerio antes de zarpar (art. 2).",
+      "Usar un solo arte de pesca, desembarcar hasta 72 horas después del cierre en puntos autorizados, conservar el pescado con hielo en proporción 2:1, entregar la bitácora de pesca y aceptar observadores del IMARPE (art. 2).",
+      "El IMARPE entrega su informe final como máximo 7 días calendario después de terminar la pesca (art. 3)."
+    ],
+    plazosSanciones: [
+      "Vigencia: desde el día siguiente a la publicación hasta el 31-12-2026 (art. 1).",
+      "La DGSFS-PA suspende o termina la pesca si se alcanza el límite, si el IMARPE lo recomienda por razones ambientales o biológicas, o si los zarpes no respetan la fecha de término (art. 1).",
+      "Quien incumpla queda excluido de la actividad, sin perjuicio de los procedimientos sancionadores de la Ley General de Pesca, su reglamento y el DS 017-2017-PRODUCE (art. 5). La resolución no fija multas propias."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.M. 00449-2026-PRODUCE en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585360-1" }
+    ],
+    pendientes: [
+      "Verificar las cifras de toneladas y tolerancias con el texto oficial (vienen de una lectura automática).",
+      "Agregar el enlace oficial de la R.M. 00419-2026-PRODUCE (pesca exploratoria anterior) y de la R.M. 00169-2026-PRODUCE (cuota de bonito 2026).",
+      "Decidir si se crea un tema \"Pesca\"; por ahora va en \"Marco general\".",
+      "Cuando el IMARPE publique su informe, actualizar la ficha."
+    ],
+    revisada: false
   }
 ];
