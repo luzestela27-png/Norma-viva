@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  municipal: "Municipalidades"
 };
 
 window.FICHAS = [
@@ -391,5 +392,94 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ord-646-msi-cambio-climatico",
+    titulo: "Ordenanza 646-MSI: San Isidro aprueba su Plan Local de Cambio Climático",
+    tipo: "Ordenanza municipal",
+    numero: "646-MSI",
+    emisor: "Municipalidad Distrital de San Isidro (Lima)",
+    publicada: "20-12-2026",
+    tema: "clima",
+    sector: "municipal",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585278-1",
+    ultimaRevision: "21-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["cambio climático", "plan local", "San Isidro", "Lima", "mitigación", "adaptación", "gases de efecto invernadero", "municipalidad"],
+    sumilla: "San Isidro aprueba su Plan Local de Cambio Climático y declara de interés del distrito ponerlo en marcha. El plan trae un diagnóstico del distrito, un inventario de sus emisiones de gases de efecto invernadero (año base 2022), un análisis de riesgos y 22 medidas (11 para reducir emisiones y 11 para adaptarse), con metas al 2030 y 2050.",
+    aQuienAfecta: [
+      { quien: "Gerencias y oficinas de la Municipalidad de San Isidro", como: "Deben incluir las medidas del plan en sus planes, presupuestos y proyectos." },
+      { quien: "Gerencia de Desarrollo Ambiental Sostenible", como: "Monitorea el plan e informa al Concejo cada seis meses." },
+      { quien: "Vecinos y empresas de San Isidro", como: "La ordenanza no les impone obligaciones directas, pero el plan orienta lo que hará el municipio en movilidad, energía, áreas verdes y riesgos climáticos." }
+    ],
+    queObliga: [
+      "Aprueba el Plan Local de Cambio Climático como anexo de la ordenanza y declara de interés distrital su adopción e implementación (art. 1).",
+      "La Gerencia Municipal supervisa que todas las unidades involucradas apliquen el plan (art. 2).",
+      "Los órganos responsables deben incorporar las medidas en el Plan de Desarrollo Local Concertado, el PEI, el POI, programas presupuestales y proyectos de inversión, según el presupuesto disponible (art. 3).",
+      "La Subgerencia de Gestión Ambiental monitorea y evalúa el plan y reporta al Concejo Municipal (art. 4).",
+      "El municipio remite la ordenanza y el plan al MINAM y a Foro Ciudades para la Vida, en el marco del Pacto Global de Alcaldes por el Clima y la Energía (art. 5)."
+    ],
+    plazosSanciones: [
+      "Reporte semestral (cada 6 meses) al Concejo Municipal sobre el avance del plan (art. 4).",
+      "Metas del plan al 2030 y al 2050 (según los considerandos; el detalle está en el anexo).",
+      "El texto íntegro y el anexo se publican en el portal municipal el mismo día que en El Peruano (art. 6).",
+      "La ordenanza no fija sanciones."
+    ],
+    porQueImporta: "Los planes locales de cambio climático son la forma en que los municipios aterrizan la Ley Marco sobre Cambio Climático. Este plan permite seguir si San Isidro cumple sus metas de reducción de emisiones y adaptación, porque obliga a informar cada seis meses.",
+    fuentes: [
+      { texto: "Texto oficial de la Ordenanza 646-MSI en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585278-1" },
+      { texto: "Portal de la Municipalidad de San Isidro (anexo con el plan)", url: "https://www.munisanisidro.gob.pe" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Revisar el anexo (el plan) en el portal municipal: las 22 medidas, sus indicadores y las metas al 2030 y 2050.",
+      "Confirmar la fecha de entrada en vigencia (el texto no trae cláusula expresa; se asume desde el día siguiente a su publicación).",
+      "Enlace directo al anexo del plan."
+    ],
+    revisada: false
+  },
+  {
+    id: "mml-proyecto-areas-verdes-arbolado",
+    titulo: "Lima Metropolitana publica su proyecto de ordenanza de áreas verdes y arbolado urbano para comentarios",
+    tipo: "Resolución de alcaldía (proyecto de ordenanza en consulta)",
+    numero: "542",
+    emisor: "Municipalidad Metropolitana de Lima",
+    publicada: "20-12-2026 (resolución fechada el 17-12-2026)",
+    tema: "general",
+    sector: "municipal",
+    estado: "En consulta",
+    plazo: "2027-01-04",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585075-1",
+    ultimaRevision: "21-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["áreas verdes", "arbolado urbano", "árboles", "Lima", "consulta pública", "proyecto de ordenanza", "Ordenanza 1852", "municipalidad"],
+    sumilla: "La Municipalidad de Lima publica un proyecto de ordenanza para regular la gestión, conservación y sostenibilidad de las áreas verdes y los árboles de la ciudad, que actualizaría la Ordenanza 1852 de 2014. Cualquier persona puede enviar comentarios durante 15 días calendario.",
+    aQuienAfecta: [
+      { quien: "Vecinos, colectivos y organizaciones de Lima", como: "Pueden enviar comentarios y aportes al proyecto dentro del plazo." },
+      { quien: "Municipalidades distritales de Lima", como: "La futura ordenanza fijaría reglas provinciales sobre áreas verdes y arbolado." },
+      { quien: "Subgerencia de Gestión Ambiental de la MML", como: "Recibe los comentarios." }
+    ],
+    queObliga: [
+      "Dispone publicar el proyecto de ordenanza y su exposición de motivos en el portal de la Municipalidad (munlima.gob.pe) y en gob.pe (arts. 1 y 4).",
+      "Abre un plazo de 15 días calendario, desde el día siguiente a la publicación, para recibir comentarios (art. 1).",
+      "Los comentarios se envían por la Mesa de Partes Virtual, en físico en la sede municipal o por el correo que indica la resolución, dirigidos a la Subgerencia de Gestión Ambiental (art. 2).",
+      "La Oficina de Atención al Ciudadano y Gestión Documentaria, con la Oficina de Gobierno Digital, procesa y sistematiza los aportes (art. 3)."
+    ],
+    plazosSanciones: [
+      "15 días calendario para comentarios desde el día siguiente a la publicación (art. 1). Si se cuenta desde el 21-12-2026, vence el 04-01-2027.",
+      "Esta resolución no fija sanciones. Las sanciones que traiga la futura ordenanza aún no se conocen."
+    ],
+    porQueImporta: "Lima tiene muy pocas áreas verdes por habitante. Esta es una oportunidad abierta para que la ciudadanía opine sobre cómo se protegerán los parques y árboles de la ciudad antes de que la ordenanza se apruebe.",
+    fuentes: [
+      { texto: "Texto oficial de la Resolución de Alcaldía 542 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585075-1" },
+      { texto: "Portal de la Municipalidad Metropolitana de Lima", url: "https://www.munlima.gob.pe" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Leer el proyecto de ordenanza completo (no está en El Peruano) y resumir sus obligaciones, prohibiciones y sanciones.",
+      "Confirmar la fecha límite para comentarios (calculada: 04-01-2027).",
+      "Enlace directo al proyecto en munlima.gob.pe o gob.pe.",
+      "Cuando se apruebe la ordenanza final, crear su ficha y actualizar esta."
+    ],
+    revisada: false
   }
 ];
