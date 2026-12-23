@@ -42,7 +42,10 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  produce: "Producción (PRODUCE)",
+  regional: "Gobiernos regionales",
+  pcm: "Presidencia del Consejo de Ministros (PCM)"
 };
 
 window.FICHAS = [
@@ -391,5 +394,190 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ds-033-2026-em-derrames",
+    titulo: "Reglamento del registro de personas afectadas por derrames de hidrocarburos (D.S. 033-2026-EM)",
+    tipo: "Decreto supremo",
+    numero: "033-2026-EM",
+    emisor: "Ministerio de Energía y Minas (MINEM)",
+    publicada: "22 de diciembre de 2026",
+    tema: "general",
+    sector: "minem",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585818-2",
+    ultimaRevision: "23-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["derrames", "hidrocarburos", "petróleo", "gas natural", "compensación", "OEFA", "Ley 32190", "costa"],
+    sumilla: "Reglamenta la Ley 32190. Define cómo se identifica a las personas perjudicadas económicamente por un derrame o fuga de hidrocarburos, cómo se inscriben en un registro único y en qué plazo la empresa debe proponerles una compensación. También abre la inscripción para afectados por ciertos derrames ocurridos en la costa desde 2022.",
+    aQuienAfecta: [
+      { quien: "Empresas de hidrocarburos", como: "Deben empadronar a los afectados y proponerles una compensación cuando un derrame de su operación cause un daño comprobable a personas." },
+      { quien: "Personas afectadas por derrames", como: "Quienes pierden ingresos porque el derrame interrumpió su actividad pueden inscribirse en el registro y pedir que se revise." },
+      { quien: "Municipalidades", como: "Reciben y revisan las solicitudes de quienes no fueron empadronados por la empresa." },
+      { quien: "Afectados en la costa desde 2022", como: "Pueden pedir su inscripción si el derrame fue declarado en emergencia ambiental, salvo que ya tengan un acuerdo extrajudicial o hayan ido a juicio." }
+    ],
+    queObliga: [
+      "El OEFA delimita el área de impacto ambiental negativo, que sirve de base para saber quiénes son los afectados (Disposición Transitoria Única, literal a).",
+      "La empresa debe empadronar a las personas afectadas (Disposición Transitoria Única, literal d; Protocolo de inscripción, art. 6).",
+      "Después de publicado el registro, la empresa debe presentar una propuesta de compensación (Protocolo de compensación, art. 4.1).",
+      "El reglamento se aplica a derrames desde 1,6 m³ (10 barriles) de líquidos o 8 495,1 m³ (300 000 pies³) de gas natural. También a volúmenes menores si hay daño comprobable a personas (Reglamento, art. 5).",
+      "Quedan fuera los derrames causados por terceros que no se puedan atribuir a la empresa (Reglamento, art. 3.2)."
+    ],
+    plazosSanciones: [
+      "10 días hábiles desde el derrame: el OEFA delimita el área (Disposición Transitoria Única, literal a).",
+      "15 días hábiles desde la comunicación del OEFA: la empresa empadrona a los afectados; el MINEM puede ampliar el plazo (Disposición Transitoria Única, literal d).",
+      "10 días hábiles desde que vence el plazo de la empresa: quien no fue empadronado lo pide a su municipalidad (Disposición Transitoria Única, literal f).",
+      "15 días hábiles desde la publicación del registro: cualquier persona con legítimo interés puede pedir su revisión (Disposición Transitoria Única, literal h).",
+      "25 días hábiles desde la publicación del registro: la empresa propone la compensación (Protocolo de compensación, art. 4.1).",
+      "12 meses desde la publicación: el MINEM pone en marcha la plataforma digital del registro, RUCPAD (Tercera Disposición Final).",
+      "El reglamento no fija multas. La fiscalización está a cargo del OEFA según la Ley 29325 (Reglamento, art. 7.1)."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585818-2" }],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Fecha de entrada en vigencia: el decreto no la indica de forma expresa.",
+      "Plazo exacto para que los afectados en la costa desde 2022 pidan su inscripción (Segunda Disposición Final).",
+      "Enlace al texto de la Ley 32190."
+    ],
+    revisada: false
+  },
+  {
+    id: "ds-164-2026-pcm-cajamarca",
+    titulo: "Prórroga de la emergencia por minería ilegal en distritos de Cajamarca (D.S. 164-2026-PCM)",
+    tipo: "Decreto supremo",
+    numero: "164-2026-PCM",
+    emisor: "Presidencia del Consejo de Ministros (PCM)",
+    publicada: "22 de diciembre de 2026",
+    tema: "mineria",
+    sector: "pcm",
+    estado: "Vigente",
+    plazo: "2027-02-24",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585817-3",
+    ultimaRevision: "23-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["minería ilegal", "estado de emergencia", "Cajamarca", "Policía Nacional", "Fuerzas Armadas"],
+    sumilla: "Prorroga por 60 días calendario, desde el 27 de diciembre de 2026, el estado de emergencia en diez distritos de Cajamarca por la persistencia de la minería ilegal y delitos conexos. Mientras dure, algunos derechos quedan restringidos.",
+    aQuienAfecta: [
+      { quien: "Población de diez distritos de Cajamarca", como: "Encañada, Cachachi, Sorochuco, Huasmín, Hualgayoc, Bambamarca, San Ignacio, San José de Lourdes, Namballe y Bellavista." },
+      { quien: "Organizadores de eventos masivos", como: "Necesitan permiso previo para actividades religiosas, culturales y deportivas masivas." },
+      { quien: "Policía y Fuerzas Armadas", como: "La Policía mantiene el control del orden interno con apoyo de las Fuerzas Armadas." }
+    ],
+    queObliga: [
+      "La Policía mantiene el control del orden interno, con apoyo de las Fuerzas Armadas, y define las zonas de intervención (art. 1).",
+      "Quedan restringidos la inviolabilidad del domicilio, la libertad de tránsito, la libertad de reunión, y la libertad y seguridad personales (art. 2.1).",
+      "Los eventos religiosos, culturales y deportivos masivos necesitan permiso previo; los no masivos, no (art. 2.2).",
+      "El comando a cargo debe presentar un informe al Ministerio del Interior al terminar la emergencia (art. 4)."
+    ],
+    plazosSanciones: [
+      "60 días calendario desde el 27-12-2026 (art. 1). Según el cálculo, termina el 24-02-2027.",
+      "5 días hábiles después del término: plazo para el informe (art. 4).",
+      "El decreto no fija sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585817-3" }],
+    relacionadas: ["dleg-1100"],
+    pendientes: ["Fecha de término (24-02-2027): es un cálculo; el decreto solo indica los 60 días."],
+    revisada: false
+  },
+  {
+    id: "ds-016-2026-produce-emergencia",
+    titulo: "Prórroga de la emergencia en pesca y acuicultura por El Niño (D.S. 016-2026-PRODUCE)",
+    tipo: "Decreto supremo",
+    numero: "016-2026-PRODUCE",
+    emisor: "Ministerio de la Producción (PRODUCE)",
+    publicada: "22 de diciembre de 2026",
+    tema: "clima",
+    sector: "produce",
+    estado: "Vigente",
+    plazo: "2027-05-20",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585816-11",
+    ultimaRevision: "23-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca", "acuicultura", "El Niño", "emergencia", "ENFEN"],
+    sumilla: "Prorroga por 150 días calendario la emergencia de la pesca y la acuicultura por el Fenómeno El Niño 2026-2027. Permite seguir con medidas de respuesta y de reactivación económica para el sector.",
+    aQuienAfecta: [
+      { quien: "Pescadores y acuicultores", como: "Sus actividades siguen en emergencia; las medidas de apoyo están en el plan de emergencia de PRODUCE." },
+      { quien: "Cadenas productivas de la pesca y la acuicultura", como: "Son parte del ámbito de las medidas de respuesta y reactivación." }
+    ],
+    queObliga: [
+      "Prorroga la emergencia declarada por el D.S. 012-2026-PRODUCE, publicado el 23 de agosto de 2026 (art. 1).",
+      "El decreto no detalla obligaciones nuevas: remite al Plan de Emergencia aprobado por la R.M. 00322-2026-PRODUCE.",
+      "Debe publicarse en gob.pe y en la sede digital de PRODUCE (art. 2)."
+    ],
+    plazosSanciones: [
+      "150 días calendario desde el 22-12-2026 (art. 1). Según el cálculo, termina el 20-05-2027.",
+      "El decreto no fija sanciones."
+    ],
+    porQueImporta: "Según el propio decreto, entre enero y octubre de 2026 el desembarque pesquero fue 51,2 % menor y la producción pesquera, 38,0 % menor.",
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585816-11" }],
+    relacionadas: ["ley-30754"],
+    pendientes: [
+      "Fecha de término (20-05-2027): es un cálculo; el decreto solo indica los 150 días.",
+      "Medidas concretas del Plan de Emergencia (R.M. 00322-2026-PRODUCE)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rj-0305-2026-ana-titicaca",
+    titulo: "Plan de gestión del agua de la cuenca Titicaca (R.J. 0305-2026-ANA)",
+    tipo: "Resolución jefatural",
+    numero: "0305-2026-ANA",
+    emisor: "Autoridad Nacional del Agua (ANA)",
+    publicada: "22 de diciembre de 2026",
+    tema: "agua",
+    sector: "midagri",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585514-1",
+    ultimaRevision: "23-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["ANA", "agua", "Titicaca", "cuenca", "Puno", "seguridad hídrica", "consejo de cuenca"],
+    sumilla: "Aprueba el Plan de Gestión de Recursos Hídricos de la Cuenca Titicaca, con una visión al año 2035. El plan orienta cómo se gestiona el agua en la cuenca: agua potable, uso productivo, ecosistemas, protección frente a eventos extremos y prevención de conflictos.",
+    aQuienAfecta: [
+      { quien: "Consejo de Recursos Hídricos de Cuenca Titicaca", como: "Dio su conformidad al plan y debe ser notificado de su aprobación." },
+      { quien: "Usuarios del agua y comunidades de la cuenca", como: "El plan es el instrumento público que orienta la gestión del agua en su territorio." },
+      { quien: "Entidades que gestionan el agua en la cuenca", como: "Según el Reglamento de la Ley de Recursos Hídricos, el plan es vinculante para la gestión del agua." }
+    ],
+    queObliga: [
+      "Aprueba el plan, que va como anexo de la resolución (art. 1).",
+      "La ANA debe notificar la resolución al Consejo de Recursos Hídricos de la cuenca y a su dirección de planificación (art. 2).",
+      "La resolución y su anexo deben publicarse en El Peruano y en la web de la ANA (art. 3)."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos de cumplimiento. El plan tiene como horizonte el año 2035.",
+      "La resolución no fija sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585514-1" }],
+    relacionadas: ["ley-29338"],
+    pendientes: ["Metas, proyectos e inversiones del plan: están en el anexo, que falta revisar."],
+    revisada: false
+  },
+  {
+    id: "or-011-2026-moquegua-educca",
+    titulo: "Programa de educación ambiental de Moquegua (Ordenanza Regional 011-2026-CR/GRM)",
+    tipo: "Ordenanza regional",
+    numero: "011-2026-CR/GRM",
+    emisor: "Gobierno Regional de Moquegua",
+    publicada: "22 de diciembre de 2026",
+    tema: "general",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2583023-1",
+    ultimaRevision: "23-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["educación ambiental", "EDUCCA", "Moquegua", "ciudadanía ambiental"],
+    sumilla: "Aprueba el Programa Regional de Educación, Cultura y Ciudadanía Ambiental (EDUCCA) de Moquegua. El gobierno regional deberá preparar un plan de trabajo cada año e informar sus resultados al MINAM.",
+    aQuienAfecta: [
+      { quien: "Gobierno Regional de Moquegua", como: "Su gerencia de recursos naturales y medio ambiente dirige el programa y las demás áreas le dan apoyo." },
+      { quien: "Población de Moquegua", como: "Es el ámbito del programa de educación y ciudadanía ambiental." }
+    ],
+    queObliga: [
+      "La gerencia regional de recursos naturales y medio ambiente debe formular y aprobar un plan de trabajo anual (art. 2).",
+      "Esa gerencia coordina, da seguimiento y evalúa el programa, y presenta un reporte anual a la Gerencia General Regional, a la Comisión Ambiental Regional y al MINAM (arts. 2 y 3).",
+      "Las demás áreas del gobierno regional deben dar soporte técnico y operativo (art. 4).",
+      "La gerencia de planeamiento y presupuesto debe evaluar e incluir los recursos, según la disponibilidad financiera (art. 5)."
+    ],
+    plazosSanciones: [
+      "Primer trimestre de cada año: aprobación del plan de trabajo anual (art. 2).",
+      "Rige desde el día siguiente de su publicación (art. 7).",
+      "La ordenanza no fija sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2583023-1" }],
+    relacionadas: ["ley-28611"],
+    pendientes: ["Objetivos y actividades del programa: están en el anexo, publicado en el portal del gobierno regional."],
+    revisada: false
   }
 ];
