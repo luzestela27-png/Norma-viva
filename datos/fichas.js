@@ -42,7 +42,11 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  sernanp: "Áreas Naturales Protegidas (SERNANP)",
+  mtc: "Transportes y Comunicaciones (MTC)",
+  osinfor: "Supervisión Forestal (OSINFOR)",
+  municipal: "Municipalidades"
 };
 
 window.FICHAS = [
@@ -391,5 +395,164 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "rm-741-2026-mtc-pama",
+    titulo: "R.M. 741-2026-MTC/01.02: en consulta la guía para adecuar proyectos de transporte sin permiso ambiental (PAMA)",
+    tipo: "Resolución ministerial (proyecto en consulta)",
+    numero: "741-2026-MTC/01.02",
+    emisor: "Ministerio de Transportes y Comunicaciones",
+    publicada: "23 de diciembre de 2026",
+    tema: "eia",
+    sector: "mtc",
+    estado: "En consulta pública",
+    plazo: "2027-01-07",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586158-1",
+    ultimaRevision: "24-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["PAMA", "transportes", "carreteras", "adecuación ambiental", "consulta pública", "DGAAM", "D.S. 006-2026-MTC"],
+    sumilla: "El MTC publica para comentarios el proyecto de términos de referencia del Programa de Adecuación y Manejo Ambiental (PAMA). Es la guía que deberán seguir los titulares de transporte que hicieron obras o actividades sin tener aprobado su instrumento ambiental, o sin haberlo modificado. Todavía es un proyecto: cuando se apruebe la versión final empezarán a correr los plazos para presentar el PAMA.",
+    aQuienAfecta: [
+      { quien: "Titulares de actividades de transporte sin instrumento ambiental", como: "Los que ejecutaron actividades antes de que rigiera el D.S. 006-2026-MTC deberán preparar su PAMA con estos términos de referencia." },
+      { quien: "Titulares que ampliaron o cambiaron su proyecto sin modificar su instrumento", como: "También están dentro del régimen de adecuación." },
+      { quien: "Ciudadanos y organizaciones", como: "Pueden enviar comentarios al proyecto." }
+    ],
+    queObliga: [
+      "El MTC publica el proyecto en su sede digital (www.gob.pe/mtc) el mismo día en que la resolución sale en El Peruano.",
+      "Los comentarios se envían por escrito al MTC (Jr. Zorritos 1203, Cercado de Lima, a la Dirección General de Asuntos Ambientales) o al correo consultasdgaam@mtc.gob.pe.",
+      "Los titulares que se acojan deben presentar un PAMA (D.S. 006-2026-MTC, tercera disposición complementaria final).",
+      "Presentar el PAMA no libra de la fiscalización ni de las responsabilidades, y no se aplica a proyectos nuevos (D.S. 006-2026-MTC, tercera disposición complementaria final)."
+    ],
+    plazosSanciones: [
+      "Comentarios: 15 días calendario desde el día siguiente a la publicación. Según nuestro cálculo, hasta el 7-1-2027.",
+      "Presentación del PAMA, contada desde que se publique la resolución que apruebe los términos de referencia: 2 años para el sector privado y entidades nacionales, 3 años para gobiernos regionales y 4 años para gobiernos locales (D.S. 006-2026-MTC, tercera disposición complementaria final, 3.2).",
+      "El plazo para comunicar la intención de acogerse era de 120 días hábiles desde la vigencia del D.S. 006-2026-MTC (3.1).",
+      "Esta resolución no fija sanciones. El D.S. 006-2026-MTC encarga al MTC definir las infracciones por incumplir estas obligaciones (octava disposición complementaria final)."
+    ],
+    fuentes: [
+      { texto: "Texto oficial de la R.M. 741-2026-MTC/01.02 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586158-1" },
+      { texto: "Texto oficial del D.S. 006-2026-MTC en El Peruano (11-2-2026)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2485818-1" },
+      { texto: "LP Derecho: alcances del nuevo régimen de adecuación ambiental en transportes", url: "https://lpderecho.pe/alcances-sobre-nuevo-regimen-adecuacion-ambiental-sector-transportes/" }
+    ],
+    relacionadas: ["ley-27446", "ley-28611"],
+    pendientes: [
+      "Números de los artículos de la R.M. 741-2026-MTC/01.02.",
+      "Contenido del proyecto de términos de referencia (está en la web del MTC, no se revisó).",
+      "Fecha límite de comentarios: el 7-1-2027 es un cálculo, la norma solo da el número de días.",
+      "Fecha en que venció el plazo para acogerse: LP Derecho indica el 12-8-2026; falta confirmarla con una fuente oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "rpe-215-2026-sernanp-mejia",
+    titulo: "R.P.E. 215-2026-SERNANP: nuevo Plan Maestro del Santuario Nacional Lagunas de Mejía",
+    tipo: "Resolución de presidencia ejecutiva",
+    numero: "000215-2026-SERNANP/PE",
+    emisor: "Servicio Nacional de Áreas Naturales Protegidas por el Estado (SERNANP)",
+    publicada: "23 de diciembre de 2026",
+    tema: "general",
+    sector: "sernanp",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586121-1",
+    ultimaRevision: "24-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["SERNANP", "áreas naturales protegidas", "Lagunas de Mejía", "humedales", "aves", "Arequipa", "Islay", "zona de amortiguamiento"],
+    sumilla: "Aprueba el Plan Maestro 2026-2031 del Santuario Nacional Lagunas de Mejía, en Islay (Arequipa), un área de 690,60 hectáreas que protege humedales costeros y sus aves. También cambia la zonificación del santuario y su zona de amortiguamiento, es decir, el área vecina con cuidados especiales.",
+    aQuienAfecta: [
+      { quien: "Quienes realizan actividades dentro del santuario", como: "Deben respetar el plan maestro y la nueva zonificación." },
+      { quien: "Vecinos y actividades en la zona de amortiguamiento", como: "Deben revisar si los nuevos límites los incluyen." },
+      { quien: "Jefatura del santuario", como: "Está a cargo de que el plan se cumpla." }
+    ],
+    queObliga: [
+      "El Plan Maestro 2026-2031 es el documento de planificación de más alto nivel del santuario (art. 1).",
+      "Se modifican la zonificación y la zona de amortiguamiento que venían de la R.P. 238-2015-SERNANP, ratificadas por la R.P. 144-2020-SERNANP (art. 2).",
+      "La Jefatura del Santuario debe velar por la implementación del plan (art. 3).",
+      "El SERNANP debe publicar en su sede digital la resolución y el texto completo del plan (art. 4)."
+    ],
+    plazosSanciones: [
+      "El plan corresponde al periodo 2026-2031.",
+      "Los planes maestros se revisan cada cinco años, según la Ley 26834, citada en la resolución.",
+      "La resolución no fija multas ni sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586121-1" }],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Límites de la nueva zonificación y de la zona de amortiguamiento (están en el anexo, no se revisó).",
+      "Actividades permitidas y restringidas en cada zona (están en el anexo).",
+      "Enlace al Plan Maestro completo en la web del SERNANP."
+    ],
+    revisada: false
+  },
+  {
+    id: "rj-095-2026-osinfor-pau",
+    titulo: "R.J. 095-2026-OSINFOR: en consulta el nuevo reglamento de su procedimiento administrativo",
+    tipo: "Resolución de jefatura (proyecto en consulta)",
+    numero: "000095-2026-OSINFOR/JE",
+    emisor: "Organismo de Supervisión de los Recursos Forestales y de Fauna Silvestre (OSINFOR)",
+    publicada: "23 de diciembre de 2026",
+    tema: "bosques",
+    sector: "osinfor",
+    estado: "En consulta pública",
+    plazo: "2027-01-07",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585429-1",
+    ultimaRevision: "24-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["OSINFOR", "bosques", "fauna silvestre", "procedimiento sancionador", "PAU", "consulta pública"],
+    sumilla: "El OSINFOR, que supervisa el aprovechamiento de los bosques y la fauna silvestre, publica para comentarios el proyecto de su nuevo Reglamento de Procedimiento Administrativo Único (PAU). Ese reglamento define cómo se investiga y se sanciona: plazos, autoridades, instancias y audiencias. Todavía es un proyecto y no cambia las reglas actuales.",
+    aQuienAfecta: [
+      { quien: "Personas, empresas y comunidades supervisadas por el OSINFOR", como: "El reglamento definiría sus derechos y obligaciones cuando se les abra un procedimiento." },
+      { quien: "Ciudadanos y organizaciones", como: "Pueden enviar comentarios al proyecto." }
+    ],
+    queObliga: [
+      "El proyecto se publica en El Peruano, en el Portal de Transparencia y en www.gob.pe/osinfor (art. 1).",
+      "Los comentarios se presentan con el formato anexo a la resolución, en la sede central, en las oficinas desconcentradas o en el correo propuestanormativa@osinfor.gob.pe (art. 2).",
+      "La Dirección del Procedimiento Administrativo Sancionador Forestal y de Fauna Silvestre debe recibir y procesar los comentarios (art. 3)."
+    ],
+    plazosSanciones: [
+      "Comentarios: máximo 15 días calendario desde el día siguiente a la publicación (art. 2). Según nuestro cálculo, hasta el 7-1-2027.",
+      "La resolución no fija multas ni sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585429-1" }],
+    relacionadas: ["ley-29763"],
+    pendientes: [
+      "Qué cambia frente al reglamento actual (el proyecto está en un anexo que no se revisó).",
+      "Qué reglamento reemplazaría: la resolución no lo dice de forma expresa.",
+      "Fecha límite de comentarios: el 7-1-2027 es un cálculo, la norma solo da el número de días."
+    ],
+    revisada: false
+  },
+  {
+    id: "da-006-2026-bellavista-recicla",
+    titulo: "D.A. 006-2026-MDB: programa Recicla Bellavista 2026-2030",
+    tipo: "Decreto de alcaldía",
+    numero: "006-2026-MDB",
+    emisor: "Municipalidad Distrital de Bellavista",
+    publicada: "23 de diciembre de 2026",
+    tema: "residuos",
+    sector: "municipal",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2573854-1",
+    ultimaRevision: "24-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["Bellavista", "Callao", "reciclaje", "segregación en la fuente", "recolección selectiva", "residuos"],
+    sumilla: "Aprueba el programa de Bellavista para separar los residuos en casa o en el local y recoger por separado los reciclables, de 2026 a 2030. Se aplicará de forma progresiva en el distrito.",
+    aQuienAfecta: [
+      { quien: "Vecinos y comercios de Bellavista", como: "El programa busca que separen sus residuos; el detalle está en el anexo." },
+      { quien: "Municipalidad de Bellavista", como: "Debe ejecutar el programa, medir sus resultados e informar los avances." }
+    ],
+    queObliga: [
+      "Implementar el programa de forma progresiva, según las metas, el cronograma y los indicadores del anexo (art. 2).",
+      "La Gerencia de Medio Ambiente y Servicios a la Ciudad, con la Subgerencia de Limpieza Pública, conduce, ejecuta y supervisa el programa (art. 3).",
+      "Esa gerencia debe evaluar los indicadores y reportar los avances a la Gerencia Municipal (art. 5).",
+      "El decreto y su anexo completo deben publicarse en el portal de la municipalidad (art. 7)."
+    ],
+    plazosSanciones: [
+      "Periodo del programa: 2026-2030 (art. 1).",
+      "Presupuesto estimado: S/ 831 768,00 para todo el periodo. Es referencial y depende de que haya fondos disponibles (art. 4).",
+      "El decreto no fija multas ni sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2573854-1" }],
+    relacionadas: ["dleg-1278"],
+    pendientes: [
+      "Confirmar que es Bellavista, Callao: el texto revisado no indica la provincia.",
+      "Metas, cronograma, incentivos y obligaciones de los vecinos (están en el anexo, no se revisó)."
+    ],
+    revisada: false
   }
 ];
