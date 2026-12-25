@@ -42,7 +42,9 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  produce: "Producción (PRODUCE)",
+  vivienda: "Vivienda, Construcción y Saneamiento"
 };
 
 window.FICHAS = [
@@ -391,5 +393,216 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ds-019-2026-vivienda",
+    titulo: "Cambian las reglas ambientales para proyectos de vivienda, agua y saneamiento (D.S. 019-2026-VIVIENDA)",
+    tipo: "Decreto supremo",
+    numero: "019-2026-VIVIENDA",
+    emisor: "Ministerio de Vivienda, Construcción y Saneamiento",
+    publicada: "24 de diciembre de 2026",
+    tema: "eia",
+    sector: "vivienda",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586748-4",
+    ultimaRevision: "25-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["DIA", "saneamiento", "agua potable", "vivienda", "pozos", "aguas residuales", "vertimientos", "reúso", "ANA", "SERNANP", "D.S. 015-2012-VIVIENDA"],
+    sumilla: "Modifica el Reglamento de Protección Ambiental del sector Vivienda (D.S. 015-2012-VIVIENDA) para que la evaluación ambiental de estos proyectos sea más rápida. Permite evaluar obras públicas por tramos, avisar algunos cambios sin evaluación previa y perforar pozos de inmediato en emergencias. También libera de algunos trámites a pozos y a descargas pequeñas de aguas residuales.",
+    aQuienAfecta: [
+      { quien: "Titulares de proyectos de vivienda, urbanismo, construcción y saneamiento", como: "Cambian los plazos y trámites para obtener o modificar su estudio ambiental." },
+      { quien: "Empresas prestadoras de agua y saneamiento", como: "Pueden perforar pozos en emergencias y conservar pozos de reserva, con condiciones." },
+      { quien: "Entidades públicas que ejecutan obras por etapas", como: "Pueden tramitar un instrumento ambiental por cada tramo." },
+      { quien: "Comunidades vecinas a las obras", como: "Algunos cambios de un proyecto ya no pasarán por una evaluación previa; basta un aviso a la autoridad." }
+    ],
+    queObliga: [
+      "Comunicar los cambios menores de la lista del Anexo V a la autoridad competente y a la entidad de fiscalización ambiental antes de hacerlos. Es una declaración jurada y no se evalúa previamente (art. 29).",
+      "Esa vía no procede si el cambio se superpone, sin estar previsto en el estudio, con cuerpos de agua, áreas naturales protegidas, patrimonio arqueológico, ecosistemas frágiles o reservas indígenas, entre otros (art. 29.4).",
+      "Las obras públicas por tramos pueden tener un instrumento ambiental para cada uno, tramitado antes de ejecutarlo. No aplica a proyectos que en conjunto requieran un estudio detallado, categoría III (art. 10-A).",
+      "En una emergencia, los prestadores pueden perforar pozos sin los títulos previos de la ANA, pero deben avisar antes a la ANA y a la entidad de fiscalización (décima primera disposición complementaria final que se incorpora al reglamento).",
+      "Los proyectos con DIA o Ficha Técnica Ambiental que descargan 10 litros por segundo o menos no necesitan autorización de reúso, si el agua se usa para los mismos fines de su licencia (novena disposición complementaria final que se incorpora al reglamento)."
+    ],
+    plazosSanciones: [
+      "30 días hábiles como máximo para evaluar una DIA: hasta 20 de revisión y hasta 10 para resolver. Si la autoridad no responde, se aplica el silencio negativo (art. 11-B).",
+      "10 días hábiles para levantar observaciones, prorrogables una sola vez por hasta 10 más (art. 11-B).",
+      "1 año desde que termina la última etapa de una obra por tramos para presentar la actualización del instrumento ambiental de mayor categoría (art. 10-A).",
+      "Pozos de emergencia: hasta 30 días hábiles para comunicar que terminó la perforación y, desde esa comunicación, 1 año improrrogable para iniciar el trámite de los títulos (décima primera disposición complementaria final que se incorpora).",
+      "120 días hábiles, desde el día siguiente a la publicación, para que el ministerio actualice la Hoja de Ruta de Economía Circular en Agua Potable y Saneamiento al 2030 (segunda disposición complementaria final del decreto).",
+      "El decreto no fija multas ni sanciones nuevas."
+    ],
+    porQueImporta: "Define cuánto control ambiental previo tienen obras como redes de agua, plantas de tratamiento, pozos y viviendas. También deroga el D.S. 016-2012-VIVIENDA, que tenía los criterios para evaluar proyectos de saneamiento.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586748-4" }
+    ],
+    relacionadas: ["ley-27446", "ley-29338"],
+    pendientes: [
+      "Fecha de entrada en vigencia: el texto revisado no la fija de forma expresa.",
+      "Lista completa de actividades de los Anexos IV y V, y sus condiciones.",
+      "Umbrales del listado de inclusión que definen qué proyectos necesitan certificación ambiental.",
+      "Comparar cada plazo y número de artículo con el texto oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "ds-014-2026-minam-metales",
+    titulo: "Plan para personas expuestas a metales pesados se amplía hasta 2031 (D.S. 014-2026-MINAM)",
+    tipo: "Decreto supremo",
+    numero: "014-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "24 de diciembre de 2026",
+    tema: "general",
+    sector: "minam",
+    estado: "Vigente",
+    plazo: "2031-12-25",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586752-1",
+    ultimaRevision: "25-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["metales pesados", "salud ambiental", "contaminación", "Plan Especial Multisectorial", "D.S. 037-2021-MINAM", "remediación"],
+    sumilla: "Amplía por cinco años el Plan Especial Multisectorial para las personas expuestas a metales pesados y otras sustancias químicas tóxicas, aprobado en 2021. El plan seguirá del 25 de diciembre de 2026 al 25 de diciembre de 2031, con cronogramas e indicadores actualizados.",
+    aQuienAfecta: [
+      { quien: "Personas y comunidades expuestas a metales pesados y otros tóxicos", como: "Continúa el plan del Estado para atender su situación." },
+      { quien: "Ministerios, gobiernos regionales y municipalidades", como: "Deben ejecutar las acciones que les tocan según el Anexo." }
+    ],
+    queObliga: [
+      "El plan se amplía cinco años. Solo se ajustan el plazo y los instrumentos de seguimiento, según el Anexo (art. 1).",
+      "Las entidades nacionales, regionales y locales deben ejecutar las acciones que correspondan a sus competencias (art. 2).",
+      "La implementación es progresiva y se paga con el presupuesto de cada entidad y, si corresponde, con cooperación. No hay recursos adicionales del Tesoro Público (art. 3)."
+    ],
+    plazosSanciones: [
+      "Del 25-12-2026 al 25-12-2031: nuevo periodo del plan (art. 1).",
+      "El decreto no fija sanciones."
+    ],
+    porQueImporta: "Según el balance 2022-2025 que cita el propio decreto, cerca del 50 % de las 81 actividades del plan se ejecutó, el 37 % está en proceso y el 13 % sigue pendiente. La ampliación da más tiempo, pero no más presupuesto.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586752-1" },
+      { texto: "Infobae: el Gobierno prorroga cinco años el plan de metales pesados (24-12-2026)", url: "https://infobae.com/peru/2026/12/24/el-gobierno-de-peru-prorroga-otros-cinco-anos-su-plan-de-atencion-a-poblaciones-expuestas-a-metales-pesados" }
+    ],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Contenido del Anexo: cronograma, indicadores y responsables. No se pudo revisar.",
+      "Lista de zonas priorizadas por el plan.",
+      "Comparar fechas y porcentajes con el texto oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "rpcd-207-2026-oefa-ima",
+    titulo: "OEFA habilita a un nuevo grupo de empresas para registrar en línea sus monitoreos ambientales (Módulo IMA, sexta fase)",
+    tipo: "Resolución de Presidencia del Consejo Directivo",
+    numero: "000207-2026-OEFA/PCD",
+    emisor: "Organismo de Evaluación y Fiscalización Ambiental (OEFA)",
+    publicada: "24 de diciembre de 2026",
+    tema: "general",
+    sector: "minam",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586743-1",
+    ultimaRevision: "25-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["OEFA", "monitoreo ambiental", "Módulo IMA", "fiscalización ambiental", "informes"],
+    sumilla: "El Módulo IMA es el sistema en línea donde las empresas que fiscaliza el OEFA registran sus informes de monitoreo ambiental. Se habilita por fases. Esta resolución aprueba la lista de titulares de la sexta fase y ajusta las fechas de las dos siguientes.",
+    aQuienAfecta: [
+      { quien: "Empresas y titulares fiscalizados por el OEFA incluidos en la sexta fase", como: "Quedan habilitados para usar el Módulo IMA." },
+      { quien: "Titulares de las fases séptima y octava", como: "Ya tienen un mes previsto para su habilitación." }
+    ],
+    queObliga: [
+      "Ajusta el cronograma de habilitación de las fases que faltan (art. 1).",
+      "Aprueba la lista de titulares habilitados en la sexta fase, que está en el Anexo (art. 2).",
+      "La lista se publica en el portal institucional y en el portal de transparencia del OEFA (art. 3)."
+    ],
+    plazosSanciones: [
+      "Diciembre de 2026: sexta fase (art. 1).",
+      "Enero de 2027: séptima fase (art. 1).",
+      "Junio de 2027: octava fase (art. 1).",
+      "La resolución no fija sanciones ni nuevos plazos para entregar informes."
+    ],
+    porQueImporta: "Los informes de monitoreo muestran si una empresa cumple sus compromisos ambientales. Tenerlos en un solo sistema ayuda al OEFA a detectar problemas más rápido.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586743-1" },
+      { texto: "IUS Latin: Resolución 00028-2021-OEFA/CD, que creó el Módulo IMA", url: "https://iuslatin.pe/oefa-aprueban-el-procedimiento-de-registro-de-informes-de-monitoreo-ambiental-resolucion-00028-2021-oefa-cd/" }
+    ],
+    relacionadas: ["ley-28611", "ley-27446"],
+    pendientes: [
+      "Lista de empresas de la sexta fase: está en el Anexo, en la web del OEFA.",
+      "Desde cuándo es obligatorio el uso del módulo para cada fase y qué pasa si no se usa (Resolución 00028-2021-OEFA/CD)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-454-2026-produce-anguila",
+    titulo: "Cuota de pesca de anguila 2027: 5 733 toneladas (R.M. 00454-2026-PRODUCE)",
+    tipo: "Resolución ministerial",
+    numero: "00454-2026-PRODUCE",
+    emisor: "Ministerio de la Producción (PRODUCE)",
+    publicada: "24 de diciembre de 2026",
+    tema: "general",
+    sector: "produce",
+    estado: "Vigente",
+    plazo: "2027-12-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586620-1",
+    ultimaRevision: "25-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca", "anguila", "cuota", "IMARPE", "talla mínima", "embarcaciones de menor escala"],
+    sumilla: "Fija en 5 733 toneladas la cantidad máxima de anguila que se puede pescar en 2027. Solo pueden hacerlo embarcaciones de menor escala con permiso vigente. También pone reglas para proteger a los ejemplares pequeños.",
+    aQuienAfecta: [
+      { quien: "Armadores de embarcaciones de menor escala con permiso para anguila", como: "Pueden pescar hasta que se alcance la cuota y deben reportar a diario." },
+      { quien: "Plantas que procesan anguila", como: "Solo pueden recibir pesca autorizada y que cumpla la talla." }
+    ],
+    queObliga: [
+      "Pescar solo con permiso vigente, equipo satelital y descarga en puntos autorizados, y presentar una declaración jurada diaria (art. 2, literal A).",
+      "Las plantas solo procesan anguilas de 42 cm o más, con una tolerancia de 20 % por debajo de esa talla, y declaran a diario lo que reciben (art. 2, literal B).",
+      "Devolver al mar, durante la faena, los ejemplares menores a la talla mínima atrapados en las trampas (art. 3.1).",
+      "Llevar a bordo a un técnico del IMARPE cuando este lo pida, y dar facilidades para el muestreo y la fiscalización (art. 4)."
+    ],
+    plazosSanciones: [
+      "31-12-2027: fecha máxima de la pesca. Puede cerrar antes si se alcanza la cuota o si lo recomienda el IMARPE (art. 1).",
+      "Suspensión de hasta 7 días en una zona si los ejemplares pequeños superan el 20 % durante 3 días seguidos o 5 días alternos en una semana. Si se repite, el plazo se duplica (art. 3.2).",
+      "La resolución no fija montos de multa: remite a la Ley General de Pesca y al Reglamento de Fiscalización y Sanción, D.S. 017-2017-PRODUCE (art. 6)."
+    ],
+    porQueImporta: "Según el IMARPE, citado en la resolución, la anguila está en plena explotación y el 22,6 % de los ejemplares de 2026 estuvo por debajo de la talla mínima, más que el 20 % permitido.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586620-1" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Fecha exacta de inicio de la temporada 2027.",
+      "Lista de puntos de desembarque autorizados: se aprueba en otra resolución.",
+      "Comparar cuota, tallas y tolerancias con el texto oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-451-2026-produce-bacalao",
+    titulo: "Límite de pesca de bacalao de profundidad 2027: 170 toneladas (R.M. 00451-2026-PRODUCE)",
+    tipo: "Resolución ministerial",
+    numero: "00451-2026-PRODUCE",
+    emisor: "Ministerio de la Producción (PRODUCE)",
+    publicada: "24 de diciembre de 2026",
+    tema: "general",
+    sector: "produce",
+    estado: "Vigente",
+    plazo: "2027-12-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586407-1",
+    ultimaRevision: "25-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["pesca", "bacalao de profundidad", "límite de captura", "IMARPE", "palangre", "bitácora de pesca"],
+    sumilla: "Fija en 170 toneladas la cantidad máxima de bacalao de profundidad que se puede pescar en 2027. La temporada empieza el 1 de enero y cada embarcación debe entregar su registro de pesca al IMARPE.",
+    aQuienAfecta: [
+      { quien: "Armadores con permiso de pesca de bacalao de profundidad", como: "Pueden pescar hasta que se alcance el límite y deben entregar su bitácora." }
+    ],
+    queObliga: [
+      "Respetar el límite de 170 toneladas para 2027, que se puede modificar si lo propone el IMARPE (art. 1).",
+      "Llenar la bitácora de pesca con el formato oficial y enviarla al IMARPE por correo electrónico, con copia a la dirección de fiscalización de PRODUCE (art. 3).",
+      "Cumplir el reglamento de esta pesquería, R.M. 236-2001-PE (art. 4).",
+      "Embarcar observadores científicos o fiscalizadores cuando se les pida, con alojamiento, comida y seguridad (art. 7)."
+    ],
+    plazosSanciones: [
+      "Del 1-1-2027 al 31-12-2027. Puede cerrar antes si se alcanza el límite o si lo recomienda el IMARPE (art. 2).",
+      "72 horas desde la llegada a puerto para entregar la bitácora. Quien no la entregue no podrá participar en las investigaciones del IMARPE en 2027 (art. 3).",
+      "La resolución no fija montos de multa: remite a la Ley General de Pesca y al Reglamento de Fiscalización y Sanción, D.S. 017-2017-PRODUCE (art. 8)."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586407-1" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Zonas y tallas mínimas: esta resolución no las menciona; revisar la R.M. 236-2001-PE.",
+      "Comparar el límite y los plazos con el texto oficial."
+    ],
+    revisada: false
   }
 ];
