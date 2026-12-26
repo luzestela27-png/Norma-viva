@@ -42,7 +42,9 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  pcm: "Presidencia del Consejo de Ministros (PCM)",
+  municipal: "Municipalidades"
 };
 
 window.FICHAS = [
@@ -391,5 +393,210 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "ds-017-2026-midagri-retribucion-agua",
+    titulo: "Cuánto se paga en 2027 por usar agua y por verter aguas residuales tratadas (D.S. 017-2026-MIDAGRI)",
+    tipo: "Decreto supremo",
+    numero: "017-2026-MIDAGRI",
+    emisor: "Ministerio de Desarrollo Agrario y Riego (MIDAGRI)",
+    publicada: "25 de diciembre de 2026",
+    tema: "agua",
+    sector: "midagri",
+    estado: "Publicada; rige desde el 1-1-2027",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586951-1",
+    ultimaRevision: "26-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["ANA", "retribución económica", "uso del agua", "vertimientos", "aguas residuales", "agua subterránea", "acuíferos", "minería", "tarifas 2027"],
+    sumilla: "Fija cuánto pagarán en 2027 quienes usan agua de ríos, acuíferos o del mar, y quienes vierten aguas residuales tratadas. El monto cambia según el uso y según cuánta agua hay en la zona: donde el agua escasea o el acuífero está sobreexplotado, se paga más.",
+    aQuienAfecta: [
+      { quien: "Empresas mineras e industriales con derecho de uso de agua", como: "Pagan por metro cúbico, con valores más altos donde hay menos agua." },
+      { quien: "Usuarios agrarios", como: "Pagan según los valores de los Anexos si usan agua superficial, o según el estado del acuífero si usan agua subterránea." },
+      { quien: "Usuarios de agua para uso poblacional", como: "Tienen valores propios, más bajos que los industriales y mineros." },
+      { quien: "Titulares de autorizaciones de vertimiento", como: "Pagan según el tipo de agua residual y la sensibilidad del lugar donde la vierten." },
+      { quien: "Organizaciones comunales de saneamiento rural", como: "Tienen una tarifa plana si cuentan con autorización de vertimiento." }
+    ],
+    queObliga: [
+      "Agua superficial para minería: S/ 0,1322 por m³ donde la disponibilidad es alta, S/ 0,2644 donde es media y S/ 0,3966 donde es baja. Uso industrial: S/ 0,1028, S/ 0,2056 y S/ 0,3084 (art. 2.1).",
+      "Agua superficial para uso poblacional: S/ 0,0057, S/ 0,0228 y S/ 0,0399 por m³, con la misma escala de disponibilidad alta, media y baja (art. 2.1).",
+      "Agua subterránea: el valor depende de si el acuífero está subexplotado, en equilibrio o sobreexplotado. En minería va de S/ 0,1322 a S/ 0,3966 por m³ y en uso agrario de S/ 0,0011 a S/ 0,0033 (art. 6.1).",
+      "Agua de mar para actividades productivas: S/ 0,0025 por m³ (art. 7). El uso acuícola no paga en 2027 (art. 2.2).",
+      "Vertimientos: quien vierte hasta 100 000 m³ al año paga como si vertiera 100 000 m³ (art. 9.2). Las organizaciones comunales de saneamiento rural con autorización pagan una tarifa plana de S/ 89 (art. 9.3)."
+    ],
+    plazosSanciones: [
+      "1-1-2027: entra en vigencia (disposición complementaria final única). Los valores son para 2027.",
+      "El texto revisado no fija fechas de pago, intereses ni sanciones."
+    ],
+    porQueImporta: "El Estado cobra más donde el agua escasea, como incentivo para cuidarla. Según los considerandos, el aumento busca cubrir la inflación (4,06 % entre agosto de 2025 y agosto de 2026) y no es un alza real.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586951-1" }
+    ],
+    relacionadas: ["ley-29338"],
+    pendientes: [
+      "Valores para uso agrario superficial: están en los Anexos, que no aparecen en la versión web.",
+      "Tabla de valores por vertimiento (art. 9.1) y volúmenes límite de las tarifas planas (art. 8): solo están en el PDF oficial.",
+      "Forma y fechas de pago: las regula otra norma de la ANA, por identificar.",
+      "Comparar cada monto con el PDF oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "du-026-2026-el-nino-agua",
+    titulo: "Emergencia por El Niño: pozos con autorización automática y obras urgentes de drenaje (D.U. 026-2026)",
+    tipo: "Decreto de urgencia",
+    numero: "026-2026",
+    emisor: "Poder Ejecutivo",
+    publicada: "25 de diciembre de 2026",
+    tema: "agua",
+    sector: "pcm",
+    estado: "Vigente",
+    plazo: "2027-12-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586967-1",
+    ultimaRevision: "26-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Fenómeno El Niño", "emergencia", "ANA", "pozos", "agua subterránea", "EPS", "drenaje pluvial", "agua potable", "residuos"],
+    sumilla: "Da medidas excepcionales para los distritos en emergencia por El Niño 2026-2027. La ANA autorizará de forma automática pozos de reemplazo o respaldo para las empresas de agua potable. También permite obras urgentes para evacuar el agua acumulada sin licencia municipal previa.",
+    aQuienAfecta: [
+      { quien: "Empresas prestadoras de agua y saneamiento (EPS)", como: "Pueden obtener de forma automática la autorización y la licencia de pozos de reemplazo o respaldo, con condiciones." },
+      { quien: "Ministerio de Vivienda, gobiernos regionales y municipalidades", como: "Pueden hacer trabajos urgentes de drenaje y deben coordinar y reponer lo que rompan." },
+      { quien: "Población de distritos en emergencia por El Niño", como: "Habrá obras de drenaje, pozos de respaldo y camiones cisterna con autorización sanitaria." }
+    ],
+    queObliga: [
+      "Para la autorización automática de un pozo, la EPS presenta un informe técnico firmado que certifique que no aumenta el volumen ni cambia el uso autorizados, que el pozo está en el mismo acuífero y que es necesario para asegurar el agua potable (art. 10).",
+      "La ANA mantiene la fiscalización posterior y puede tomar medidas si hay incumplimientos o daño al recurso hídrico (art. 10).",
+      "Los trabajos urgentes para evacuar agua necesitan una Ficha de Actuación Inmediata con la ubicación, el peligro, los trabajos y el responsable técnico (art. 11.2). Pueden empezar sin permiso municipal si esperar impide contener el peligro (art. 11.3).",
+      "La municipalidad sigue a cargo de la limpieza pública y la recolección de residuos en las zonas intervenidas (art. 4.10).",
+      "Las entidades deben reponer la infraestructura pública afectada. Las zanjas o canales provisionales de drenaje pueden quedarse si se firma un acta con el gobierno local (segunda disposición complementaria final)."
+    ],
+    plazosSanciones: [
+      "31-12-2027: termina la vigencia del decreto (sexta disposición complementaria final).",
+      "24 horas desde el inicio de los trabajos, como máximo, para coordinar con las empresas de agua, electricidad, gas y telecomunicaciones (art. 11.3).",
+      "5 días hábiles para resolver la autorización sanitaria de camiones cisterna. Si no hay respuesta, se entiende denegada (tercera disposición complementaria final).",
+      "El texto revisado no fija multas."
+    ],
+    porQueImporta: "Agiliza el acceso al agua en la emergencia, pero pasa a una revisión posterior el control de pozos que normalmente se evalúan antes. El texto revisado no menciona la certificación ambiental.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586967-1" }
+    ],
+    relacionadas: ["ley-29338"],
+    pendientes: [
+      "Lista de distritos con declaratoria de emergencia vigente por El Niño 2026-2027.",
+      "Confirmar si alguna de estas obras necesita certificación ambiental según otras normas.",
+      "Comparar plazos y números de artículo con el texto oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-399-2026-minam-contingencias",
+    titulo: "Guía para elaborar el Plan de Contingencias de los estudios ambientales (R.M. D000399-2026-MINAM)",
+    tipo: "Resolución ministerial",
+    numero: "D000399-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "25 de diciembre de 2026",
+    tema: "eia",
+    sector: "minam",
+    estado: "Publicada",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586896-1",
+    ultimaRevision: "26-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["SEIA", "Plan de Contingencias", "estudio ambiental", "DIA", "EIA", "emergencia ambiental", "guía"],
+    sumilla: "Aprueba la Guía 001-2026-MINAM, que orienta cómo preparar el Plan de Contingencias: la parte del estudio ambiental que explica qué hará un proyecto ante accidentes y emergencias ambientales. Ese plan ya era obligatorio; la guía da criterios técnicos para hacerlo.",
+    aQuienAfecta: [
+      { quien: "Titulares de proyectos que necesitan certificación ambiental", como: "Tienen una guía para elaborar el Plan de Contingencias de su estudio." },
+      { quien: "Consultoras ambientales", como: "Cuentan con criterios y métodos comunes para formular el plan." },
+      { quien: "Comunidades cercanas a proyectos", como: "Pueden usar la guía como referencia para revisar cómo se prepara un proyecto ante una emergencia." }
+    ],
+    queObliga: [
+      "Aprueba la guía como parte de la resolución (art. 1).",
+      "La resolución y la guía se publican en la web del MINAM el mismo día que en El Peruano (art. 2).",
+      "La obligación de incluir un Plan de Contingencias no nace de esta guía: viene del art. 28 del Reglamento de la Ley del SEIA (D.S. 019-2009-MINAM) y alcanza a los estudios de categorías I, II y III, según los considerandos."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos ni sanciones."
+    ],
+    porQueImporta: "Cumple un mandato del reglamento de la Ley 32106, de Declaratoria de Emergencia Ambiental (D.S. 009-2025-MINAM). Un buen Plan de Contingencias ayuda a responder rápido ante un derrame o un accidente.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586896-1" },
+      { texto: "Proyecto de la guía publicado antes para comentarios, en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2531907-1" }
+    ],
+    relacionadas: ["ley-27446", "ley-28611"],
+    pendientes: [
+      "Contenido de la guía: está en la web del MINAM y no se pudo revisar.",
+      "Si la guía es solo orientativa o si la autoridad la exigirá: la resolución no lo dice de forma expresa.",
+      "Qué pasa con los estudios que ya están en evaluación."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-400-2026-minam-creditos-biodiversidad",
+    titulo: "Guía para proyectos de créditos de biodiversidad (R.M. D000400-2026-MINAM)",
+    tipo: "Resolución ministerial",
+    numero: "D000400-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "25 de diciembre de 2026",
+    tema: "bosques",
+    sector: "minam",
+    estado: "Publicada",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586906-1",
+    ultimaRevision: "26-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["biodiversidad", "créditos de biodiversidad", "conservación", "financiamiento", "Kunming-Montreal", "guía"],
+    sumilla: "Aprueba la Guía 002-2026-MINAM, que orienta cómo diseñar y desarrollar proyectos de créditos de biodiversidad \"de tipo contributivo\". Los créditos de biodiversidad son un mecanismo para financiar la conservación y recuperación de la naturaleza.",
+    aQuienAfecta: [
+      { quien: "Quienes quieran desarrollar proyectos de créditos de biodiversidad", como: "Tienen una guía del MINAM para diseñarlos. La resolución no detalla quiénes pueden participar." }
+    ],
+    queObliga: [
+      "Aprueba la guía como parte de la resolución (art. 1).",
+      "La resolución y la guía se publican en la web del MINAM el mismo día que en El Peruano (art. 2).",
+      "Según los considerandos, la guía busca que los resultados sean positivos, adicionales, duraderos, trazables y sin doble conteo, con integridad ambiental, social, cultural y financiera."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos ni sanciones."
+    ],
+    porQueImporta: "La meta 19 del Marco Mundial de Biodiversidad de Kunming-Montreal menciona estos créditos como forma de financiar la conservación, con salvaguardas ambientales y sociales. Contar con reglas claras ayuda a evitar proyectos sin resultados reales.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586906-1" }
+    ],
+    relacionadas: ["ley-28611", "ley-29763", "ley-30754"],
+    pendientes: [
+      "Contenido de la guía: está en la web del MINAM y no se pudo revisar.",
+      "Definición oficial de crédito \"de tipo contributivo\": la resolución no la incluye.",
+      "Qué salvaguardas prevé la guía para comunidades y pueblos indígenas."
+    ],
+    revisada: false
+  },
+  {
+    id: "ord-237-mdmp-comision-ambiental",
+    titulo: "Mi Perú (Callao) adecúa su Comisión Ambiental Municipal (Ordenanza 237-MDMP)",
+    tipo: "Ordenanza municipal",
+    numero: "237-MDMP",
+    emisor: "Municipalidad Distrital de Mi Perú",
+    publicada: "25 de diciembre de 2026",
+    tema: "general",
+    sector: "municipal",
+    estado: "Publicada",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586622-1",
+    ultimaRevision: "26-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Mi Perú", "Callao", "Comisión Ambiental Municipal", "CAM", "participación ciudadana", "Ley 28245", "gestión ambiental local"],
+    sumilla: "Actualiza la Comisión Ambiental Municipal del distrito de Mi Perú para que cumpla el nuevo reglamento nacional de gestión ambiental. En la comisión participan la municipalidad, vecinos, organizaciones e instituciones del distrito.",
+    aQuienAfecta: [
+      { quien: "Vecinos y organizaciones de Mi Perú", como: "Tienen representantes en la comisión que propone y acuerda las prioridades ambientales del distrito." },
+      { quien: "Municipalidad Distrital de Mi Perú", como: "Preside la comisión y se encarga de su secretaría técnica." }
+    ],
+    queObliga: [
+      "Adecúa la comisión al Reglamento de la Ley 28245, aprobado por el D.S. 014-2024-MINAM (art. 1).",
+      "La integran 13 representantes. La preside el gerente municipal, y participan asentamientos humanos, un mercado, un comedor vecinal, una organización ambiental, la UGEL y la comisaría, entre otros (art. 2).",
+      "La comisión aprueba la Matriz Local de Prioridades Ambientales y Climáticas, hace seguimiento a sus acciones y participa en los planes de cambio climático y de residuos sólidos (art. 3).",
+      "Aprueba el Reglamento Interno de la comisión, que está en un anexo (art. 4)."
+    ],
+    plazosSanciones: [
+      "La ordenanza no fija plazos propios ni sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586622-1" }
+    ],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Reglamento Interno: está en un anexo que no se pudo revisar.",
+      "Fecha de entrada en vigencia: el texto revisado no la indica.",
+      "Lista completa de los 13 representantes."
+    ],
+    revisada: false
   }
 ];
