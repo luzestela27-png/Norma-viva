@@ -42,7 +42,8 @@ window.SECTORES = {
   minam: "Ambiente (MINAM)",
   minem: "Energía y Minas (MINEM)",
   midagri: "Desarrollo Agrario y Riego (MIDAGRI)",
-  defensa: "Defensa (DICAPI)"
+  defensa: "Defensa (DICAPI)",
+  regional: "Gobiernos regionales"
 };
 
 window.FICHAS = [
@@ -391,5 +392,89 @@ window.FICHAS = [
     relacionadas: ["ley-27446", "dleg-1278", "ley-29338"],
     pendientes: [],
     revisada: true
+  },
+  {
+    id: "or-011-2026-ayacucho-mineria",
+    titulo: "Ayacucho cambia sus reglas de fiscalización y sanción en seguridad minera (Ordenanza 011-2026-GRA/CR)",
+    tipo: "Ordenanza regional",
+    numero: "011-2026-GRA/CR",
+    emisor: "Gobierno Regional de Ayacucho (Consejo Regional)",
+    publicada: "26 de diciembre de 2026 (promulgada el 23-12-2026)",
+    tema: "mineria",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586844-1",
+    ultimaRevision: "27-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["Ayacucho", "pequeña minería", "minería artesanal", "minería informal", "minería ilegal", "seguridad y salud ocupacional", "fiscalización", "sanciones"],
+    sumilla: "Aprueba un nuevo reglamento regional para fiscalizar y sancionar las faltas de seguridad y salud en el trabajo minero. Abarca a la pequeña minería, la minería artesanal y las actividades mineras informales e ilegales de Ayacucho, y reemplaza las reglas de 2016. El reglamento completo no aparece en la publicación de El Peruano: la ordenanza dice que se publicará en la web del Gobierno Regional.",
+    aQuienAfecta: [
+      { quien: "Pequeños productores mineros y mineros artesanales de Ayacucho", como: "Serán fiscalizados y sancionados con el nuevo reglamento de seguridad y salud en el trabajo." },
+      { quien: "Quienes realizan minería informal o ilegal en la región", como: "También están dentro del alcance del reglamento." },
+      { quien: "Dirección Regional de Energía y Minas e Hidrocarburos de Ayacucho", como: "Es la autoridad regional del sector y se encarga de publicar la norma." }
+    ],
+    queObliga: [
+      "Aprueba el nuevo Reglamento de Fiscalización, Aplicación de Infracciones y Sanciones en Seguridad y Salud Ocupacional en Minería, con 81 artículos, 9 disposiciones complementarias y finales, y 10 anexos (art. primero).",
+      "Deroga por completo la Ordenanza Regional 024-2016-GRA/CR, que regulaba antes esta fiscalización (art. segundo).",
+      "Encarga a la Dirección Regional de Energía y Minas publicar la norma en El Peruano y en el portal del Gobierno Regional (art. tercero)."
+    ],
+    plazosSanciones: [
+      "La ordenanza publicada no detalla multas, infracciones ni plazos para defenderse o apelar. Eso debe consultarse en el reglamento adjunto.",
+      "Vigencia: la ordenanza cita la regla general de que las normas regionales rigen desde el día siguiente de su publicación, salvo que fijen otro plazo (art. 42 de la Ley 27867)."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586844-1" },
+      { texto: "Ordenanza 024-2016-GRA/CR, derogada (El Peruano)", url: "https://busquedas.elperuano.pe/dispositivo/NL/1604965-1" }
+    ],
+    relacionadas: ["reinfo-ampliacion-2026"],
+    pendientes: [
+      "Conseguir el reglamento completo en la web del Gobierno Regional de Ayacucho y agregar obligaciones, infracciones, multas y plazos.",
+      "Confirmar si el reglamento fija una fecha de vigencia propia.",
+      "Fecha de aprobación por el Consejo Regional: el texto menciona tanto el 3 como el 10 de diciembre de 2026.",
+      "Confirmar si el reglamento incluye obligaciones ambientales o solo de seguridad y salud en el trabajo."
+    ],
+    revisada: false
+  },
+  {
+    id: "or-015-2026-san-martin-territorio",
+    titulo: "San Martín crea su Comisión Regional de Ordenamiento Territorial (Ordenanza 015-2026-GRSM/CR)",
+    tipo: "Ordenanza regional",
+    numero: "015-2026-GRSM/CR",
+    emisor: "Gobierno Regional de San Martín (Consejo Regional)",
+    publicada: "26 de diciembre de 2026 (aprobada el 10-12-2026, firmada el 16-12-2026)",
+    tema: "general",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2586850-1",
+    ultimaRevision: "27-dic-2026 · borrador automático, falta verificar",
+    etiquetas: ["San Martín", "ordenamiento territorial", "Autoridad Regional Ambiental", "pueblos indígenas", "SERNANP", "SERFOR", "Ley 32279"],
+    sumilla: "Crea una comisión permanente que acompañará la elaboración del Plan de Ordenamiento Territorial de San Martín, es decir, cómo se organiza el uso del territorio de la región. Reúne a 33 integrantes, entre ellos autoridades ambientales, alcaldes provinciales y representantes de pueblos indígenas. Su opinión debe pedirse, pero no es obligatorio seguirla.",
+    aQuienAfecta: [
+      { quien: "Gobierno Regional de San Martín", como: "Debe consultar a la Comisión antes de proponer políticas, planes u ordenanzas que incidan en el territorio." },
+      { quien: "Municipalidades provinciales", como: "Los alcaldes de 10 provincias integran la Comisión, que puede opinar sobre planes municipales." },
+      { quien: "Pueblos indígenas", como: "Tienen representación en la Comisión." },
+      { quien: "SERNANP, SERFOR y la autoridad del agua", como: "Participan con representantes." }
+    ],
+    queObliga: [
+      "Crea la Comisión Regional de Ordenamiento Territorial, permanente, para proponer acciones, recomendar y hacer seguimiento (art. 3).",
+      "La Comisión acompaña la elaboración del Plan de Ordenamiento Territorial regional, promueve la participación ciudadana e informa al Consejo Regional (art. 5).",
+      "Los órganos del Gobierno Regional deben pedir su opinión antes de proponer políticas, planes u ordenanzas con incidencia territorial. La opinión no es vinculante, pero apartarse de ella exige explicar los motivos (art. 6).",
+      "La Autoridad Regional Ambiental ejerce la Secretaría Técnica, a través de su Dirección de Gestión Territorial (art. 8).",
+      "Deroga la Ordenanza Regional 008-2009-GRSM/CR, que creó la comisión anterior (art. 1)."
+    ],
+    plazosSanciones: [
+      "7 días hábiles desde la publicación: se designa a los representantes alternos (art. 9).",
+      "10 días hábiles como máximo desde la publicación: se instala la Comisión (art. 11).",
+      "20 días hábiles como máximo desde la instalación: se aprueba el reglamento interno (art. 12).",
+      "15 días hábiles: los órganos regionales que no implementen un acuerdo deben sustentar por qué (art. 6).",
+      "La ordenanza no fija multas. El incumplimiento injustificado de funcionarios se remite al órgano competente para ver responsabilidades disciplinarias (art. 6)."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2586850-1" }],
+    relacionadas: ["ley-28611"],
+    pendientes: [
+      "Comparar cada artículo y plazo con el texto oficial.",
+      "Confirmar la lista completa de los 33 integrantes (art. 4).",
+      "Seguir la aprobación del reglamento interno."
+    ],
+    revisada: false
   }
 ];
