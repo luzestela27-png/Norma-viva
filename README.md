@@ -11,7 +11,7 @@ Norma Viva es un observatorio gratuito y sin fines de lucro. Ayuda a comunidades
 3. **Filtros por tema, sector y entidad.** Temas como minería, bosques u olas y rompientes, sectores del Estado como MINAM, MINEM o MIDAGRI, y la entidad que emitió la norma, como OEFA o ANA. También puedes ver solo las fichas ya revisadas.
 4. **Mapa del Perú por departamento.** Capas de minería en pequeña escala, bosque amazónico y rompientes protegidas. Al tocar una región o una ola aparecen las normas que más pesan ahí.
 
-La web **no guarda datos personales**: no tiene cuentas, formularios, boletín de correos ni cookies de seguimiento.
+La web **no guarda datos personales**: no tiene cuentas, boletín de correos ni cookies de seguimiento. El formulario para reportar errores es de Google, es opcional y no pide nombre ni correo.
 
 Las fichas se preparan con ayuda de inteligencia artificial y se revisan a mano. Son información general, no asesoría legal. En caso de duda prevalece el texto publicado en El Peruano.
 
