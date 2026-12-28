@@ -3030,5 +3030,59 @@ window.FICHAS = [
       "Actualizar cuando se apruebe la nueva ordenanza de Lima."
     ],
     revisada: false
+  },
+  {
+    id: "ds-034-2026-em-emergencia-electrica",
+    titulo: "Emergencia del sistema eléctrico por El Niño, de enero a mayo de 2027 (D.S. 034-2026-EM)",
+    tipo: "Decreto supremo",
+    numero: "034-2026-EM",
+    emisor: "Ministerio de Energía y Minas (MINEM)",
+    publicada: "27 de diciembre de 2026 (edición extraordinaria)",
+    tema: "clima",
+    sector: "minem",
+    estado: "Publicada; rige desde el 1-1-2027",
+    plazo: "2027-05-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/EX/2587017-1",
+    ultimaRevision: "28-dic-2026 · borrador con IA, falta verificar",
+    etiquetas: ["Fenómeno El Niño", "emergencia", "electricidad", "energía", "luz", "cortes de luz", "eficiencia energética", "ahorro de energía", "altas temperaturas", "OSINERGMIN", "COES", "SENAMHI"],
+    sumilla: "Declara en emergencia el sistema eléctrico del país del 1 de enero al 31 de mayo de 2027, porque el calor de El Niño aumenta el consumo de luz y sobrecarga las redes. Permite medidas temporales para evitar cortes, flexibiliza algunas reglas de calidad del servicio en las zonas más calurosas y ordena a las entidades del Estado ahorrar energía. A los hogares solo les hace recomendaciones.",
+    aQuienAfecta: [
+      { quien: "Usuarios de electricidad", como: "En las zonas con más calor, el voltaje puede bajar más de lo habitual entre las 11:00 y las 17:00. Tampoco se aplican las compensaciones por cortes no programados causados por altas temperaturas." },
+      { quien: "Empresas distribuidoras de electricidad", como: "Pueden pedir al MINEM medidas temporales si sus equipos están sobrecargados o en riesgo de estarlo." },
+      { quien: "Entidades y empresas del Estado", como: "Deben aplicar medidas de ahorro de energía en sus locales." },
+      { quien: "OSINERGMIN y COES", como: "Deben aprobar las reglas para aplicar el decreto." }
+    ],
+    queObliga: [
+      "Las entidades y empresas del Estado deben usar la energía de forma eficiente: apagar equipos y luces que no se necesiten, aprovechar la luz natural y desconectar equipos no esenciales al terminar la jornada (art. 7.2).",
+      "Ese ahorro no puede afectar la salud, la cadena de frío, el abastecimiento de agua, la seguridad ni los servicios esenciales (art. 7.3).",
+      "El MINEM debe difundir el uso eficiente de la energía y coordinar con las distribuidoras para avisar los horarios de mayor exigencia. Cambiar el horario de consumo es voluntario para los usuarios (art. 7.1).",
+      "La distribuidora que quiera medidas temporales debe presentar al MINEM una solicitud con sustento técnico (art. 5, primera disposición que agrega al D.S. 044-2014-EM).",
+      "La distribuidora debe reportar cada mes a OSINERGMIN. Los costos reconocidos se cubren con un cargo de confiabilidad que se aplica a toda la demanda del sistema (art. 5, segunda disposición que agrega al D.S. 044-2014-EM)."
+    ],
+    plazosSanciones: [
+      "Del 1-1-2027 al 31-5-2027: dura la emergencia (art. 3).",
+      "7 días hábiles, como máximo: el MINEM evalúa la solicitud de la distribuidora (art. 5).",
+      "15 días calendario desde que el decreto entra en vigencia: OSINERGMIN y el COES aprueban las reglas para aplicar el art. 4 (segunda disposición complementaria final).",
+      "15 días calendario: OSINERGMIN aprueba el procedimiento del cargo de confiabilidad (tercera disposición complementaria final).",
+      "El texto revisado no crea multas. Suspende sanciones y compensaciones por cortes no programados debidos a altas temperaturas, y sanciones por fallas en la atención comercial. Solo vale donde el SENAMHI registre más de 2 °C de aumento en la temperatura máxima frente al mismo mes de 2026 (art. 4, literales b y c)."
+    ],
+    porQueImporta: "Muestra cómo El Niño afecta un servicio básico y promueve el ahorro de energía. El decreto permite contratar generación adicional y equipos de emergencia, pero en el texto revisado no encontramos reglas sobre sus emisiones, su ruido o su certificación ambiental.",
+    fechasClave: [
+      { fecha: "27-12-2026", texto: "Se publica el decreto en edición extraordinaria." },
+      { fecha: "1-1-2027", texto: "Entra en vigencia y empieza la emergencia." },
+      { fecha: "31-5-2027", texto: "Termina la emergencia.", destacar: true }
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2587017-1" },
+      { texto: "Recomendaciones del anexo, según La República", url: "https://larepublica.pe/economia/2026/12/27/gobierno-declara-en-emergencia-el-sistema-electrico-hasta-mayo-de-2027-que-medidas-deberan-aplicar-los-usuarios-731970" }
+    ],
+    relacionadas: ["du-026-2026-el-nino-agua", "sunass-052-2026-el-nino", "ds-016-2026-produce-emergencia"],
+    pendientes: [
+      "Leer el anexo oficial con las recomendaciones de ahorro: solo está en la versión PDF. La prensa dice que sugiere usar el aire acondicionado entre 23 °C y 25 °C y mover consumos fuera de las 11:00 a 17:00.",
+      "Confirmar si la generación adicional o de emergencia necesita certificación ambiental según otras normas.",
+      "Revisar el texto completo del art. 6.1, que no se ve en la versión web.",
+      "Comparar plazos y números de artículo con el texto oficial."
+    ],
+    revisada: false
   }
 ];
