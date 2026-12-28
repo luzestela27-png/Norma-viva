@@ -101,31 +101,31 @@ window.FICHAS = [
     publicada: "26 de diciembre de 2025 (promulgada el 25-12-2025)",
     tema: "mineria",
     sector: "congreso",
-    estado: "Vigente hasta el 31-12-2026",
-    plazo: "2026-12-31",
+    estado: "Prórroga declarada inconstitucional por el TC",
     urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2471915-1",
-    ultimaRevision: "27-dic-2026 · corregida con IA según el texto oficial, falta validación legal",
-    etiquetas: ["REINFO", "formalización", "pequeña minería", "minería artesanal", "Ley MAPE", "Madre de Dios", "D. Leg. 1293", "D. Leg. 1107"],
-    sumilla: "Modifica el D. Leg. 1293 para extender el proceso de formalización de la pequeña minería y la minería artesanal hasta el 31 de diciembre de 2026, o hasta que entre en vigencia la Ley MAPE, lo que ocurra primero. Además exige actualizar la ubicación de las operaciones y endurece los controles a quienes compran minerales.",
+    ultimaRevision: "27-dic-2026 · corregida con IA según el texto oficial y el fallo del TC, falta validación legal",
+    etiquetas: ["REINFO", "Tribunal Constitucional", "Sentencia 256/2026", "formalización", "pequeña minería", "minería artesanal", "Ley MAPE", "Madre de Dios", "D. Leg. 1293", "D. Leg. 1107"],
+    sumilla: "El Tribunal Constitucional declaró inconstitucional esta prórroga del REINFO en diciembre de 2026 (Sentencia 256/2026). También anuló la regla que evitaba sancionar penalmente a quienes estaban en formalización. La ley modificó el D. Leg. 1293 para extender el proceso de formalización de la pequeña minería y la minería artesanal hasta el 31 de diciembre de 2026, o hasta que entre en vigencia la Ley MAPE, lo que ocurriera primero. Además exige actualizar la ubicación de las operaciones y endurece los controles a quienes compran minerales.",
     aQuienAfecta: [
-      { quien: "Mineros inscritos en el REINFO", como: "Siguen en proceso de formalización hasta el 31-12-2026 y deben corregir la ubicación de su operación." },
+      { quien: "Mineros inscritos en el REINFO", como: "La prórroga que los amparaba fue declarada inconstitucional. Estar inscritos no los exime de responsabilidad penal, civil ni administrativa." },
       { quien: "Compradores de oro y otros minerales", como: "Deben verificar el origen del mineral y los datos de quien les vende." },
-      { quien: "Gobiernos regionales", como: "Deben entregar al MINEM todo el archivo de la formalización." },
+      { quien: "Gobiernos regionales", como: "La obligación de entregar al MINEM el archivo de la formalización también fue anulada." },
       { quien: "Comunidades en zonas mineras", como: "Especialmente en Madre de Dios, Puno, La Libertad y Arequipa, donde se concentra esta actividad." }
     ],
     queObliga: [
-      "El proceso de formalización sigue hasta el 31-12-2026 o hasta que entren en vigencia la Ley MAPE y su reglamento, lo que ocurra primero (artículo único, modifica el art. 6 del D. Leg. 1293).",
-      "Los inscritos en el REINFO deben corregir la ubicación real de su operación, solo a través de la Ventanilla Única de Formalización Minera del MINEM.",
-      "Quien compra minerales debe verificar su origen: identidad y datos tributarios del vendedor, código de concesión vigente, autorización de explotación y estado en el REINFO (modifica el art. 11 del D. Leg. 1107).",
-      "Los gobiernos regionales deben transferir al MINEM todo el archivo documentario de la formalización.",
+      "Anulado por el TC: la ampliación del proceso de formalización hasta el 31-12-2026 (artículo único).",
+      "Los inscritos en el REINFO deben corregir la ubicación real de su operación, solo a través de la Ventanilla Única de Formalización Minera del MINEM (Segunda Disposición Final, no figura entre lo anulado).",
+      "Quien compra minerales debe verificar su origen: identidad y datos tributarios del vendedor, código de concesión vigente y autorización de explotación (art. 11 del D. Leg. 1107). El TC anuló las partes de ese artículo referidas al REINFO.",
+      "Anulado por el TC: la entrega al MINEM del archivo documentario de la formalización (Cuarta Disposición Final).",
       "El INEI, con el MINEM y el INGEMMET, hará un censo nacional de pequeña minería y minería artesanal."
     ],
     plazosSanciones: [
-      "31-12-2026: termina el proceso de formalización (antes, si entra en vigencia la Ley MAPE).",
+      "31-12-2026: la Ley MAPE (Ley 32757) también cierra en esta fecha el proceso de formalización.",
       "120 días calendario: para que los inscritos corrijan la ubicación de sus operaciones.",
-      "60 días: el Ejecutivo modifica el reglamento del REINFO; los gobiernos regionales entregan el archivo al MINEM; SUNAFIL dicta reglas para verificar que los inscritos tengan a sus trabajadores en planilla; el Ejecutivo presenta un proyecto de régimen tributario para la MAPE.",
+      "Anulados por el TC: los 60 días para adecuar el reglamento del REINFO y para entregar el archivo al MINEM.",
+      "60 días: SUNAFIL dicta reglas para verificar que los inscritos tengan a sus trabajadores en planilla; el Ejecutivo presenta un proyecto de régimen tributario para la MAPE.",
       "Censo: debe empezar en 6 meses y terminar en 12 meses.",
-      "La ley no fija multas nuevas. La consecuencia expresa es la responsabilidad funcional de los funcionarios regionales que no entreguen el archivo."
+      "La ley no fija multas nuevas. La responsabilidad funcional por no entregar el archivo estaba en la disposición que anuló el TC."
     ],
     porQueImporta: "El REINFO se creó como un paso temporal hacia la formalización, pero se ha ampliado varias veces desde 2017. Organizaciones ambientales y gremios advierten que esa permanencia ha permitido que actividades ilegales operen bajo la apariencia de estar \"en proceso\". La nueva Ley MAPE (Ley 32757, publicada el 18-12-2026) cierra el REINFO el 31-12-2026 sin más prórrogas. Solo quienes tengan inscripción vigente a esa fecha pasan a un periodo de adecuación de un año, del 1-1-2027 al 31-12-2027, improrrogable.",
     fechasClave: [
@@ -134,11 +134,14 @@ window.FICHAS = [
       { fecha: "Dic. 2025", texto: "Ley 32537: amplía el REINFO hasta el 31-12-2026." },
       { fecha: "04-12-2026", texto: "Diputados aprueban el cierre del REINFO; pasa al Senado." },
       { fecha: "12-12-2026", texto: "El Senado aprueba la Ley MAPE (40 votos a favor)." },
+      { fecha: "15-12-2026", texto: "El Tribunal Constitucional declara inconstitucional la prórroga (Sentencia 256/2026).", destacar: true },
       { fecha: "18-12-2026", texto: "Se publica la Ley MAPE (Ley 32757)." },
       { fecha: "31-12-2026", texto: "Cierra el REINFO, sin prórroga.", destacar: true },
       { fecha: "2027", texto: "Año de adecuación, solo para inscritos vigentes." }
     ],
     fuentes: [
+      { texto: "Tribunal Constitucional: Sentencia 256/2026 (Exp. 00009-2026-PI/TC)", url: "https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf" },
+      { texto: "Tribunal Constitucional: nota de prensa sobre el fallo", url: "https://www.tc.gob.pe/institucional/notas-de-prensa/declaran-inconstitucional-prorroga-del-reinfo/" },
       { texto: "Texto oficial de la Ley 32757 (Ley MAPE) en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2585383-1" },
       { texto: "El Peruano: se promulga la Ley MAPE (18-12-2026)", url: "https://elperuano.pe/noticia/311418-presidenta-fujimori-promulga-autografa-de-ley-de-la-pequena-mineria-y-mineria-artesanal" },
       { texto: "Texto oficial de la Ley 32537 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2471915-1" },
@@ -146,7 +149,8 @@ window.FICHAS = [
       { texto: "Actualidad Ambiental (SPDA): Congreso amplía nuevamente el Reinfo", url: "https://www.actualidadambiental.pe/congreso-amplia-nuevamente-el-reinfo-esta-vez-hasta-el-31-de-diciembre-del-2026/" }
     ],
     relacionadas: ["ley-mape", "dleg-1100"],
-    pendientes: [],
+    pendientes: ["Fecha en que la sentencia se publicó en El Peruano, que define desde cuándo rige.",
+      "Cómo afecta la sentencia a los inscritos que pasarían al periodo de adecuación de 2027."],
     revisada: false
   },
   {
@@ -160,7 +164,7 @@ window.FICHAS = [
     sector: "congreso",
     estado: "Vigente",
     urlOficial: "https://busquedas.elperuano.pe/dispositivo/EX/2585383-1",
-    ultimaRevision: "27-dic-2026 · corregida con IA según el texto oficial, falta validación legal",
+    ultimaRevision: "27-dic-2026 · corregida con IA según el texto oficial y el fallo del TC, falta validación legal",
     etiquetas: ["MAPE", "REINFO", "pequeña minería", "minería artesanal", "formalización", "mercurio", "minería ilegal"],
     sumilla: "Crea un régimen único y permanente para la pequeña minería y la minería artesanal y cierra el REINFO el 31-12-2026, sin prórroga. Durante 2027 hay un año de adecuación, solo para quienes tengan inscripción vigente en el REINFO a fin de 2026.",
     aQuienAfecta: [
@@ -180,17 +184,21 @@ window.FICHAS = [
       "1-1-2027 al 31-12-2027: periodo de adecuación, temporal, improrrogable y de acceso cerrado.",
       "Multas de 1 a 200 UIT, según la categoría del productor (arts. 21 y 22; lo detalla el reglamento).",
       "Otras sanciones: amonestación escrita, suspensión de actividades hasta por 180 días, cierre definitivo, comiso y exclusión de los registros.",
-      "Penal: minería ilegal, de 5 a 8 años de prisión (art. 307-A del Código Penal); tráfico de minerales ilegales, de 6 a 9 años (art. 307-F)."
+      "Penal: minería ilegal, de 5 a 8 años de prisión (art. 307-A del Código Penal); tráfico de minerales ilegales, de 6 a 9 años (art. 307-F).",
+      "Estar en el periodo de adecuación no exime de responsabilidad penal, civil ni administrativa (Segunda Disposición Final)."
     ],
-    porQueImporta: "Después de varias prórrogas del REINFO desde 2017, esta ley fija un cierre definitivo. Su efecto real dependerá del reglamento y de que el Estado controle quién sigue operando en 2027.",
+    porQueImporta: "Después de varias prórrogas del REINFO desde 2017, esta ley fija un cierre definitivo. En diciembre de 2026 el Tribunal Constitucional anuló la última prórroga del REINFO (Sentencia 256/2026). Su efecto real dependerá del reglamento y de que el Estado controle quién sigue operando en 2027.",
     fuentes: [
+      { texto: "Tribunal Constitucional: Sentencia 256/2026 (Exp. 00009-2026-PI/TC)", url: "https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf" },
+      { texto: "Tribunal Constitucional: nota de prensa sobre el fallo", url: "https://www.tc.gob.pe/institucional/notas-de-prensa/declaran-inconstitucional-prorroga-del-reinfo/" },
       { texto: "El Peruano: se promulga la Ley MAPE (18-12-2026)", url: "https://elperuano.pe/noticia/311418-presidenta-fujimori-promulga-autografa-de-ley-de-la-pequena-mineria-y-mineria-artesanal" },
       { texto: "Andina: oficializan la Ley de la Pequeña Minería y Minería Artesanal", url: "https://andina.pe/agencia/noticia-normas-legales-oficializan-ley-de-pequena-mineria-y-mineria-artesanal-1104331.aspx" },
       { texto: "Texto oficial de la Ley 32757 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2585383-1" }
     ],
     relacionadas: ["reinfo-ampliacion-2026", "dleg-1105", "dleg-1100"],
     pendientes: ["Fecha de entrada en vigencia: el texto revisado no la precisa.",
-      "Seguir la publicación del reglamento."],
+      "Seguir la publicación del reglamento.",
+      "Cómo afecta la Sentencia 256/2026 del TC a los inscritos que pasarían a la adecuación."],
     revisada: false
   },
   {
@@ -758,7 +766,7 @@ window.FICHAS = [
       "En áreas naturales protegidas se necesita la opinión del SERNANP (art. 11)."
     ],
     plazosSanciones: [
-      "El proceso debía terminar en 24 meses, prorrogables (art. 3); se amplió muchas veces hasta el cierre del REINFO el 31-12-2026.",
+      "El proceso debía terminar en 24 meses, prorrogables (art. 3); se amplió muchas veces hasta el cierre del REINFO el 31-12-2026. La última prórroga fue declarada inconstitucional en diciembre de 2026 (Sentencia 256/2026 del TC).",
       "Quien no se formaliza queda en la ilegalidad y expuesto a interdicción (D. Leg. 1100) y sanción penal."
     ],
     porQueImporta: "Para entender el debate sobre el REINFO hay que conocer esta norma: aquí nace la distinción entre ilegal e informal.",
