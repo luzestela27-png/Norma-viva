@@ -263,7 +263,7 @@
       if (selOla !== null) {
         var w = PERU.b[selOla];
         panel.innerHTML = '<p class="eyebrow">Rompiente protegida · ' + esc(w.dep) + '</p><h3 style="margin-top:4px">' + esc(w.n) + "</h3>" +
-          '<p style="margin-top:10px;color:var(--muted)">Una ola inscrita en el Registro Nacional de Rompientes no puede ser alterada por obras como muelles, espigones o rellenos. Cada inscripción se aprueba con una resolución directoral publicada en El Peruano.</p>' +
+          '<p style="margin-top:10px;color:var(--muted)">Una ola inscrita en el Registro Nacional de Rompientes no puede ser alterada por obras como muelles, espigones o rellenos, salvo que el Ministerio de Defensa declare el interés nacional. Cada inscripción se aprueba con una resolución directoral publicada en El Peruano.</p>' +
           '<p class="eyebrow" style="margin-top:18px">Normas que la protegen</p><ul>' +
           item("ley-27280", "Ley · nacional") + item("ds-015-2013-de", "Reglamento · nacional") + item("rd-rompientes", "Resolución directoral · esta ola") +
           '</ul><p class="note" style="margin-top:12px">Falta enlazar la resolución exacta de esta ola.</p>';
