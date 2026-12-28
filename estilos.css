@@ -166,3 +166,30 @@ section[id]{scroll-margin-top:84px}
 .prosa ul,.prosa ol{padding-left:1.2em;display:grid;gap:6px}
 .linkbtn{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer;font:inherit}
 .pie-links a{color:inherit}
+
+/* Glosario, preguntas comunes y respuestas del buscador */
+.respuestas{display:grid;gap:10px;margin-top:14px}
+.resp{background:var(--ok-soft);border-radius:10px;padding:14px 16px;max-width:76ch}
+.resp p{margin-top:8px}
+.resp ul,.preguntas ul,.termino ul{margin:6px 0 0;padding-left:20px;display:grid;gap:4px}
+summary{cursor:pointer;font-weight:600}
+.preguntas{margin-top:20px}
+#listaPreguntas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px;align-items:start}
+.preguntas details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.preguntas details p{margin-top:8px}
+.glo-intro{color:var(--muted);margin-top:12px;max-width:62ch;font-size:1.08rem}
+.glosario{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px;align-items:start}
+.termino{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;scroll-margin-top:90px}
+.termino:target{border-color:var(--accent)}
+.termino h2{font-size:1.25rem}
+.termino p{margin-top:8px}
+.termino details{margin-top:12px;font-size:.92rem}
+.ejemplo{color:var(--muted)}
+.palabras{margin-top:18px;background:var(--sunk);border-radius:12px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px;max-width:68ch}
+.palabras > p{flex-basis:100%;font-size:.93rem}
+.palabras details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:5px 13px}
+.palabras details[open]{flex-basis:100%;padding-block:10px}
+.palabras details p{margin-top:6px}
+.palabras summary{font-size:.92rem;list-style:none;color:var(--accent)}
+.palabras summary::-webkit-details-marker{display:none}
+@media (max-width:700px){#listaPreguntas,.glosario{grid-template-columns:minmax(0,1fr)}}

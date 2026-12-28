@@ -11,6 +11,8 @@ Norma Viva es un observatorio gratuito y sin fines de lucro. Ayuda a comunidades
 3. **Filtros por tema, sector y entidad.** Temas como minería, bosques u olas y rompientes, sectores del Estado como MINAM, MINEM o MIDAGRI, y la entidad que emitió la norma, como OEFA o ANA. También puedes ver solo las fichas ya revisadas.
 4. **Mapa del Perú por departamento.** Capas de minería en pequeña escala, bosque amazónico y rompientes protegidas. Al tocar una región o una ola aparecen las normas que más pesan ahí.
 
+5. **Glosario y preguntas comunes.** Las siglas y palabras difíciles explicadas sin tecnicismos, también dentro de cada ficha. El buscador entiende frases como "ley de bosques" o "botar basura".
+
 La web **no guarda datos personales**: no tiene cuentas, boletín de correos ni cookies de seguimiento. El formulario para reportar errores es de Google, es opcional y no pide nombre ni correo.
 
 Las fichas se preparan con ayuda de inteligencia artificial y se revisan a mano. Son información general, no asesoría legal. En caso de duda prevalece el texto publicado en El Peruano.
@@ -23,6 +25,7 @@ Es una web estática: solo archivos HTML, CSS y JavaScript, sin instalar nada. V
 |---|---|
 | `index.html` | La página: portada, buscador, mapa y sección "Acerca". |
 | `datos/fichas.js` | **Todo el contenido.** Aquí se agregan y corrigen las fichas. |
+| `datos/glosario.js` | Glosario, preguntas comunes y sinónimos del buscador. |
 | `datos/mapa-peru.js` | Siluetas de los departamentos y ubicación de las rompientes del mapa. |
 | `app.js` | Hace funcionar el buscador, los filtros, el mapa y las fichas. |
 | `estilos.css` | Colores, letras y diseño. Tiene modo oscuro automático. |
