@@ -3084,5 +3084,56 @@ window.FICHAS = [
       "Comparar plazos y números de artículo con el texto oficial."
     ],
     revisada: false
+  },
+  {
+    id: "rm-385-2026-minam-chorrillos",
+    titulo: "Emergencia por la basura en Chorrillos (R.M. D000385-2026-MINAM)",
+    tipo: "Resolución ministerial",
+    numero: "D000385-2026-MINAM",
+    emisor: "Ministerio del Ambiente (MINAM)",
+    publicada: "2 de diciembre de 2026 (edición extraordinaria)",
+    tema: "residuos",
+    sector: "minam",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/EX/2580542-1",
+    ultimaRevision: "28-dic-2026 · borrador con IA, falta verificar",
+    etiquetas: ["Chorrillos", "basura", "residuos sólidos", "emergencia", "recojo de basura", "limpieza pública", "Lima", "puntos críticos", "OEFA"],
+    sumilla: "Declara en emergencia, por 60 días calendario, el manejo de la basura en Chorrillos (Lima). El recojo se interrumpió en parte después de que una empresa terminara su contrato con la municipalidad por una deuda. La municipalidad debe presentar un plan, recuperar el servicio y limpiar los puntos con basura acumulada.",
+    aQuienAfecta: [
+      { quien: "Municipalidad de Chorrillos", como: "Sigue a cargo del recojo. Debe presentar un plan, informar cada semana y asegurar el dinero y los camiones." },
+      { quien: "Vecinos de Chorrillos", como: "La resolución no les pone obligaciones nuevas. Una ordenanza de 2025 permite sacar la basura de 8 a 11 de la noche." },
+      { quien: "Ministerio del Ambiente", como: "Da asistencia técnica y hace seguimiento al plan." }
+    ],
+    queObliga: [
+      "La municipalidad debe presentar al MINAM un plan de acción con plazos y responsables para mantener el servicio y eliminar los puntos críticos (art. 2.1).",
+      "Debe enviar reportes semanales y un informe final cuando termine la emergencia (art. 2.2).",
+      "Debe coordinar con la Municipalidad de Lima, los distritos vecinos y otras entidades (art. 3).",
+      "Debe prever los recursos para dar el servicio durante la emergencia y después (art. 4.2)."
+    ],
+    plazosSanciones: [
+      "60 días calendario: dura la emergencia (art. 1). El reglamento permite prorrogarla hasta 45 días más (D.S. 014-2017-MINAM, art. 126).",
+      "7 días hábiles desde el día siguiente a la publicación: para presentar el plan de acción (art. 2.1).",
+      "La resolución no crea multas. Tampoco libra a nadie de responsabilidad administrativa, civil o penal, ni autoriza contrataciones directas (art. 4.1)."
+    ],
+    porQueImporta: "La basura acumulada trae malos olores e insectos y es un riesgo para la salud. El 15 de diciembre el OEFA todavía encontró 60 puntos con basura en Chorrillos, y luego pidió a la Fiscalía que intervenga de forma preventiva en ese distrito y en otros tres.",
+    fechasClave: [
+      { fecha: "18-11-2026", texto: "La empresa termina el contrato por una deuda impaga." },
+      { fecha: "2-12-2026", texto: "Se publica la emergencia." },
+      { fecha: "15-12-2026", texto: "El OEFA cuenta 60 puntos con basura acumulada." },
+      { fecha: "Fines de enero de 2027", texto: "Terminan los 60 días, si no hay prórroga.", destacar: true }
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2580542-1" },
+      { texto: "Horario para sacar la basura: Ordenanza 511-2025-MDCH", url: "https://busquedas.elperuano.pe/dispositivo/NL/2386202-1" },
+      { texto: "El Peruano: OEFA pide intervención de la Fiscalía en 4 distritos", url: "https://elperuano.pe/noticia/311664-oefa-solicita-intervencion-de-la-fiscalia-ante-acumulacion-de-basura-en-4-distritos-de-lima" },
+      { texto: "Exitosa: 60 puntos críticos de basura, según el OEFA", url: "https://www.exitosanoticias.pe/actualidad/chorrillos-registra-60-puntos-criticos-basura-oefa-detecto-19-nuevas-zonas-acumulacion-n190533" }
+    ],
+    relacionadas: ["dleg-1278", "ds-014-2017-minam", "codigo-penal-delitos-ambientales"],
+    pendientes: [
+      "Día exacto en que terminan los 60 días: la resolución no dice desde cuándo se cuentan.",
+      "Confirmar que el horario de 8 a 11 de la noche siga vigente.",
+      "Actualizar el estado a fines de enero de 2027 (fin o prórroga)."
+    ],
+    revisada: false
   }
 ];
