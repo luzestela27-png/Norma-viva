@@ -21,7 +21,7 @@
     <span>Norma Viva<small>Observatorio de regulación ambiental · Perú</small></span>
   </a>
   <nav class="menu" aria-label="Menú">
-    <a href="#buscar">Buscar normas</a><a href="#mapa">Mapa</a><a href="#que-es">Qué es</a><a href="#fuentes">Fuentes</a>
+    <a href="#buscar">Buscar normas</a><a href="#mapa">Mapa</a><a href="#glosario">Glosario</a><a href="#que-es">Qué es</a><a href="#fuentes">Fuentes</a>
   </nav>
 </div></header>
 
@@ -52,9 +52,14 @@
     <h2 style="margin-top:6px">Busca una norma</h2>
     <form class="search" id="formBuscar" role="search">
       <label for="q" class="sr">Buscar</label>
-      <input id="q" type="search" placeholder="Ej.: REINFO, tala, rompientes, agua" autocomplete="off">
+      <input id="q" type="search" placeholder="Ej.: ley de agua, qué es REINFO" autocomplete="off">
       <button class="btn" type="submit">Buscar</button>
     </form>
+    <div class="respuestas" id="respuestas" aria-live="polite" hidden></div>
+    <div class="preguntas" id="preguntas">
+      <h3>Preguntas comunes</h3>
+      <div id="listaPreguntas"></div>
+    </div>
     <div class="filtros">
       <div class="fila" id="filtroTema" role="group" aria-label="Filtrar por tema"><span>Tema</span></div>
       <div class="fila" id="filtroSector" role="group" aria-label="Filtrar por sector"><span>Sector</span></div>
@@ -99,6 +104,19 @@
 
 <!-- ============ PÁGINAS ============ -->
 <div id="v-paginas" hidden>
+  <section id="glosario" class="pagina" hidden><div class="wrap">
+    <a class="volver" href="#inicio">← Volver al inicio</a>
+    <p class="eyebrow">Glosario</p>
+    <h1>Palabras difíciles, explicadas fácil</h1>
+    <p class="glo-intro">Las siglas y palabras que aparecen en las normas ambientales, contadas sin tecnicismos. Son explicaciones simples, no definiciones legales.</p>
+    <form class="search" role="search" onsubmit="return false">
+      <label for="qGlosario" class="sr">Buscar una palabra o sigla</label>
+      <input id="qGlosario" type="search" placeholder="Ej.: REINFO, MAPE, OEFA" autocomplete="off">
+    </form>
+    <p class="note conteo" id="conteoGlosario" aria-live="polite"></p>
+    <div class="glosario" id="listaGlosario"></div>
+  </div></section>
+
   <section id="que-es" class="pagina" hidden><div class="wrap prosa">
     <a class="volver" href="#inicio">← Volver al inicio</a>
     <p class="eyebrow">Qué es</p>
@@ -167,9 +185,10 @@
 <section id="v-ficha" hidden><div class="wrap" id="ficha"></div></section>
 </main>
 
-<footer><div class="wrap"><span>Norma Viva · Proyecto sin fines de lucro · Información general, no asesoría legal</span><span class="pie-links"><a href="#que-es">Qué es</a> · <a href="#fuentes">Fuentes</a> · <a href="#aviso-legal">Aviso legal</a></span><span class="mono">Beta · dic. 2026</span></div></footer>
+<footer><div class="wrap"><span>Norma Viva · Proyecto sin fines de lucro · Información general, no asesoría legal</span><span class="pie-links"><a href="#glosario">Glosario</a> · <a href="#que-es">Qué es</a> · <a href="#fuentes">Fuentes</a> · <a href="#aviso-legal">Aviso legal</a></span><span class="mono">Beta · dic. 2026</span></div></footer>
 
 <script src="datos/fichas.js"></script>
+<script src="datos/glosario.js"></script>
 <script src="datos/mapa-peru.js"></script>
 <script src="app.js"></script>
 </body>
