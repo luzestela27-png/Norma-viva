@@ -105,6 +105,11 @@ window.GLOSARIO = [
     ejemplo: "El mercurio que se usa para separar el oro puede terminar en los peces del río.",
     en: ["metales pesados"], fichas: ["ds-014-2026-minam-metales"] },
 
+  { id: "decibel", termino: "Decibel", grupo: "Agua, aire y suelo",
+    simple: "La unidad con que se mide qué tan fuerte es un sonido.",
+    ejemplo: "Una conversación tranquila ronda los 60 decibeles, el tope de día en una zona residencial.",
+    en: ["decibel","decibeles"], fichas: ["ds-085-2003-pcm-ruido"] },
+
   // ---------- Naturaleza ----------
   { id: "anp", termino: "ANP", nombre: "Área Natural Protegida", grupo: "Naturaleza",
     simple: "Un lugar que el Estado cuida por ley para conservar su naturaleza.",
@@ -125,7 +130,7 @@ window.GLOSARIO = [
   { id: "veda", termino: "Veda", grupo: "Naturaleza",
     simple: "Un tiempo en que está prohibido pescar una especie, para que se reproduzca y no se acabe.",
     ejemplo: "Por eso hay meses en que no deberías encontrar camarón de río fresco en el mercado.",
-    en: ["veda", "vedas"], fichas: ["rm-00428-2026-produce"] },
+    en: ["veda", "vedas"], fichas: ["dl-25977-ley-pesca", "rm-00428-2026-produce"] },
   { id: "hidrobiologicos", termino: "Recursos hidrobiológicos", grupo: "Naturaleza",
     simple: "Peces, mariscos, algas y demás seres vivos del mar, los ríos y los lagos.",
     ejemplo: "Una norma sobre recursos hidrobiológicos suele ser una norma sobre pesca.",
@@ -134,6 +139,15 @@ window.GLOSARIO = [
     simple: "Mitigar es contaminar menos para frenar el cambio climático. Adaptarse es prepararse para los cambios que ya llegaron.",
     ejemplo: "Usar menos petróleo es mitigar. Reforzar la ribera de un río antes de las lluvias es adaptarse.",
     en: ["mitigación", "adaptación"], fichas: ["ley-30754"] },
+
+  { id: "pesca-artesanal", termino: "Pesca artesanal", grupo: "Naturaleza",
+    simple: "La pesca que se hace sobre todo con trabajo manual, sin embarcación o con una pequeña.",
+    ejemplo: "El pescador que sale en su bote y recoge la red a mano hace pesca artesanal.",
+    en: ["pesca artesanal","pescadores artesanales"], fichas: ["dl-25977-ley-pesca"] },
+  { id: "poda-severa", termino: "Poda severa", grupo: "Naturaleza",
+    simple: "Cortar tantas ramas que el árbol queda dañado o en riesgo de morir.",
+    ejemplo: "Quitarle unas ramas secas es podar. Dejarlo casi sin copa es una poda severa.",
+    en: ["poda severa"], fichas: ["ord-1852-mml-arboles"] },
 
   // ---------- Basura ----------
   { id: "residuos", termino: "Residuos sólidos", grupo: "Basura y reciclaje",
@@ -166,6 +180,11 @@ window.GLOSARIO = [
     simple: "El tribunal que revisa si una ley respeta la Constitución. Si no la respeta, puede anularla.",
     ejemplo: "En diciembre de 2026 anuló la última ampliación del REINFO.",
     en: ["TC", "Tribunal Constitucional"], fichas: ["reinfo-ampliacion-2026"] },
+
+  { id: "dias-multa", termino: "Días-multa", grupo: "Palabras legales",
+    simple: "Un pago al Estado que fija el juez como parte de una condena. Se calcula según lo que la persona gana al día.",
+    ejemplo: "Quien gana más paga más, aunque le pongan la misma cantidad de días.",
+    en: ["días-multa"], fichas: ["codigo-penal-delitos-ambientales"] },
 
   // ---------- Entidades ----------
   { id: "minam", termino: "MINAM", nombre: "Ministerio del Ambiente", grupo: "Quién es quién",
@@ -287,11 +306,24 @@ window.PREGUNTAS = [
     fichas: ["ds-014-2026-minam-metales"], busca: ["metales pesados", "plomo en la sangre", "mercurio", "intoxicacion", "relave"] },
   { id: "ley-ambiental", pregunta: "¿Cuál es la principal ley ambiental del Perú?",
     respuesta: "La Ley General del Ambiente (Ley 28611). Reconoce el derecho a vivir en un ambiente saludable y permite sancionar a quien lo dañe, con multas de hasta 30 000 UIT.",
-    fichas: ["ley-28611", "ley-29325"], busca: ["ley ambiental", "normas ambientales", "ley 28611", "leyes ambientales", "derecho a un ambiente sano"] }
+    fichas: ["ley-28611", "ley-29325"], busca: ["ley ambiental", "normas ambientales", "ley 28611", "leyes ambientales", "derecho a un ambiente sano"] },
+  { id: "ruido", pregunta: "¿Qué hago si mi vecino o un local hace mucho ruido?",
+    respuesta: "Denúncialo en tu municipalidad distrital, que puede ir a medir el ruido. En zona residencial el tope es 60 decibeles de día y 50 desde las 10 de la noche. Las multas dependen de la ordenanza de tu zona.",
+    fichas: ["ds-085-2003-pcm-ruido","codigo-penal-delitos-ambientales"], busca: ["ruidos molestos","ley de ruidos molestos","contaminacion sonora","bulla","musica alta","fiesta vecino","denunciar ruido","hasta que hora se puede hacer ruido","decibeles permitidos","bocina"] },
+  { id: "arbol", pregunta: "¿Puedo cortar un árbol de mi casa?",
+    respuesta: "Depende de tu distrito, así que pregunta en tu municipalidad antes de cortarlo. Algunas ordenanzas solo piden permiso para árboles de la calle, pero otras, como la de Chorrillos, prohíben la tala sin excluir las casas. Un árbol de la calle o del parque nunca puedes cortarlo por tu cuenta.",
+    fichas: ["ord-1852-mml-arboles","mml-proyecto-areas-verdes-arbolado"], busca: ["cortar arbol","talar arbol","podar arbol","arbol del vecino","ramas del vecino","arbol en mi jardin","permiso para talar un arbol","multa por cortar un arbol"] },
+  { id: "delitos-ambientales", pregunta: "¿Por qué daños al ambiente puedes ir a la cárcel?",
+    respuesta: "Por los más graves, como contaminar un río, talar un bosque sin permiso, hacer minería ilegal o vender animales silvestres. Las penas suelen ir de 3 a 8 años, y suben con agravantes. Otras faltas se castigan solo con multa.",
+    fichas: ["codigo-penal-delitos-ambientales","ley-mape","ley-29763"], busca: ["delitos ambientales","delito ambiental codigo penal","carcel por contaminar","pena por tala ilegal","trafico de animales","vender animales silvestres","quemar bosque"] },
+  { id: "ley-pesca", pregunta: "¿Qué dice la ley de pesca?",
+    respuesta: "Los peces son de la Nación y el Estado pone las reglas para pescarlos. Está prohibido pescar o vender especies en veda o muy pequeñas. Si pescas para comer con tu familia, no necesitas permiso de pesca, pero igual debes respetar las vedas.",
+    fichas: ["dl-25977-ley-pesca","ds-013-2026-mincetur","rm-00428-2026-produce"], busca: ["ley general de pesca","pesca artesanal","permiso para pescar","veda","pescar en veda multa","cinco millas","talla minima","pesca ilegal"] }
 ];
 
 // Palabra que escribe la gente -> cómo lo dicen las normas (sin tildes, sin plural).
 window.SINONIMOS = {
+  bulla: ["ruido"], sonido: ["ruido"], sonoro: ["ruido"], bocina: ["ruido"], carcel: ["delito", "penal"], prision: ["delito", "penal"], cortar: ["tala", "poda"], podar: ["poda"],
   basura: ["residuo"], desmonte: ["residuo"], botar: ["residuo"], reciclar: ["recicl", "segreg"], reciclaje: ["recicl", "segreg"],
   bolsa: ["plastico"], sorbete: ["plastico"], canita: ["sorbete"], descartable: ["plastico", "tecnopor"],
   arbol: ["tala", "forestal", "arbolado"], talar: ["tala", "forestal"], madera: ["forestal", "madere"], selva: ["bosque", "amazon"],

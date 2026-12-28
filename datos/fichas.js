@@ -263,7 +263,7 @@ window.FICHAS = [
       { fecha: "2025", texto: "El Tribunal Constitucional declara inconstitucionales la primera y la segunda disposiciones transitorias de la Ley 31973." }
     ],
     fuentes: [{ texto: "Ley 31973 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2251964-1" }, { texto: "Tribunal Constitucional: sentencia sobre la Ley 31973 (2025)", url: "https://www.tc.gob.pe/jurisprudencia/2025/00002-2024-AI.pdf" }, { texto: "Texto oficial (SINIA, MINAM)", url: "https://sinia.minam.gob.pe/normas/ley-forestal-fauna-silvestre-1" }],
-    relacionadas: ["ley-28611", "ley-26834"],
+    relacionadas: ["ley-28611", "ley-26834", "codigo-penal-delitos-ambientales"],
     pendientes: ["Completar las demás obligaciones y las sanciones.",
       "Validar con un especialista el alcance de la sentencia del Tribunal Constitucional."],
     revisada: false
@@ -1282,7 +1282,7 @@ window.FICHAS = [
     ],
     porQueImporta: "Abre la puerta a más torneos y eventos en el mar, ríos y lagos. Lo clave para el ambiente es que el reglamento promueve la captura y liberación y toma en cuenta la ciencia del IMARPE, pero las reglas concretas (lineamientos de PRODUCE y del SERNANP) todavía no existen.",
     fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2582737-3" }],
-    relacionadas: [],
+    relacionadas: ["dl-25977-ley-pesca"],
     pendientes: [
       "Confirmar el texto exacto de cada artículo contra el PDF oficial.",
       "Seguir la publicación de los lineamientos de captura y liberación de PRODUCE."
@@ -1952,7 +1952,7 @@ window.FICHAS = [
       { texto: "Texto oficial de la Resolución de Alcaldía 542 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585075-1" },
       { texto: "Portal de la Municipalidad Metropolitana de Lima", url: "https://www.munlima.gob.pe" }
     ],
-    relacionadas: [],
+    relacionadas: ["ord-1852-mml-arboles"],
     pendientes: [
       "Leer el proyecto de ordenanza completo (no está en El Peruano) y resumir sus obligaciones, prohibiciones y sanciones.",
       "Confirmar la fecha límite para comentarios (calculada: 04-01-2027).",
@@ -2802,6 +2802,232 @@ window.FICHAS = [
       "Comparar cada artículo y plazo con el texto oficial.",
       "Confirmar la lista completa de los 33 integrantes (art. 4).",
       "Seguir la aprobación del reglamento interno."
+    ],
+    revisada: false
+  },
+  {
+    id: "ds-085-2003-pcm-ruido",
+    titulo: "Estándares de Calidad Ambiental (ECA) para Ruido",
+    tipo: "Decreto supremo",
+    numero: "085-2003-PCM",
+    emisor: "Presidencia del Consejo de Ministros (PCM)",
+    publicada: "30 de octubre de 2003",
+    tema: "calidad",
+    sector: "pcm",
+    estado: "Vigente",
+    urlOficial: "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/ds.085.2003.pcm_.pdf",
+    ultimaRevision: "28-dic-2026 · preparada y contrastada con IA según las fuentes citadas, falta validación legal",
+    etiquetas: ["ruido", "ruidos molestos", "contaminación sonora", "decibeles", "vecinos", "bocinas", "ECA", "municipalidad"],
+    sumilla: "Dice cuánto ruido puede haber en la calle según la zona y la hora. En una zona residencial, el tope es 60 decibeles de día y 50 de noche. Las municipalidades usan estos valores para controlar el ruido y aprobar sus propias reglas y multas.",
+    aQuienAfecta: [
+      { quien: "Vecinos", como: "Pueden pedir a su municipalidad que mida y controle un ruido que les molesta." },
+      { quien: "Bares, talleres, tiendas y otros negocios", como: "Deben cumplir los límites de ruido y las ordenanzas de su zona." },
+      { quien: "Municipalidades provinciales", como: "Regulan y controlan el ruido en la provincia (Ley 27972, art. 80, numeral 1.2)." },
+      { quien: "Municipalidades distritales", como: "Fiscalizan y controlan el ruido en su distrito (Ley 27972, art. 80, numeral 3.4)." }
+    ],
+    queObliga: [
+      "Zona de protección especial (hospitales, colegios, asilos y orfanatos): hasta 50 decibeles de día y 40 de noche (Anexo 1).",
+      "Zona residencial: hasta 60 de día y 50 de noche (Anexo 1).",
+      "Zona comercial: hasta 70 de día y 60 de noche (Anexo 1).",
+      "Zona industrial: hasta 80 de día y 70 de noche (Anexo 1).",
+      "El día va de 07:01 a 22:00 y la noche, de 22:01 a 07:00.",
+      "Los gobiernos locales regulan y controlan el ruido de casas, comercios y vehículos, con base en estos estándares (Ley 28611, art. 115.2)."
+    ],
+    plazosSanciones: [
+      "Esta norma no fija el monto de las multas. Lo hacen las ordenanzas, así que cambia según el lugar.",
+      "En Lima Metropolitana rige la Ordenanza 2419-2021, que reemplazó a la Ordenanza 1965. Permite medir de día o de noche, con o sin aviso, y también dentro del predio afectado.",
+      "Molestar a los vecinos con ruidos es una falta en el Código Penal: de 20 a 40 jornadas de servicio comunitario o de 60 a 90 días-multa (art. 452, numeral 6).",
+      "Si el ruido incumple las normas y causa o puede causar un daño grave al ambiente, puede ser delito de contaminación (Código Penal, art. 304)."
+    ],
+    porQueImporta: "El ruido constante también es contaminación. En 2025 el Tribunal Constitucional anuló infracciones sobre ruido de algunas ordenanzas distritales de Lima, porque regular el ruido le toca a la municipalidad provincial (Sentencia 119/2025). Los distritos conservan la tarea de fiscalizar.",
+    fechasClave: [
+      { fecha: "30-10-2003", texto: "Se publica el reglamento." },
+      { fecha: "24-12-2021", texto: "Lima Metropolitana publica su Ordenanza 2419-2021 contra el ruido." },
+      { fecha: "28-04-2025", texto: "El Tribunal Constitucional precisa quién puede regular el ruido (Sentencia 119/2025)." }
+    ],
+    fuentes: [
+      { texto: "Texto del D.S. 085-2003-PCM en el SINIA (MINAM)", url: "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/ds.085.2003.pcm_.pdf" },
+      { texto: "Ordenanza 2419-2021 de Lima Metropolitana en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2024461-2" },
+      { texto: "Tribunal Constitucional: Sentencia 119/2025 (Exp. 00002-2023-PI/TC)", url: "https://www.tc.gob.pe/jurisprudencia/2025/00002-2023-AI.pdf" },
+      { texto: "Ley Orgánica de Municipalidades (Ley 27972) en El Peruano", url: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=28" },
+      { texto: "Artículo 452 del Código Penal (LP Derecho)", url: "https://lpderecho.pe/articulo-452-codigo-penal-faltas-tranquilidad-publica/" }
+    ],
+    relacionadas: ["ds-003-2017-minam", "ley-28611", "codigo-penal-delitos-ambientales"],
+    pendientes: [
+      "Montos de las multas por ruido en Lima (están en un anexo que no pudimos leer).",
+      "Validar con un especialista el alcance de la Sentencia 119/2025 en otros distritos."
+    ],
+    revisada: false
+  },
+  {
+    id: "codigo-penal-delitos-ambientales",
+    titulo: "Delitos ambientales en el Código Penal (arts. 304 a 314-D)",
+    tipo: "Decreto legislativo",
+    numero: "635",
+    emisor: "Poder Ejecutivo",
+    publicada: "8 de abril de 1991",
+    tema: "general",
+    sector: "pcm",
+    estado: "Vigente",
+    ultimaRevision: "28-dic-2026 · preparada y contrastada con IA según las fuentes citadas, falta validación legal",
+    etiquetas: ["delitos ambientales", "cárcel", "Código Penal", "contaminación", "tala ilegal", "minería ilegal", "fauna silvestre", "tráfico de animales", "botadero", "fiscalía"],
+    sumilla: "Son los daños al ambiente que pueden llevar a la cárcel: contaminar gravemente, talar bosques sin permiso, hacer minería ilegal, traficar animales silvestres o pescar en veda, entre otros. Varias penas subieron en 2026.",
+    aQuienAfecta: [
+      { quien: "Cualquier persona", como: "Puede ser investigada si comete uno de estos delitos y puede denunciarlos ante la Fiscalía." },
+      { quien: "Representantes de empresas", como: "Pueden responder penalmente por delitos cometidos a través de la empresa (art. 314-A)." },
+      { quien: "Funcionarios públicos", como: "Responden si dan permisos de manera ilegal (art. 314)." }
+    ],
+    queObliga: [
+      "No contaminar el aire, el suelo o el agua incumpliendo las normas, si causa o puede causar un daño grave. Incluye el ruido (art. 304).",
+      "No abrir un botadero de basura sin autorización que pueda perjudicar gravemente el ambiente o la salud (art. 306).",
+      "No hacer minería sin autorización que dañe o pueda dañar el ambiente. Desde diciembre de 2026 también responde el titular de una concesión que cobra por permitirla a sabiendas (art. 307-A, modificado por la Ley 32757).",
+      "No comprar, vender ni transportar animales o plantas silvestres sin permiso (art. 308). Tampoco cazarlos, capturarlos o tenerlos sin autorización (art. 308-C).",
+      "No pescar especies en veda, por debajo de la talla mínima, en zonas prohibidas o sin permiso (art. 308-B).",
+      "No talar, quemar ni dañar bosques sin permiso, sean naturales o plantados (art. 310)."
+    ],
+    plazosSanciones: [
+      "Contaminar: de 4 a 6 años de cárcel. Si fue por descuido, hasta 3 años o servicio comunitario (art. 304).",
+      "Botadero ilegal: hasta 4 años (art. 306).",
+      "Minería ilegal: de 5 a 8 años (art. 307-A); con agravantes, como hacerla en áreas protegidas o con dragas, de 8 a 10 (art. 307-B).",
+      "Comerciar minerales de minería ilegal: de 6 a 9 años (art. 307-F).",
+      "Traficar o cazar fauna silvestre, o pescar ilegalmente: de 3 a 5 años (arts. 308, 308-B y 308-C).",
+      "Con agravantes, como hacerlo en áreas protegidas: de 5 a 8 años; en una organización criminal, de 11 a 20 (art. 309, modificado por la Ley 32615).",
+      "Talar o quemar bosques: de 4 a 6 años y servicio comunitario (art. 310). Comerciar madera de origen ilegal: de 4 a 7 años (art. 310-A).",
+      "Alterar el paisaje o la flora con obras o tala, contra lo que dispuso la autoridad: hasta 4 años (art. 313).",
+      "Varios de estos delitos también llevan días-multa, un pago que fija el juez."
+    ],
+    porQueImporta: "No toda infracción ambiental es delito. Muchas se quedan en una multa de la municipalidad, el OEFA u otra entidad. El delito se reserva para los casos más graves, y lo investigan las fiscalías especializadas en materia ambiental.",
+    fechasClave: [
+      { fecha: "02-10-2008", texto: "Ley 29263: renueva el capítulo de delitos ambientales." },
+      { fecha: "16-11-2022", texto: "Ley 31622: cambia los delitos de pesca ilegal y recursos genéticos, y las agravantes." },
+      { fecha: "20-01-2026", texto: "D. Leg. 1695: sube las penas por minería ilegal." },
+      { fecha: "28-05-2026", texto: "Ley 32615: sube la pena de las agravantes en delitos contra la fauna y la flora." },
+      { fecha: "18-12-2026", texto: "Ley 32757 (Ley MAPE): vuelve a cambiar los arts. 307-A y 307-F.", destacar: true }
+    ],
+    fuentes: [
+      { texto: "Título XIII del Código Penal (MINAM, versión de 2017: no incluye los cambios posteriores)", url: "https://www.minam.gob.pe/wp-content/uploads/2017/09/T%C3%ADtulo-XIII-del-C%C3%B3digo-Penal_-Delitos-Ambientales.pdf" },
+      { texto: "Ley 32757 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2585383-1" },
+      { texto: "Ley 32615 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2519873-1" },
+      { texto: "D. Leg. 1695 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2478557-2" },
+      { texto: "Ley 31622 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2125549-1" },
+      { texto: "Código Penal actualizado a diciembre de 2026 (LP Derecho)", url: "https://lpderecho.pe/codigo-penal-peruano-actualizado/" }
+    ],
+    relacionadas: ["ley-mape", "ley-29763", "dl-25977-ley-pesca", "ley-29325", "ds-085-2003-pcm-ruido"],
+    pendientes: [
+      "Validar con un abogado penalista el resumen de cada delito.",
+      "Resumir los demás artículos: 305, 307, 307-C a 307-E, 308-A, 308-D, 310-B, 310-C, 311, 312 y 314-B a 314-D."
+    ],
+    revisada: false
+  },
+  {
+    id: "dl-25977-ley-pesca",
+    titulo: "Ley General de Pesca (Decreto Ley 25977)",
+    tipo: "Decreto ley",
+    numero: "25977",
+    emisor: "Poder Ejecutivo",
+    publicada: "diciembre de 1992",
+    tema: "pesca",
+    sector: "produce",
+    estado: "Vigente",
+    urlOficial: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=51",
+    ultimaRevision: "28-dic-2026 · preparada y contrastada con IA según las fuentes citadas, falta validación legal",
+    etiquetas: ["ley de pesca", "pesca artesanal", "veda", "talla mínima", "cinco millas", "permiso de pesca", "Ley 31749", "PRODUCE", "IMARPE"],
+    sumilla: "Es la ley principal de la pesca en el Perú. Los peces y mariscos son de la Nación, y el Estado decide cómo, cuándo y cuánto se puede pescar. Las primeras cinco millas de mar están reservadas para la pesca artesanal y de menor escala.",
+    aQuienAfecta: [
+      { quien: "Quien pesca para comer con su familia", como: "No necesita permiso de pesca (Reglamento, art. 29)." },
+      { quien: "Quien pesca por deporte", como: "No necesita ese permiso si lo hace sin embarcación (Reglamento, art. 29)." },
+      { quien: "Pescadores artesanales y de menor escala", como: "Necesitan permiso para pescar con fines comerciales. Tienen reservadas las primeras cinco millas." },
+      { quien: "Empresas pesqueras", como: "Necesitan permisos y licencias, y no pueden hacer pesca de mayor escala dentro de las cinco millas." },
+      { quien: "Restaurantes y vendedores de pescado", como: "No pueden vender especies en veda ni por debajo de la talla mínima." }
+    ],
+    queObliga: [
+      "No pescar, procesar ni vender especies en veda o más pequeñas que la talla permitida (art. 76, numeral 3).",
+      "No pescar sin permiso cuando la ley lo pide (art. 76, numeral 1).",
+      "No usar explosivos ni sustancias tóxicas, ni llevarlos a bordo (art. 76, numeral 5).",
+      "No botar basura ni tóxicos al agua o a la playa, ni dañar manglares y estuarios (art. 76, numerales 6 y 7).",
+      "No hacer pesca de mayor escala en las primeras cinco millas, ni usar cerco mecanizado en las primeras tres (art. 33, modificado por la Ley 31749)."
+    ],
+    plazosSanciones: [
+      "Sanciones: multa, decomiso, y suspensión o cancelación del permiso (art. 78).",
+      "Pescar en veda, en zonas protegidas o ejemplares de talla menor: suspensión de los derechos por 180 días (art. 83).",
+      "Las multas se calculan en UIT con una fórmula que considera la ganancia ilegal. Suben si se pesca sin permiso o se repite la falta (D.S. 006-2025-PRODUCE).",
+      "Los descuentos por pagar la multa no pueden pasar del 40 % (Ley 31749).",
+      "La pesca ilegal también puede ser delito, con 3 a 5 años de cárcel (Código Penal, art. 308-B)."
+    ],
+    porQueImporta: "Las vedas y las tallas mínimas dan tiempo a que los peces se reproduzcan. Si no se respetan, la especie se agota y pierden primero quienes viven de la pesca. Cada veda sale en una norma aparte del PRODUCE, por eso conviene revisar la fecha vigente de cada especie.",
+    fechasClave: [
+      { fecha: "1992", texto: "Se aprueba la Ley General de Pesca." },
+      { fecha: "20-05-2023", texto: "Ley 31749: reconoce la pesca ancestral y artesanal y refuerza la protección de las cinco millas." },
+      { fecha: "27-02-2025", texto: "D.S. 002-2025-PRODUCE: adapta el reglamento a las cinco millas y a los tipos de pesca." },
+      { fecha: "13-04-2025", texto: "D.S. 006-2025-PRODUCE: cambia las infracciones y el cálculo de multas." }
+    ],
+    fuentes: [
+      { texto: "Ley General de Pesca y su reglamento en El Peruano (actualizados al 29-04-2026)", url: "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=51" },
+      { texto: "Ley 31749 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2179664-1" },
+      { texto: "D.S. 002-2025-PRODUCE en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2375307-1" },
+      { texto: "D.S. 006-2025-PRODUCE en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2390264-2" }
+    ],
+    relacionadas: ["ds-013-2026-mincetur", "rm-00428-2026-produce", "codigo-penal-delitos-ambientales"],
+    pendientes: [
+      "Día exacto de publicación en diciembre de 1992.",
+      "Confirmar si hubo cambios a la ley después del 29-04-2026.",
+      "Reglas para la pesca en ríos y lagos de la Amazonía."
+    ],
+    revisada: false
+  },
+  {
+    id: "ord-1852-mml-arboles",
+    titulo: "Árboles y áreas verdes en Lima (Ordenanza 1852) y qué pasa con el árbol de tu casa",
+    tipo: "Ordenanza",
+    numero: "1852",
+    emisor: "Municipalidad Metropolitana de Lima",
+    publicada: "28 de diciembre de 2014",
+    tema: "general",
+    sector: "municipal",
+    estado: "Vigente",
+    urlOficial: "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/ordenanza_1852.pdf",
+    ultimaRevision: "28-dic-2026 · preparada y contrastada con IA según las fuentes citadas, falta validación legal",
+    etiquetas: ["árboles", "cortar un árbol", "tala", "poda", "jardín", "vecinos", "áreas verdes", "arbolado urbano", "Lima", "municipalidad"],
+    sumilla: "Prohíbe talar los árboles de calles y parques de Lima, salvo casos excepcionales y con autorización. Para el árbol que está dentro de tu casa no hay una sola respuesta: depende de tu distrito, y algunos prohíben la tala sin decir que los jardines privados estén libres. Pregunta en tu municipalidad antes de cortar.",
+    aQuienAfecta: [
+      { quien: "Quien tiene un árbol en su casa", como: "Debe cumplir lo que le sea aplicable de la ordenanza (art. 33) y las reglas de su distrito." },
+      { quien: "Quien quiere cortar un árbol de la calle o del parque", como: "No puede hacerlo por su cuenta, aunque esté frente a su casa." },
+      { quien: "Vecinos con ramas que invaden su terreno", como: "Pueden cortar las ramas y raíces que entran a su predio (Código Civil, art. 967)." },
+      { quien: "Municipalidades distritales de Lima", como: "Cuidan los parques y áreas verdes de su distrito y aprueban sus propias ordenanzas." }
+    ],
+    queObliga: [
+      "En calles y parques, la tala y la poda severa están prohibidas. Solo se permiten si el árbol está muerto o muriendo, o si hay un riesgo muy alto de que caiga (art. 25).",
+      "La Municipalidad de Lima autoriza la tala, la poda severa y el traslado de árboles (art. 22). La ordenanza no aclara si esto incluye los árboles dentro de una casa.",
+      "San Isidro y La Molina: el dueño debe mantener sus árboles sanos y sin peligro para otros. El permiso previo se pide para los árboles de áreas públicas (Ordenanza 478-MSI, arts. 6 y 11; ordenanza de La Molina, arts. 7 y 13).",
+      "Chorrillos: prohíbe la tala y la poda severa, salvo árbol muerto o riesgo inminente. La ordenanza se aplica a todas las personas del distrito y no excluye los predios privados (Ordenanza 501-MDCH, arts. 2 y 18).",
+      "Lurigancho: tampoco permite la tala, salvo excepciones parecidas, y no distingue entre árboles públicos y privados (Ordenanza 325-MDL, art. 15).",
+      "En el campo es distinto: para aprovechar con fines comerciales un bosque natural dentro de tu predio necesitas permiso forestal (Ley 29763, art. 69). Una plantación propia no requiere autorización, pero debe inscribirse en un registro (D.S. 020-2015-MINAGRI, art. 16)."
+    ],
+    plazosSanciones: [
+      "Lima sanciona con multa por árbol la tala, la poda severa y el traslado sin autorización.",
+      "Además de la multa, hay que compensar el daño, con dinero o de forma física (art. 28).",
+      "San Isidro: multa de 50 % a 200 % de una UIT por talar árboles públicos sin permiso, y reponer 10 árboles por cada uno.",
+      "Fuera de Lima, cada municipalidad tiene su propia ordenanza."
+    ],
+    porQueImporta: "Los árboles dan sombra, refrescan la ciudad y limpian el aire, y tardan décadas en crecer. Lima tiene en consulta un proyecto para actualizar esta ordenanza, así que las reglas pueden cambiar en 2027.",
+    fechasClave: [
+      { fecha: "28-12-2014", texto: "Se publica la Ordenanza 1852." },
+      { fecha: "20-12-2026", texto: "Lima publica para comentarios un proyecto que la actualizaría.", destacar: true }
+    ],
+    fuentes: [
+      { texto: "Texto de la Ordenanza 1852 en el SINIA (MINAM)", url: "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/ordenanza_1852.pdf" },
+      { texto: "San Isidro: Ordenanza 478-MSI en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/1642505-2" },
+      { texto: "La Molina: ordenanza de áreas verdes en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2029566-1" },
+      { texto: "Chorrillos: Ordenanza 501-MDCH en El Peruano", url: "https://busquedas.elperuano.pe/api/visor_html/2349600-1" },
+      { texto: "Lurigancho: Ordenanza 325-MDL en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2134871-1" },
+      { texto: "D.S. 020-2015-MINAGRI: reglamento de plantaciones forestales", url: "https://sinia.minam.gob.pe/sites/default/files/sinia/archivos/public/docs/ds_020-2015-minagri.pdf" },
+      { texto: "Artículo 967 del Código Civil, comentado (LP Derecho)", url: "https://lpderecho.pe/derechos-propietario-codigo-civil" }
+    ],
+    relacionadas: ["mml-proyecto-areas-verdes-arbolado", "ley-29763", "codigo-penal-delitos-ambientales"],
+    pendientes: [
+      "Confirmar con la Municipalidad de Lima si la autorización del art. 22 incluye árboles dentro de una casa.",
+      "Revisar las ordenanzas de más distritos y de otras provincias.",
+      "Actualizar cuando se apruebe la nueva ordenanza de Lima."
     ],
     revisada: false
   }
