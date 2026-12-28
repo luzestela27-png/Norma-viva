@@ -217,7 +217,7 @@
     if (f.pendientes && f.pendientes.length) {
       h += '<div class="fsec"><h2>Por confirmar</h2><ul class="pend">' + f.pendientes.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
     }
-    h += '<div class="fsec"><p class="note">Información general, no asesoría legal. En caso de duda prevalece el texto publicado en El Peruano.</p></div>';
+    h += '<div class="fsec"><p class="note">Información general, no asesoría legal. En caso de duda prevalece el texto publicado en El Peruano.</p><p class="note">¿Encontraste un error? <a href="https://docs.google.com/forms/d/e/1FAIpQLSetuXkjrkLoi1GrWGE3wPvB5lbzLFDDGQFlLD9nX3LlEOAIBw/viewform" target="_blank" rel="noopener">Repórtalo aquí</a>, sin dar tu nombre ni correo.</p></div>';
     h += "</article>";
 
     // Columna lateral
