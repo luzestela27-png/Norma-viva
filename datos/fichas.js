@@ -60,6 +60,37 @@ window.SECTORES = {
   municipal: "Municipalidades"
 };
 
+// Entidades del filtro "Entidad". Cada línea dice: si el "emisor" de la ficha
+// contiene este texto, va en esta entidad. Gana la primera que coincide, por eso
+// las entidades más específicas van antes que los ministerios. Si ninguna
+// coincide, el filtro muestra el emisor tal como está escrito en la ficha.
+window.ENTIDADES = [
+  ["Poder Ejecutivo", "Poder Ejecutivo"],
+  ["Congreso de la República", "Congreso de la República"],
+  ["Gobierno Regional", "Gobiernos regionales"],
+  ["Municipalidad", "Municipalidades"],
+  ["DICAPI", "DICAPI"],
+  ["OEFA", "OEFA"],
+  ["(ANA)", "ANA"],
+  ["SERNANP", "SERNANP"],
+  ["OSINFOR", "OSINFOR"],
+  ["SERFOR", "SERFOR"],
+  ["SENACE", "SENACE"],
+  ["SUNASS", "SUNASS"],
+  ["SANIPES", "SANIPES"],
+  ["MINCETUR", "MINCETUR"],
+  ["Ministerio del Ambiente", "MINAM"],
+  ["Ministerio de Energía y Minas", "MINEM"],
+  ["(MINEM)", "MINEM"],
+  ["Ministerio de la Producción", "PRODUCE"],
+  ["Ministerio de Desarrollo Agrario", "MIDAGRI"],
+  ["Ministerio de Vivienda", "Ministerio de Vivienda"],
+  ["Ministerio de Transportes", "MTC"],
+  ["Ministerio de Defensa", "Ministerio de Defensa"],
+  ["Relaciones Exteriores", "Relaciones Exteriores"],
+  ["Presidencia del Consejo de Ministros", "PCM"]
+];
+
 window.FICHAS = [
   {
     id: "reinfo-ampliacion-2026",
@@ -212,7 +243,7 @@ window.FICHAS = [
       { quien: "Concesionarios y madereros", como: "Necesitan títulos habilitantes y planes de manejo para aprovechar el bosque." },
       { quien: "Comunidades nativas y campesinas", como: "Tienen reglas propias para el manejo forestal en sus territorios." }
     ],
-    urlOficial: "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/3579-29763",
+    urlOficial: "https://sinia.minam.gob.pe/normas/ley-forestal-fauna-silvestre-1",
     queObliga: [
       "La zonificación forestal la aprueba el MIDAGRI por resolución ministerial, a propuesta del SERFOR y con opinión previa del MINAM (art. 33, modificado por la Ley 31973).",
       "Los bosques de producción permanente los establece el MIDAGRI, a propuesta del SERFOR, con evaluación ambiental y consulta a la población afectada (art. 29, modificado por la Ley 31973).",
@@ -223,7 +254,7 @@ window.FICHAS = [
       { fecha: "11-01-2024", texto: "Ley 31973: modifica los arts. 29 y 33 y agrega disposiciones para predios agropecuarios." },
       { fecha: "2025", texto: "El Tribunal Constitucional declara inconstitucionales la primera y la segunda disposiciones transitorias de la Ley 31973." }
     ],
-    fuentes: [{ texto: "Ley 31973 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2251964-1" }, { texto: "Tribunal Constitucional: sentencia sobre la Ley 31973 (2025)", url: "https://www.tc.gob.pe/jurisprudencia/2025/00002-2024-AI.pdf" }, { texto: "Texto oficial (gob.pe)", url: "https://www.gob.pe/institucion/congreso-de-la-republica/normas-legales/3579-29763" }],
+    fuentes: [{ texto: "Ley 31973 en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2251964-1" }, { texto: "Tribunal Constitucional: sentencia sobre la Ley 31973 (2025)", url: "https://www.tc.gob.pe/jurisprudencia/2025/00002-2024-AI.pdf" }, { texto: "Texto oficial (SINIA, MINAM)", url: "https://sinia.minam.gob.pe/normas/ley-forestal-fauna-silvestre-1" }],
     relacionadas: ["ley-28611", "ley-26834"],
     pendientes: ["Completar las demás obligaciones y las sanciones.",
       "Validar con un especialista el alcance de la sentencia del Tribunal Constitucional."],
@@ -642,7 +673,7 @@ window.FICHAS = [
     tema: "residuos",
     sector: "minam",
     estado: "Vigente (con modificaciones)",
-    urlOficial: "https://www.gob.pe/institucion/minam/normas-legales/3695-014-2017-minam",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/1599663-10",
     ultimaRevision: "19-dic-2026 · preparada con IA, falta revisar artículos",
     etiquetas: ["residuos sólidos", "reglamento", "segregación", "residuos peligrosos", "EO-RS", "municipalidades", "SIGERSOL"],
     sumilla: "Desarrolla cómo se aplica la Ley de Residuos Sólidos (D. Leg. 1278): qué deben hacer las municipalidades, las empresas que generan residuos y las empresas operadoras que los recogen, tratan o disponen.",
@@ -662,7 +693,7 @@ window.FICHAS = [
       "Tuvo modificaciones, entre ellas el D.S. 001-2022-MINAM."
     ],
     porQueImporta: "Define en la práctica quién es responsable de la basura desde que se genera hasta su disposición final.",
-    fuentes: [{ texto: "Texto oficial (gob.pe, MINAM)", url: "https://www.gob.pe/institucion/minam/normas-legales/3695-014-2017-minam" }],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/1599663-10" }],
     relacionadas: ["dleg-1278", "ley-30884"],
     pendientes: ["Agregar el número de artículo de cada obligación.", "Confirmar que la versión enlazada incluya las modificaciones vigentes."],
     revisada: false
