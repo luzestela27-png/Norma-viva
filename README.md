@@ -8,7 +8,7 @@ Norma Viva es un observatorio gratuito y sin fines de lucro. Ayuda a comunidades
 
 1. **Buscador por palabra.** Escribes "REINFO", "tala" u "olas" y aparecen las normas relacionadas. No importa si escribes con o sin tildes.
 2. **Fichas claras por norma.** Cada ficha tiene una sumilla en lenguaje simple, a quién afecta, fechas clave, fuentes y los datos que aún faltan confirmar (en naranja).
-3. **Filtros por tema y por sector.** Temas como minería, bosques u olas y rompientes, y sectores del Estado como MINAM, MINEM o MIDAGRI. También puedes ver solo las fichas ya revisadas.
+3. **Filtros por tema, sector y entidad.** Temas como minería, bosques u olas y rompientes, sectores del Estado como MINAM, MINEM o MIDAGRI, y la entidad que emitió la norma, como OEFA o ANA. También puedes ver solo las fichas ya revisadas.
 4. **Mapa del Perú por departamento.** Capas de minería en pequeña escala, bosque amazónico y rompientes protegidas. Al tocar una región o una ola aparecen las normas que más pesan ahí.
 
 La web **no guarda datos personales**: no tiene cuentas, formularios, boletín de correos ni cookies de seguimiento.

@@ -17,6 +17,16 @@
   function norm(s) {
     return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   }
+  // Deja solo letras y números, con un espacio delante de cada palabra: así se
+  // busca por inicio de palabra ("ANA" no sale por "ciudadana").
+  function enPalabras(s) {
+    return " " + norm(s).replace(/[^a-z0-9]+/g, " ").trim() + " ";
+  }
+  function entidadDe(f) {
+    var e = String(f.emisor || "");
+    var regla = (window.ENTIDADES || []).filter(function (r) { return e.indexOf(r[0]) !== -1; })[0];
+    return regla ? regla[1] : e;
+  }
   function diasHasta(fechaISO) {
     var fin = new Date(fechaISO + "T23:59:59-05:00"); // hora de Lima
     return Math.ceil((fin - new Date()) / 86400000);
@@ -53,7 +63,7 @@
   })();
 
   // ---------- Buscador y filtros ----------
-  var estado = { q: "", tema: "todos", sector: "todos", soloRev: false };
+  var estado = { q: "", tema: "todos", sector: "todos", entidad: "todos", soloRev: false };
   var q = document.getElementById("q");
   var ul = document.getElementById("resultados");
   var conteo = document.getElementById("conteo");
@@ -80,24 +90,38 @@
     // También busca dentro del contenido de la ficha, para que "multa" o "comunidades" den resultados.
     var extra = (f.aQuienAfecta || []).map(function (x) { return x.quien + " " + x.como; })
       .concat(f.queObliga || [], f.plazosSanciones || [], f.queCambia || [], [f.porQueImporta || ""]);
-    return norm([f.titulo, f.tipo, f.numero, f.emisor, f.sumilla, TEMAS[f.tema], SECTORES[f.sector], (f.etiquetas || []).join(" "), extra.join(" ")].join(" "));
+    return enPalabras([f.titulo, f.tipo, f.numero, f.emisor, f.sumilla, TEMAS[f.tema], SECTORES[f.sector], (f.etiquetas || []).join(" "), extra.join(" ")].join(" "));
+  }
+
+  var textos = {};
+  FICHAS.forEach(function (f) { textos[f.id] = textoBusqueda(f); });
+
+  // Las siglas y palabras de hasta 3 letras (ANA, EIA, ECA) se buscan completas si
+  // alguna ficha las tiene; las demás, por inicio de palabra ("miner" halla "minería").
+  function patrones(texto) {
+    return enPalabras(texto).trim().split(" ").filter(Boolean).map(function (p) {
+      var completa = " " + p + " ";
+      var existe = p.length <= 3 && FICHAS.some(function (f) { return textos[f.id].indexOf(completa) !== -1; });
+      return existe ? completa : " " + p;
+    });
   }
 
   // Las fichas cuyo título o etiquetas coinciden salen primero.
   function puntaje(f, palabras) {
-    var t = norm(f.titulo + " " + f.numero + " " + (f.etiquetas || []).join(" "));
+    var t = enPalabras(f.titulo + " " + f.numero + " " + (f.etiquetas || []).join(" "));
     return palabras.filter(function (p) { return t.indexOf(p) !== -1; }).length;
   }
   var limpiar = document.getElementById("limpiar");
 
   function pintar() {
-    limpiar.hidden = !(estado.q || estado.tema !== "todos" || estado.sector !== "todos" || estado.soloRev);
-    var palabras = norm(estado.q).split(/\s+/).filter(Boolean);
+    limpiar.hidden = !(estado.q || estado.tema !== "todos" || estado.sector !== "todos" || estado.entidad !== "todos" || estado.soloRev);
+    var palabras = patrones(estado.q);
     var lista = FICHAS.filter(function (f) {
       if (estado.tema !== "todos" && f.tema !== estado.tema) return false;
       if (estado.sector !== "todos" && f.sector !== estado.sector) return false;
+      if (estado.entidad !== "todos" && entidadDe(f) !== estado.entidad) return false;
       if (estado.soloRev && !f.revisada) return false;
-      var t = textoBusqueda(f);
+      var t = textos[f.id];
       return palabras.every(function (p) { return t.indexOf(p) !== -1; });
     });
     if (palabras.length) {
@@ -126,12 +150,18 @@
 
   crearFiltros("filtroTema", TEMAS, "tema");
   crearFiltros("filtroSector", SECTORES, "sector");
+  var selEntidad = document.getElementById("entidad");
+  FICHAS.map(entidadDe).filter(function (e, i, a) { return e && a.indexOf(e) === i; })
+    .sort(function (a, b) { return a.localeCompare(b, "es"); })
+    .forEach(function (e) { selEntidad.add(new Option(e, e)); });
+  selEntidad.addEventListener("change", function () { estado.entidad = selEntidad.value; pintar(); });
   document.getElementById("formBuscar").addEventListener("submit", function (e) { e.preventDefault(); estado.q = q.value; pintar(); });
   q.addEventListener("input", function () { estado.q = q.value; pintar(); });
   document.getElementById("soloRev").addEventListener("change", function (e) { estado.soloRev = e.target.checked; pintar(); });
   limpiar.addEventListener("click", function () {
-    estado = { q: "", tema: "todos", sector: "todos", soloRev: false };
+    estado = { q: "", tema: "todos", sector: "todos", entidad: "todos", soloRev: false };
     q.value = "";
+    selEntidad.value = "todos";
     document.getElementById("soloRev").checked = false;
     document.querySelectorAll("#filtroTema button, #filtroSector button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.dataset.v === "todos" ? "true" : "false");

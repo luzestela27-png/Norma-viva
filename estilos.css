@@ -70,6 +70,8 @@ section{padding-block:40px}
 .filtros .fila > span{font-size:.85rem;color:var(--muted);min-width:56px}
 .filtros button{font:600 .84rem var(--f-body);padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
 .filtros button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.filtros .fila > label{font-size:.85rem;color:var(--muted);min-width:56px}
+.filtros select{font:600 .9rem var(--f-body);padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);max-width:100%}
 .conteo{margin-top:16px}
 .results{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:10px}
 .results li{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:6px}
@@ -147,8 +149,10 @@ footer .wrap{padding-block:22px;display:flex;justify-content:space-between;gap:1
 @media (max-width:520px){
   .impact{grid-template-columns:1fr}
   .tl li{grid-template-columns:1fr;gap:2px}
-  nav.menu{margin-left:0;width:100%}
+  nav.menu{margin-left:0;width:100%;justify-content:space-between;gap:0}
+  nav.menu a{padding:6px 4px;white-space:nowrap}
   .search{flex-direction:column}
+  .search .btn{justify-content:center}
 }
 .oficial{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:8px;margin:4px 0 8px}
 .oficial:hover{filter:brightness(1.08)}
