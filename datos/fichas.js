@@ -3135,5 +3135,159 @@ window.FICHAS = [
       "Actualizar el estado a fines de enero de 2027 (fin o prórroga)."
     ],
     revisada: false
+  },
+  {
+    id: "rde-275-2026-serfor-volumen-madera",
+    titulo: "En consulta: qué pasa cuando un árbol talado da más o menos madera de la calculada (R.D.E. D000275-2026 del SERFOR)",
+    tipo: "Resolución de dirección ejecutiva (proyecto en consulta)",
+    numero: "D000275-2026-MIDAGRI-SERFOR-DE",
+    emisor: "Servicio Nacional Forestal y de Fauna Silvestre (SERFOR)",
+    publicada: "29 de diciembre de 2026 (firmada el 24-12-2026)",
+    tema: "bosques",
+    sector: "midagri",
+    estado: "En consulta pública",
+    plazo: "2027-01-13",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2587151-1",
+    ultimaRevision: "30-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["SERFOR", "madera", "tala", "trazabilidad", "Libro de Operaciones", "Guía de Transporte Forestal", "SNIFFS", "consulta pública"],
+    sumilla: "Antes de talar se calcula cuánta madera dará cada árbol, y después de talar el volumen real puede ser distinto. El SERFOR propone que esa diferencia se pueda justificar con los datos del libro de operaciones electrónico, sin rehacer el plan de manejo forestal. Todavía es una propuesta: cualquier persona puede enviar comentarios.",
+    aQuienAfecta: [
+      { quien: "Titulares de permisos y concesiones forestales", como: "Podrían justificar la diferencia con su libro de operaciones electrónico y transportar la madera con la guía de transporte, sin reformular su plan de manejo." },
+      { quien: "Ciudadanos, comunidades y organizaciones", como: "Pueden enviar comentarios a la propuesta." }
+    ],
+    queObliga: [
+      "Se publica la propuesta para recibir comentarios. Aún no cambia las reglas actuales (art. 1).",
+      "La propuesta permitiría justificar la diferencia de volumen con la información del libro de operaciones electrónico (LOE-TH), para rastrear y transportar la madera con la Guía de Transporte Forestal (art. 1).",
+      "Los comentarios se envían con el formato anexo a la sede central del SERFOR, a sus Administraciones Técnicas o al correo serforpropone@serfor.gob.pe (art. 2).",
+      "La Dirección General de Política y Competitividad Forestal y de Fauna Silvestre recibe y ordena los comentarios (art. 3)."
+    ],
+    plazosSanciones: [
+      "Comentarios: 15 días calendario desde el día siguiente a la publicación (art. 1). Según nuestro cálculo, hasta el 13-1-2027.",
+      "La resolución no fija multas ni sanciones."
+    ],
+    porQueImporta: "El volumen registrado sirve para comprobar que la madera viene de árboles autorizados. El SERFOR revisó 135 808 árboles de 100 títulos habilitantes y encontró diferencias entre lo calculado y lo obtenido. Según Infobae, la propuesta no fija un porcentaje máximo de diferencia y abre un debate sobre los controles.",
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2587151-1" },
+      { texto: "Infobae: qué propone el SERFOR sobre el volumen de madera", url: "https://www.infobae.com/peru/2026/12/29/serfor-abre-la-puerta-para-que-madereras-trasladen-mas-madera-que-la-declarada-inicialmente/" }
+    ],
+    relacionadas: ["ley-29763", "rj-095-2026-osinfor-pau"],
+    pendientes: [
+      "Leer el texto completo de la propuesta, que se publica en el portal del SERFOR: en El Peruano solo se vio su resumen.",
+      "Confirmar en la propuesta si hay un porcentaje máximo de diferencia: que no lo haya es un dato de Infobae.",
+      "Fecha límite de comentarios: el 13-1-2027 es un cálculo, la norma solo da el número de días."
+    ],
+    revisada: false
+  },
+  {
+    id: "rde-276-2026-serfor-palmeras",
+    titulo: "Nuevas pautas para aprovechar frutos, semillas y hojas de palmeras silvestres en comunidades (R.D.E. D000276-2026 del SERFOR)",
+    tipo: "Resolución de dirección ejecutiva",
+    numero: "D000276-2026-MIDAGRI-SERFOR-DE",
+    emisor: "Servicio Nacional Forestal y de Fauna Silvestre (SERFOR)",
+    publicada: "29 de diciembre de 2026 (firmada el 24-12-2026)",
+    tema: "bosques",
+    sector: "midagri",
+    estado: "Publicada",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2587160-1",
+    ultimaRevision: "30-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["SERFOR", "palmeras", "frutos", "semillas", "hojas", "comunidades nativas", "comunidades campesinas", "declaración de manejo", "DEMA"],
+    sumilla: "Actualiza las pautas para preparar la declaración de manejo, un plan simplificado que se usa para aprovechar palmeras silvestres en tierras de comunidades nativas y campesinas. Las pautas de 2017 solo cubrían los frutos. Las nuevas incluyen también semillas y hojas.",
+    aQuienAfecta: [
+      { quien: "Comunidades nativas y campesinas", como: "Tienen nuevas pautas para preparar su declaración de manejo de frutos, semillas y hojas de palmeras silvestres." },
+      { quien: "Autoridades forestales regionales", como: "Ante ellas se tramita el acceso a los recursos forestales en tierras de comunidades." }
+    ],
+    queObliga: [
+      "Aprueba los lineamientos actualizados para elaborar la declaración de manejo. El detalle está en el anexo (art. 1).",
+      "Deja sin efecto las pautas anteriores, la Resolución 242-2017-SERFOR-DE (art. 2).",
+      "La resolución y su anexo deben publicarse en el portal del SERFOR, www.gob.pe/serfor (art. 4)."
+    ],
+    plazosSanciones: [
+      "La resolución no fija plazos en sus artículos.",
+      "La resolución no fija multas ni sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2587160-1" },
+      { texto: "El Peruano: la propuesta que estuvo en consulta en octubre de 2026", url: "https://elperuano.pe/noticia/306334-aprovechas-palmeras-silvestres-conoce-la-propuesta-de-nuevos-lineamientos-del-serfor" }
+    ],
+    relacionadas: ["ley-29763"],
+    pendientes: [
+      "Leer el anexo en el portal del SERFOR: ahí están los requisitos, los formatos y las especies.",
+      "Confirmar desde cuándo rige: la resolución no lo dice.",
+      "Confirmar qué pasa con las declaraciones de manejo aprobadas con las pautas de 2017."
+    ],
+    revisada: false
+  },
+  {
+    id: "ord-596-2026-surquillo-residuos",
+    titulo: "Surquillo aprueba su plan de residuos sólidos 2026-2030 (Ordenanza 596-2026-MDS)",
+    tipo: "Ordenanza municipal",
+    numero: "596-2026-MDS",
+    emisor: "Municipalidad Distrital de Surquillo (Lima)",
+    publicada: "29 de diciembre de 2026 (fechada el 7-12-2026)",
+    tema: "residuos",
+    sector: "municipal",
+    estado: "Publicada",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2585248-1",
+    ultimaRevision: "30-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["Surquillo", "Lima", "basura", "residuos sólidos", "limpieza pública", "plan distrital"],
+    sumilla: "Aprueba el plan de Surquillo para manejar la basura del distrito entre 2026 y 2030. Reemplaza al plan 2021-2025. La ordenanza no pone obligaciones ni multas nuevas a los vecinos; el detalle del plan está en un anexo.",
+    aQuienAfecta: [
+      { quien: "Municipalidad de Surquillo", como: "Debe cumplir el plan a través de sus áreas de medio ambiente y limpieza pública." },
+      { quien: "Vecinos y comercios de Surquillo", como: "La ordenanza no les pone obligaciones directas. Falta revisar si el anexo las incluye." }
+    ],
+    queObliga: [
+      "Aprueba el Plan Distrital de Manejo de Residuos Sólidos 2026-2030, que va como anexo (art. 1).",
+      "Deroga la Ordenanza 499-MDS, que contenía el plan 2021-2025 (art. 2).",
+      "La Gerencia de Servicios a la Ciudad y Medio Ambiente y la Subgerencia de Limpieza Pública y Gestión Ambiental se encargan de que se cumpla (art. 3).",
+      "La ordenanza debe publicarse en El Peruano, en surquillo.gob.pe y en gob.pe (art. 4)."
+    ],
+    plazosSanciones: [
+      "Periodo del plan: 2026-2030 (art. 1).",
+      "La ordenanza no fija multas ni sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2585248-1" }],
+    relacionadas: ["dleg-1278", "ds-014-2017-minam"],
+    pendientes: [
+      "Leer el anexo: metas, cronograma, presupuesto y posibles tareas para los vecinos.",
+      "Confirmar desde cuándo rige: el texto revisado no lo dice de forma expresa."
+    ],
+    revisada: false
+  },
+  {
+    id: "or-d11-2026-cajamarca-pejerrey",
+    titulo: "Cajamarca declara de interés regional el pejerrey argentino (Ordenanza Regional D11-2026-GR.CAJ/CR)",
+    tipo: "Ordenanza regional",
+    numero: "D11-2026-GR.CAJ/CR",
+    emisor: "Gobierno Regional de Cajamarca (Consejo Regional)",
+    publicada: "29 de diciembre de 2026 (aprobada el 31-8-2026)",
+    tema: "pesca",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2587260-1",
+    ultimaRevision: "30-12-2026 · borrador automático, falta verificar",
+    etiquetas: ["Cajamarca", "pejerrey", "pesca", "acuicultura", "laguna San Nicolás", "Gallito Ciego", "Namora", "Contumazá", "repoblamiento"],
+    sumilla: "Declara de interés regional conservar y aprovechar de forma sostenible el pejerrey argentino en lagunas y embalses de Cajamarca. Empieza por la laguna San Nicolás y el embalse Gallito Ciego. Encarga al gobierno regional promover la investigación, el repoblamiento y las buenas prácticas de pesca.",
+    aQuienAfecta: [
+      { quien: "Gobierno Regional de Cajamarca", como: "Su Dirección Regional de la Producción debe promover las acciones e informar cada año." },
+      { quien: "Pescadores y productores acuícolas", como: "Serían parte de las capacitaciones. La ordenanza no les pone obligaciones directas." }
+    ],
+    queObliga: [
+      "Se aplica en la laguna San Nicolás (Namora) y el embalse Gallito Ciego (Yonán). Se pueden sumar otras lagunas o embalses si una evaluación técnica lo sustenta (art. 2).",
+      "La Dirección Regional de la Producción debe promover la conservación, la investigación, el poblamiento y repoblamiento, las capacitaciones y las buenas prácticas (art. 3).",
+      "Debe coordinar con PRODUCE, el MINAM, la ANA, municipalidades, universidades y organizaciones de pescadores (art. 4).",
+      "Debe informar cada año sus avances a la Gerencia de Desarrollo Económico y al Consejo Regional (art. 6)."
+    ],
+    plazosSanciones: [
+      "Rige desde el día siguiente a su publicación en El Peruano (art. 8), es decir, desde el 30-12-2026.",
+      "Informe de avances: una vez al año (art. 6).",
+      "La ordenanza no fija multas ni sanciones."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2587260-1" }],
+    relacionadas: ["dl-25977-ley-pesca"],
+    pendientes: [
+      "Consultar con un especialista el efecto del pejerrey argentino sobre los peces nativos: la ordenanza lo llama especie naturalizada y no habla de ese riesgo.",
+      "Aclarar la fecha de la ordenanza: el encabezado dice 2-9-2026 y el cierre dice 31 de agosto."
+    ],
+    revisada: false
   }
 ];
