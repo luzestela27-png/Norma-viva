@@ -3086,6 +3086,56 @@ window.FICHAS = [
     revisada: false
   },
   {
+    id: "ds-168-2026-pcm-ecoeficiencia-nino",
+    titulo: "Ahorro de energía y horario especial en el sector público por El Niño (D.S. 168-2026-PCM)",
+    tipo: "Decreto supremo",
+    numero: "168-2026-PCM",
+    emisor: "Presidencia del Consejo de Ministros (PCM)",
+    publicada: "31 de diciembre de 2026",
+    tema: "clima",
+    sector: "pcm",
+    estado: "Vigente hasta el 31-3-2027",
+    plazo: "2027-03-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2588290-1",
+    ultimaRevision: "1-ene-2027 · borrador automático, falta verificar",
+    etiquetas: ["El Niño", "ecoeficiencia", "ahorro de energía", "aire acondicionado", "calor", "sector público", "horario", "teletrabajo"],
+    sumilla: "Del 1 de enero al 31 de marzo de 2027, las entidades públicas deben apagar desde las 3 de la tarde el aire acondicionado, las luces y los equipos que no sean esenciales. También fija un horario presencial de 7 a. m. a 3 p. m. en las zonas de altas temperaturas que figuran en su anexo. Busca proteger a los trabajadores del calor y las lluvias de El Niño y reducir el consumo de electricidad.",
+    aQuienAfecta: [
+      { quien: "Entidades públicas", como: "Deben aplicar las medidas de ahorro de energía y las medidas laborales (art. 3)." },
+      { quien: "Trabajadores y practicantes del Estado", como: "Cambian su horario, vestimenta y vacaciones, según el caso. No se aplica al personal de salud, militar ni policial (art. 3)." },
+      { quien: "Ciudadanía", como: "En las zonas del anexo, la atención presencial se ajusta al horario de 7 a. m. a 3 p. m. La mesa de partes digital no se afecta (art. 4)." }
+    ],
+    queObliga: [
+      "Apagar desde las 15:00 el aire acondicionado, los ventiladores, las luces y los equipos no esenciales de las oficinas. Se exceptúan los turnos autorizados, la atención al público, los centros de datos y los equipos de operación continua (art. 8).",
+      "Regular el aire acondicionado a no menos de 24 °C durante el horario de funcionamiento (art. 8).",
+      "Aplicar el horario presencial de 07:00 a 15:00 en las zonas de altas temperaturas del anexo, salvo en servicios que no pueden interrumpirse, como salud, emergencias o seguridad (art. 4).",
+      "Suspender la exigencia de saco, corbata o uniforme institucional, salvo la ropa de protección o identificación necesaria (art. 5).",
+      "Programar o reprogramar las vacaciones para enero, febrero y marzo de 2027, con excepción de los puestos indispensables (art. 6)."
+    ],
+    plazosSanciones: [
+      "Rige del 1 de enero al 31 de marzo de 2027 (art. 11).",
+      "Una resolución ministerial de la PCM puede prorrogarlo o terminarlo antes (tercera disposición complementaria final).",
+      "El texto revisado no fija multas ni sanciones. Llegar tarde o faltar por lluvias, inundaciones u otros peligros, con sustento, no es falta disciplinaria (art. 4.5)."
+    ],
+    fechasClave: [
+      { fecha: "31-12-2026", texto: "Se publica el decreto." },
+      { fecha: "1-1-2027", texto: "Entra en vigencia." },
+      { fecha: "31-3-2027", texto: "Termina, si no hay prórroga.", destacar: true }
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2588290-1" },
+      { texto: "Transcripción usada para este borrador: LP Derecho", url: "https://lpderecho.pe/horario-laboral-sector-publico-fenomeno-el-nino-ds-168-2026-pcm/" }
+    ],
+    relacionadas: ["ds-034-2026-em-emergencia-electrica", "du-026-2026-el-nino-agua"],
+    pendientes: [
+      "Comparar todo con el texto oficial: El Peruano pidió un CAPTCHA y este borrador se hizo con la transcripción de LP Derecho.",
+      "Revisar el anexo con la lista de zonas de altas temperaturas: no se pudo leer.",
+      "Confirmar si el apagado desde las 15:00 y el límite de 24 °C rigen en todo el país o solo en las zonas del anexo: el art. 8 no lo limita de forma expresa.",
+      "Confirmar quién supervisa el ahorro de energía: el art. 7 solo encarga a SERVIR la gestión de recursos humanos."
+    ],
+    revisada: false
+  },
+  {
     id: "rm-385-2026-minam-chorrillos",
     titulo: "Emergencia por la basura en Chorrillos (R.M. D000385-2026-MINAM)",
     tipo: "Resolución ministerial",
