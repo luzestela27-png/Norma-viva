@@ -3032,6 +3032,254 @@ window.FICHAS = [
     revisada: false
   },
   {
+    id: "rm-557-2026-minem-participacion-exploracion",
+    titulo: "Nueva guía de participación ciudadana para la exploración minera (R.M. 000557-2026/MINEM-DM)",
+    tipo: "Resolución ministerial",
+    numero: "000557-2026/MINEM-DM",
+    emisor: "Ministerio de Energía y Minas (MINEM)",
+    publicada: "1 de enero de 2027 (firmada el 31-12-2026)",
+    tema: "mineria",
+    sector: "minem",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2588581-1",
+    ultimaRevision: "2-ene-2027 · borrador automático, falta verificar",
+    etiquetas: ["exploración minera", "participación ciudadana", "talleres", "EIA-sd", "DIA", "Ficha Técnica Ambiental", "comunidades", "DGAAM"],
+    sumilla: "Aprueba una guía que explica cómo informar y escuchar a la población antes y durante la evaluación ambiental de un proyecto de exploración minera. Describe los talleres, la entrega de copias del estudio, los avisos en medios y la forma de presentar aportes. También trae modelos de invitación, acta y lista de asistencia.",
+    aQuienAfecta: [
+      { quien: "Comunidades y vecinos de un proyecto de exploración", como: "La guía les indica cómo recibir información, participar en los talleres y presentar aportes." },
+      { quien: "Empresas mineras y consultoras", como: "Les orienta sobre los mecanismos de participación para sus estudios ambientales y las modificaciones de estos." },
+      { quien: "MINEM y gobiernos regionales", como: "Sirve de orientación a los funcionarios que evalúan los estudios." }
+    ],
+    queObliga: [
+      "Aprueba la guía como anexo de la resolución (art. 1). Cubre la Ficha Técnica Ambiental, la Declaración de Impacto Ambiental y el Estudio de Impacto Ambiental Semidetallado.",
+      "Los mecanismos principales son los talleres, la entrega de copias del estudio a municipalidades, gobierno regional y comunidades, los avisos en medios escritos y radiales, y los aportes ante la DGAAM (guía, anexo de la resolución).",
+      "Los talleres se filman completos y deben tener acta y lista de asistencia (guía, anexo de la resolución).",
+      "Los estudios que ya estaban en elaboración o presentados siguen con las reglas con las que empezaron (disposición complementaria transitoria única)."
+    ],
+    plazosSanciones: [
+      "Al menos 7 días calendario antes: invitación a los talleres (guía).",
+      "25 días desde la publicación del aviso: para presentar aportes a un EIA semidetallado, según el modelo de aviso (anexo 8 de la guía).",
+      "El texto revisado no fija multas ni sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2588581-1" },
+      { texto: "Nota de El Peruano sobre la guía", url: "https://www.elperuano.pe/noticia/312421-nueva-guia-del-minem-orienta-la-participacion-ciudadana-en-la-evaluacion-ambiental-minera" }
+    ],
+    relacionadas: ["ley-27446", "ley-29785"],
+    pendientes: [
+      "Leer en el PDF las secciones 7.2, 7.3 y 7.4 (mecanismos según el tipo de estudio) y el anexo 1: no salen en la versión web.",
+      "Confirmar qué partes son obligatorias y cuáles solo orientan: la nota de El Peruano la presenta como una herramienta de orientación.",
+      "Confirmar la fecha de vigencia: la resolución no la indica en el texto revisado.",
+      "Agregar los números de sección de la guía para los plazos de 7 y 25 días."
+    ],
+    revisada: false
+  },
+  {
+    id: "ds-172-2026-pcm-emergencia-lluvias",
+    titulo: "Emergencia por peligro de lluvias de El Niño en 22 departamentos y el Callao (D.S. 172-2026-PCM)",
+    tipo: "Decreto supremo",
+    numero: "172-2026-PCM",
+    emisor: "Presidencia del Consejo de Ministros (PCM)",
+    publicada: "1 de enero de 2027",
+    tema: "clima",
+    sector: "pcm",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2588650-1",
+    ultimaRevision: "2-ene-2027 · borrador automático hecho con notas de prensa, falta verificar",
+    etiquetas: ["El Niño", "lluvias", "estado de emergencia", "inundaciones", "INDECI", "gobiernos regionales", "municipalidades", "Callao"],
+    sumilla: "Declara en emergencia, por 60 días calendario, distritos de 22 departamentos y del Callao ante el peligro inminente de lluvias intensas por El Niño 2026-2027. Permite tomar medidas inmediatas para reducir el riesgo, responder y rehabilitar. La lista de distritos está en el anexo del decreto.",
+    aQuienAfecta: [
+      { quien: "Población de los distritos del anexo", como: "Amazonas, Áncash, Apurímac, Arequipa, Ayacucho, Cajamarca, Cusco, Huancavelica, Huánuco, Ica, Junín, La Libertad, Lambayeque, Lima, Loreto, Madre de Dios, Moquegua, Pasco, Puno, San Martín, Tacna, Ucayali y el Callao. No incluye todos los distritos de cada departamento." },
+      { quien: "Gobiernos regionales y municipalidades", como: "Ejecutan las medidas en los distritos comprendidos." },
+      { quien: "INDECI y ministerios", como: "El INDECI coordina y hace seguimiento. Participan, entre otros, Salud, Vivienda, Transportes, y Energía y Minas." }
+    ],
+    queObliga: [
+      "Los gobiernos regionales y locales ejecutan acciones inmediatas y necesarias para reducir el riesgo, responder y rehabilitar (artículo por confirmar).",
+      "El INDECI da coordinación técnica y seguimiento (artículo por confirmar).",
+      "Las acciones se pagan con el presupuesto de cada entidad, sin dinero adicional del Tesoro Público (artículo por confirmar).",
+      "Se aplican los anexos I y II de la Ley 30498 para atender a la población con bienes donados y servicios gratuitos (artículo por confirmar)."
+    ],
+    plazosSanciones: [
+      "60 días calendario (artículo por confirmar).",
+      "Las notas revisadas no mencionan sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano (aún no leído)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2588650-1" },
+      { texto: "Andina: emergencia en más distritos por El Niño", url: "https://andina.pe/agencia/noticia-declaran-estado-emergencia-mas-distritos-del-pais-peligro-asociado-al-fen-1105824.aspx" },
+      { texto: "Canal N: emergencia de nivel 4 por lluvias", url: "http://canaln.pe/actualidad/declaran-emergencia-nivel-4-lluvias-22-departamentos-n497179" }
+    ],
+    relacionadas: ["ds-034-2026-em-emergencia-electrica", "du-026-2026-el-nino-agua"],
+    pendientes: [
+      "Comparar todo con el texto oficial: El Peruano pidió un CAPTCHA y este borrador se hizo con notas de Andina y Canal N.",
+      "Agregar los números de artículo.",
+      "Confirmar desde qué día se cuentan los 60 días y calcular la fecha final.",
+      "Confirmar la lista y el número de distritos en el anexo: la prensa habla de más de 1200."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-553-2026-minem-hidrogeno-verde",
+    titulo: "En consulta: reglamento de la Ley de Fomento del Hidrógeno Verde (R.M. 000553-2026/MINEM-DM)",
+    tipo: "Resolución ministerial (proyecto en consulta)",
+    numero: "000553-2026/MINEM-DM",
+    emisor: "Ministerio de Energía y Minas (MINEM)",
+    publicada: "1 de enero de 2027",
+    tema: "clima",
+    sector: "minem",
+    estado: "En consulta pública",
+    plazo: "2027-01-16",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2588538-1",
+    ultimaRevision: "2-ene-2027 · borrador automático hecho con una nota de prensa, falta verificar",
+    etiquetas: ["hidrógeno verde", "energía", "Ley 31992", "consulta pública", "proyecto de reglamento", "prepublicación"],
+    sumilla: "El MINEM publica un proyecto de reglamento para la Ley de Fomento del Hidrógeno Verde y recibe comentarios de cualquier persona durante 15 días calendario. Todavía no es una norma obligatoria: es una propuesta que puede cambiar.",
+    aQuienAfecta: [
+      { quien: "Ciudadanía, organizaciones y entidades públicas", como: "Pueden leer el proyecto y enviar comentarios." },
+      { quien: "Empresas con proyectos de hidrógeno verde", como: "Tendrían que cumplir el reglamento si se aprueba." }
+    ],
+    queObliga: [
+      "Dispone publicar el proyecto de reglamento de la Ley 31992 y su exposición de motivos en gob.pe/minem (artículo por confirmar).",
+      "Abre un plazo para recibir comentarios de entidades y ciudadanía (artículo por confirmar).",
+      "No crea obligaciones para empresas ni ciudadanos mientras sea un proyecto."
+    ],
+    plazosSanciones: [
+      "15 días calendario desde el día siguiente de la publicación, para enviar comentarios (artículo por confirmar). Según el cálculo, vence el 16-1-2027.",
+      "No fija sanciones por ser un proyecto en consulta."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano (aún no leído)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2588538-1" },
+      { texto: "Andina: normas más importantes del 1 de enero de 2027", url: "https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-viernes-1-enero-2027-1105825.aspx" }
+    ],
+    relacionadas: [],
+    pendientes: [
+      "Comparar todo con el texto oficial: El Peruano pidió un CAPTCHA y este borrador se hizo con una nota de Andina.",
+      "Fecha límite (16-1-2027): es un cálculo a partir de los 15 días calendario.",
+      "Agregar el correo o formulario para enviar comentarios.",
+      "Leer el proyecto y explicar qué cambia frente al que se consultó en octubre de 2025 (R.M. 314-2025-MINEM/DM)."
+    ],
+    revisada: false
+  },
+  {
+    id: "rd-247-2026-minem-dgh-prorroga-combustibles",
+    titulo: "Amplían las medidas de excepción por falta de combustibles (R.D. 247-2026-MINEM/DGH)",
+    tipo: "Resolución directoral",
+    numero: "247-2026-MINEM/DGH",
+    emisor: "Dirección General de Hidrocarburos (MINEM)",
+    publicada: "1 de enero de 2027",
+    tema: "clima",
+    sector: "minem",
+    estado: "Vigente hasta el 22-1-2027 (según la prensa)",
+    plazo: "2027-01-22",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2588498-1",
+    ultimaRevision: "2-ene-2027 · borrador automático hecho con una nota de prensa, falta verificar",
+    etiquetas: ["hidrocarburos", "combustibles", "existencias mínimas", "biocombustibles", "gasoholes", "Diésel B5", "El Niño"],
+    sumilla: "Amplía el plazo de las medidas temporales que dio el MINEM en diciembre (R.D. 204-2026-MINEM/DGH) para evitar que falten combustibles. Según la prensa, ahora rigen hasta el 22 de enero de 2027. Las razones son el cierre de carreteras y de puertos, en parte por los oleajes de El Niño.",
+    aQuienAfecta: [
+      { quien: "Productores y distribuidores mayoristas de combustibles", como: "Siguen exceptuados por más tiempo de mantener las reservas mínimas." },
+      { quien: "Ciudadanos", como: "La medida busca que no falten gasolinas, gasoholes ni Diésel B5." }
+    ],
+    queObliga: [
+      "Amplía el plazo de las medidas temporales de la R.D. 204-2026-MINEM/DGH (artículo por confirmar).",
+      "Según Gestión, sigue flexibilizada la obligación de mantener reservas mínimas de gasolinas, gasoholes y Diésel B5 (artículo por confirmar).",
+      "Rige a nivel nacional (artículo por confirmar)."
+    ],
+    plazosSanciones: [
+      "Hasta el 22-1-2027, según Gestión (artículo por confirmar).",
+      "La nota revisada no menciona sanciones."
+    ],
+    fuentes: [
+      { texto: "Texto oficial en El Peruano (aún no leído)", url: "https://busquedas.elperuano.pe/dispositivo/NL/2588498-1" },
+      { texto: "Gestión: Minem amplía medidas excepcionales", url: "https://gestion.pe/economia/minem-amplia-medidas-excepcionales-para-evitar-desabastecimiento-de-combustibles-noticia/" }
+    ],
+    relacionadas: ["rd-204-2026-minem-dgh"],
+    pendientes: [
+      "Comparar todo con el texto oficial: El Peruano pidió un CAPTCHA y este borrador se hizo con una nota de Gestión.",
+      "Confirmar la fecha final (22-1-2027).",
+      "Confirmar si también se amplía la excepción a la mezcla con biocombustibles (etanol y biodiésel): la nota solo habla de las reservas mínimas.",
+      "Actualizar la ficha de la R.D. 204-2026-MINEM/DGH, que todavía dice que la medida termina el 2-1-2027."
+    ],
+    revisada: false
+  },
+  {
+    id: "rm-479-2026-vivienda-agua-gratuita",
+    titulo: "Reglas para repartir agua potable gratis en camiones cisterna durante 2027 (R.M. 479-2026-VIVIENDA)",
+    tipo: "Resolución ministerial",
+    numero: "479-2026-VIVIENDA",
+    emisor: "Ministerio de Vivienda, Construcción y Saneamiento",
+    publicada: "1 de enero de 2027 (edición extraordinaria; firmada el 31-12-2026)",
+    tema: "agua",
+    sector: "vivienda",
+    estado: "Vigente hasta el 31-12-2027",
+    plazo: "2027-12-31",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/EX/2588670-1",
+    ultimaRevision: "2-ene-2027 · borrador automático, falta verificar",
+    etiquetas: ["agua potable", "camiones cisterna", "agua gratis", "EPS", "pobreza", "derecho al agua", "saneamiento"],
+    sumilla: "Define qué hogares sin acceso al agua tienen prioridad para recibir agua potable gratis en 2027, en camiones cisterna u otras alternativas. También fija cómo las empresas de agua deben registrar a los hogares, medir el agua y comprobar que la entregaron.",
+    aQuienAfecta: [
+      { quien: "Hogares sin acceso al agua", como: "Tienen prioridad los hogares pobres o pobres extremos de las manzanas focalizadas. También pueden entrar otros casos, como hogares vulnerables o atendidos en 2026 (art. 5.1)." },
+      { quien: "Empresas prestadoras (EPS) y otros prestadores regulados", como: "Presentan el expediente, registran hogares y reparten el agua." },
+      { quien: "Programas del Ministerio de Vivienda", como: "Evalúan los pedidos y deciden los montos (art. 9)." }
+    ],
+    queObliga: [
+      "Las EPS deben registrar a los hogares beneficiarios de 2027 (art. 6).",
+      "Los camiones cisterna deben tener GPS, y se necesitan autorizaciones sanitarias antes de repartir (art. 8.1).",
+      "Las EPS deben acreditar las entregas, verificar a los beneficiarios y medir el volumen de agua (art. 10).",
+      "Las EPS deben reportar cada mes el volumen entregado (art. 12.2).",
+      "Los datos personales de los hogares deben protegerse (art. 6.8)."
+    ],
+    plazosSanciones: [
+      "5 días hábiles desde la vigencia: para que las EPS presenten su expediente anual, con una prórroga de hasta 5 días (art. 8.1).",
+      "De enero a abril de 2027: registro de hogares (art. 6.2).",
+      "Hasta fines de marzo de 2027: expediente para otras alternativas distintas a la cisterna (art. 8.3).",
+      "31-12-2027: termina la vigencia (art. 14).",
+      "No fija multas propias. Prevé excluir beneficiarios en ciertos casos (art. 6.7), la responsabilidad del gerente general si no informa (art. 12.5) y avisar a la Contraloría si hay uso indebido (art. 13)."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/EX/2588670-1" }],
+    relacionadas: ["du-026-2026-el-nino-agua", "sunass-052-2026-el-nino"],
+    pendientes: [
+      "Revisar en el PDF el anexo con los estratos beneficiarios de cada EPS: no sale en la versión web.",
+      "Explicar cómo puede un hogar pedir su registro o su clasificación socioeconómica (RIS), que tiene un plazo de 4 meses (art. 5.5).",
+      "Comparar los plazos y los números de artículo con el texto oficial."
+    ],
+    revisada: false
+  },
+  {
+    id: "or-014-2026-ucayali-seguridad-minera",
+    titulo: "Ucayali aprueba reglas para fiscalizar la seguridad en la pequeña minería (Ordenanza 014-2026-GRU-CR)",
+    tipo: "Ordenanza regional",
+    numero: "014-2026-GRU-CR",
+    emisor: "Gobierno Regional de Ucayali (Consejo Regional)",
+    publicada: "1 de enero de 2027 (aprobada el 7-10-2026 y promulgada el 3-11-2026)",
+    tema: "mineria",
+    sector: "regional",
+    estado: "Vigente",
+    urlOficial: "https://busquedas.elperuano.pe/dispositivo/NL/2572002-1",
+    ultimaRevision: "2-ene-2027 · borrador automático, falta verificar",
+    etiquetas: ["Ucayali", "pequeña minería", "minería artesanal", "seguridad y salud ocupacional", "fiscalización", "sanciones", "DREM"],
+    sumilla: "Aprueba el reglamento de Ucayali para fiscalizar y sancionar las faltas de seguridad y salud en el trabajo de la pequeña minería y la minería artesanal. La Dirección Regional de Energía y Minas debe aprobar un plan de fiscalización cada año. El reglamento completo no aparece en la versión web de El Peruano.",
+    aQuienAfecta: [
+      { quien: "Pequeños mineros y mineros artesanales de Ucayali", como: "Serán fiscalizados con este reglamento." },
+      { quien: "Dirección Regional de Energía y Minas (DREM) de Ucayali", como: "Aplica el reglamento, designa a los fiscalizadores y lo difunde." }
+    ],
+    queObliga: [
+      "La DREM implementa, conduce y evalúa el reglamento (art. 4).",
+      "La DREM aprueba cada año un plan de fiscalización en seguridad y salud ocupacional, llamado PLANFISSO (art. 5).",
+      "La autoridad que investiga una falta debe ser distinta de la que sanciona (art. 6).",
+      "La DREM difunde el reglamento y capacita a su personal (art. 8)."
+    ],
+    plazosSanciones: [
+      "Rige desde el día siguiente de su publicación (art. 10), es decir, desde el 2-1-2027.",
+      "La ordenanza publicada no detalla infracciones ni multas. Eso debe consultarse en el reglamento, de 40 artículos y 3 anexos."
+    ],
+    fuentes: [{ texto: "Texto oficial en El Peruano", url: "https://busquedas.elperuano.pe/dispositivo/NL/2572002-1" }],
+    relacionadas: ["or-011-2026-ayacucho-mineria", "ley-mape"],
+    pendientes: [
+      "Conseguir el reglamento completo en la web del Gobierno Regional de Ucayali y agregar obligaciones, infracciones y multas.",
+      "Confirmar si incluye obligaciones ambientales o solo de seguridad y salud en el trabajo.",
+      "Confirmar si alcanza a la minería informal o ilegal."
+    ],
+    revisada: false
+  },
+  {
     id: "ds-034-2026-em-emergencia-electrica",
     titulo: "Emergencia del sistema eléctrico por El Niño, de enero a mayo de 2027 (D.S. 034-2026-EM)",
     tipo: "Decreto supremo",
